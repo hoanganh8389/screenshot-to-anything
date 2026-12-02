@@ -65,7 +65,7 @@
     {
       "id": "SCR-02",
       "entity": "Báo giá",
-      "title": "Tạo báo giá",
+      "title": "Báo giá",
       "kind": "form",
       "states": [
         "create",
@@ -139,7 +139,7 @@
     {
       "id": "SCR-03",
       "entity": "Báo giá",
-      "title": "Báo giá BG-0001",
+      "title": "Báo giá",
       "kind": "detail",
       "states": [
         "detail",

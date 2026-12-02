@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Run manifest",
+  "description": "Written by inspect. Paths are relative to the screenshot folder; the absolute folder path is never stored.",
+  "type": "object",
+  "required": [
+    "schema",
+    "tool",
+    "run",
+    "source",
+    "data",
+    "notes",
+    "images",
+    "refused"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_manifest@1"
+    },
+    "tool": {
+      "type": "object",
+      "required": [
+        "name",
+        "version"
+      ],
+      "properties": {
+        "name": {
+          "const": "screenshot-to-anything"
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "run": {
+      "type": "string",
+      "pattern": "^run-[0-9a-f]{12}$"
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "folder",
+        "images"
+      ],
+      "properties": {
+        "folder": {
+          "type": "string"
+        },
+        "images": {
+          "type": "integer"
+        }
+      }
+    },
+    "data": {
+      "enum": [
+        "synthetic",
+        "sanitized",
+        "real",
+        "unknown"
+      ]
+    },
+    "notes": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "file": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "file",
+          "sha256",
+          "bytes",
+          "type",
+          "width",
+          "height"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "file": {
+            "type": "string",
+            "pattern": "^[^/\\\\:][^:]*$"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "bytes": {
+            "type": "integer"
+          },
+          "type": {
+            "enum": [
+              "png",
+              "jpeg",
+              "webp"
+            ]
+          },
+          "width": {
+            "type": "integer"
+          },
+          "height": {
+            "type": "integer"
+          },
+          "derived": {
+            "type": "object",
+            "required": [
+              "file",
+              "sha256",
+              "redactionConfirmed"
+            ],
+            "properties": {
+              "file": {
+                "type": "string"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "redactionConfirmed": {
+                "type": "boolean"
+              }
+            }
+          }
+        }
+      }
+    },
+    "refused": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "file",
+          "code",
+          "message"
+        ],
+        "properties": {
+          "file": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^S2A-"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

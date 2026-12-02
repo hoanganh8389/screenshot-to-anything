@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Capture profile",
+  "description": "Written by inspect from the capture notes. Transitions here were seen by the person (basis capture-note).",
+  "type": "object",
+  "required": [
+    "schema",
+    "app",
+    "data",
+    "images",
+    "transitions",
+    "problems"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_capture_profile@1"
+    },
+    "app": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "data": {
+      "enum": [
+        "synthetic",
+        "sanitized",
+        "real",
+        "unknown"
+      ]
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "file",
+          "screen",
+          "state",
+          "role",
+          "note"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "file": {
+            "type": "string"
+          },
+          "screen": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "state": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "role": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "action",
+          "to",
+          "basis"
+        ],
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "action": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "basis": {
+            "const": "capture-note"
+          }
+        }
+      }
+    },
+    "problems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "line",
+          "message"
+        ],
+        "properties": {
+          "line": {
+            "type": "integer"
+          },
+          "message": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Confirmation",
+  "description": "A person's decision bound to the exact bytes of the business document, the questions, the evidence and the manifest. simulated = true only for synthetic fixtures.",
+  "type": "object",
+  "required": [
+    "schema",
+    "tool",
+    "by",
+    "at",
+    "method",
+    "simulated",
+    "statement",
+    "hashes"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_confirmation@1"
+    },
+    "tool": {
+      "type": "string"
+    },
+    "by": {
+      "type": "string",
+      "pattern": "^.{1,120}$"
+    },
+    "at": {
+      "type": "string"
+    },
+    "method": {
+      "enum": [
+        "terminal",
+        "simulated-fixture"
+      ]
+    },
+    "simulated": {
+      "type": "boolean"
+    },
+    "statement": {
+      "type": "string"
+    },
+    "hashes": {
+      "type": "object",
+      "required": [
+        "businessDoc",
+        "questions",
+        "evidence",
+        "manifest"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "businessDoc": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "questions": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "evidence": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "manifest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

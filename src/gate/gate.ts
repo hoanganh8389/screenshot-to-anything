@@ -54,13 +54,13 @@ export function parseQuestions(md: string): Array<{ id: string; impact: Impact; 
 }
 
 /** Write confirmation.json. The CLI only calls this after a person typed the code at a terminal. */
-export function confirm(dir: string, opts: { by: string; simulated?: boolean }): Confirmation {
+export function confirm(dir: string, opts: { by: string; simulated?: boolean; at?: string }): Confirmation {
   const manifest: Manifest = JSON.parse(read(dir, 'manifest.json'));
   if (opts.simulated && manifest.data !== 'synthetic') throw new Error('simulated approval is only for synthetic fixtures (capture notes "Data: synthetic")');
   if (!opts.by.trim()) throw new Error('confirm needs the name of the person who confirms');
   for (const f of Object.values(FILES)) if (!existsSync(join(dir, f))) throw new Error(`${f} is missing: run extract and draft first`);
   const c: Confirmation = {
-    schema: 's2a_confirmation@1', tool: `screenshot-to-anything ${VERSION}`, by: opts.by.trim().slice(0, 120), at: new Date().toISOString(),
+    schema: 's2a_confirmation@1', tool: `screenshot-to-anything ${VERSION}`, by: opts.by.trim().slice(0, 120), at: opts.simulated && opts.at ? opts.at : new Date().toISOString(),
     method: opts.simulated ? 'simulated-fixture' : 'terminal', simulated: !!opts.simulated,
     statement: opts.simulated
       ? 'SIMULATED approval written by a test fixture on synthetic data. Not a person\'s decision.'

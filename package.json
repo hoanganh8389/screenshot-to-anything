@@ -8,7 +8,9 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "fixtures": "node tests/fixtures/source/make.mjs"
+    "fixtures": "node tests/fixtures/source/make.mjs",
+    "test": "node --test --no-warnings --test-concurrency=1 tests/*.test.ts",
+    "build": "node --no-warnings scripts/build.mjs"
   },
   "devDependencies": {
     "playwright": "1.57.0"

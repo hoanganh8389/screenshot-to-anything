@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verify map",
+  "description": "Labels from the screenshots that the app shows under another name (maps) or leaves out on purpose (excluded), each with a reason.",
+  "type": "object",
+  "required": [
+    "schema",
+    "items"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_verify_map@1"
+    },
+    "note": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "maps": {
+            "type": "string",
+            "pattern": "^.{3,}$"
+          },
+          "excluded": {
+            "type": "string",
+            "pattern": "^.{3,}$"
+          }
+        }
+      }
+    }
+  }
+}

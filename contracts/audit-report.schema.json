@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Audit report",
+  "description": "Contradictions, rejected regions, unread images, instruction-like text, unresolved actions. Errors close the gate.",
+  "type": "object",
+  "required": [
+    "schema",
+    "ok",
+    "counts",
+    "findings"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_audit@1"
+    },
+    "ok": {
+      "type": "boolean"
+    },
+    "counts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "integer"
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "level",
+          "code",
+          "message"
+        ],
+        "properties": {
+          "level": {
+            "enum": [
+              "error",
+              "warn",
+              "info"
+            ]
+          },
+          "code": {
+            "type": "string",
+            "pattern": "^S2A-"
+          },
+          "message": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+            }
+          }
+        }
+      }
+    }
+  }
+}

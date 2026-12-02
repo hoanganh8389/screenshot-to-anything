@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Redaction report",
+  "description": "Derived images with their own hash; confirmed only by a person.",
+  "type": "object",
+  "required": [
+    "schema",
+    "note",
+    "images"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_redaction_report@1"
+    },
+    "note": {
+      "type": "string"
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "original",
+          "derived",
+          "derivedSha256",
+          "boxes",
+          "confirmed"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "original": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "derived": {
+            "type": "string",
+            "pattern": "^derived/IMG-\\d{3}\\.png$"
+          },
+          "derivedSha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "boxes": {
+            "type": "array"
+          },
+          "confirmed": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

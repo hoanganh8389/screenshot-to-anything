@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Traceability",
+  "description": "Business document lines (BR, AT, records, workflow) back to evidence and screenshot regions. The draft trace comes from draft, the final one from spec (documentSha256, confirmedEvidence).",
+  "type": "object",
+  "required": [
+    "schema",
+    "note",
+    "document",
+    "links"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_traceability@1"
+    },
+    "note": {
+      "type": "string"
+    },
+    "document": {
+      "const": "business-doc.md"
+    },
+    "documentSha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "confirmedEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+      }
+    },
+    "links": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "evidence",
+          "line"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "rule",
+              "test",
+              "record",
+              "workflow",
+              "report"
+            ]
+          },
+          "rules": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+            }
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^IMG-\\d{3}$"
+            }
+          },
+          "screens": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "evidence",
+                "image",
+                "bbox",
+                "text"
+              ],
+              "properties": {
+                "evidence": {
+                  "type": "string",
+                  "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                },
+                "image": {
+                  "type": "string",
+                  "pattern": "^IMG-\\d{3}$"
+                },
+                "bbox": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  }
+                },
+                "screen": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "line": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  }
+}

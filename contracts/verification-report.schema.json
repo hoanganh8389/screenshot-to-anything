@@ -1,0 +1,134 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verification report",
+  "description": "VERIFIED only inside the declared scope with every required check passing; PARTIAL lists what was excluded; BLOCKED says why.",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "scope",
+    "tool",
+    "environment",
+    "inputs",
+    "coverage",
+    "acceptance",
+    "reasons",
+    "notCompared"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_verification_report@1"
+    },
+    "status": {
+      "enum": [
+        "VERIFIED",
+        "PARTIAL",
+        "BLOCKED"
+      ]
+    },
+    "scope": {
+      "type": "string"
+    },
+    "tool": {
+      "type": "string"
+    },
+    "environment": {
+      "type": "object",
+      "required": [
+        "node",
+        "platform",
+        "date"
+      ]
+    },
+    "inputs": {
+      "type": "object",
+      "required": [
+        "app",
+        "screens",
+        "testReports",
+        "documentSha256",
+        "confirmation"
+      ]
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "total",
+        "matched",
+        "mapped",
+        "excluded",
+        "missing",
+        "requiredMissing",
+        "items"
+      ],
+      "properties": {
+        "total": {
+          "type": "integer"
+        },
+        "matched": {
+          "type": "integer"
+        },
+        "mapped": {
+          "type": "integer"
+        },
+        "excluded": {
+          "type": "integer"
+        },
+        "missing": {
+          "type": "integer"
+        },
+        "requiredMissing": {
+          "type": "integer"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "screen",
+              "kind",
+              "label",
+              "required",
+              "result"
+            ],
+            "properties": {
+              "result": {
+                "enum": [
+                  "matched",
+                  "mapped",
+                  "excluded",
+                  "missing"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "acceptance": {
+      "type": "object",
+      "required": [
+        "tests",
+        "passed",
+        "failed",
+        "skipped",
+        "required",
+        "covered",
+        "notCovered",
+        "failing"
+      ]
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notCompared": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

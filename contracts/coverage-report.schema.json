@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Coverage report",
+  "description": "Which screens and states were captured, and what is worth capturing next.",
+  "type": "object",
+  "required": [
+    "schema",
+    "basis",
+    "screens",
+    "advice"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_coverage@1"
+    },
+    "basis": {
+      "enum": [
+        "capture-notes",
+        "observations"
+      ]
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "screen",
+          "images",
+          "states",
+          "missing"
+        ],
+        "properties": {
+          "screen": {
+            "type": "string"
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^IMG-\\d{3}$"
+            }
+          },
+          "states": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "missing": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "advice": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

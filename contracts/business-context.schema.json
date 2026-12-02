@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Business context for the agent",
+  "description": "Labels and value shapes only: no cell values, no names, no instruction-like text.",
+  "type": "object",
+  "required": [
+    "schema",
+    "note",
+    "app",
+    "data",
+    "screens",
+    "hypotheses",
+    "transitions",
+    "unknowns"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_business_context@1"
+    },
+    "note": {
+      "type": "string"
+    },
+    "app": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "data": {
+      "type": "string"
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "entity",
+          "title",
+          "kind",
+          "states",
+          "fields",
+          "tables",
+          "actions",
+          "filters",
+          "messages",
+          "stateValues"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "entity": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "states": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fields": {
+            "type": "array"
+          },
+          "tables": {
+            "type": "array"
+          },
+          "actions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "filters": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "stateValues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "entity",
+          "expression",
+          "rows"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+          },
+          "entity": {
+            "type": "string"
+          },
+          "expression": {
+            "type": "string"
+          },
+          "rows": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array"
+    },
+    "unknowns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

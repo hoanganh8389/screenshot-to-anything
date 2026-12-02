@@ -363,7 +363,7 @@ export function extract(runDir: string, obs: Observations): Extraction {
     note: 'Compact context for the coding agent. Labels and value shapes only: no cell values, no names, no instruction-like text (see screenshot-evidence.json in the private run folder). Everything here is observed or inferred, not confirmed.',
     app: profile.app, data: manifest.data,
     screens: screens.map((s) => ({
-      id: s.id, entity: s.entity, title: safe(s.title), kind: s.kind, states: s.states,
+      id: s.id, entity: s.entity, title: s.entity, kind: s.kind, states: s.states,
       fields: s.fields.map((f) => ({ label: safe(f.label, f.evidence), type: f.valueType, ...(f.master ? { master: f.master } : {}), ...(f.required ? { required: true } : {}) })),
       tables: s.tables.map((t) => ({ columns: t.columns.map((c) => ({ label: safe(c.label, c.evidence), type: c.valueType, ...(c.master ? { master: c.master } : {}) })), rows: t.rows })),
       actions: s.actions.map((a) => safe(a.label, a.evidence)), filters: s.filters.map((f) => safe(f.label, f.evidence)),

@@ -53,7 +53,7 @@
     {
       "id": "SCR-02",
       "entity": "Goods receipt",
-      "title": "New goods receipt",
+      "title": "Goods receipt",
       "kind": "form",
       "states": [
         "create"
@@ -113,7 +113,7 @@
     {
       "id": "SCR-03",
       "entity": "Goods receipt",
-      "title": "Goods receipt GR-0007",
+      "title": "Goods receipt",
       "kind": "detail",
       "states": [
         "after-action"
@@ -171,7 +171,7 @@
     {
       "id": "SCR-04",
       "entity": "Goods issue",
-      "title": "New goods issue",
+      "title": "Goods issue",
       "kind": "form",
       "states": [
         "error"
@@ -231,7 +231,7 @@
     {
       "id": "SCR-05",
       "entity": "Stock card",
-      "title": "Stock card · P-100 Printer paper A4",
+      "title": "Stock card",
       "kind": "report",
       "states": [
         "report"

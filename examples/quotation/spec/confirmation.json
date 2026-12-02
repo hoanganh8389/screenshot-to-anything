@@ -2,7 +2,7 @@
   "schema": "s2a_confirmation@1",
   "tool": "screenshot-to-anything 0.1.0",
   "by": "fictional owner (synthetic example)",
-  "at": "2026-12-02T17:54:01.709Z",
+  "at": "2026-12-03T00:00:00.000Z",
   "method": "simulated-fixture",
   "simulated": true,
   "statement": "SIMULATED approval written by a test fixture on synthetic data. Not a person's decision.",

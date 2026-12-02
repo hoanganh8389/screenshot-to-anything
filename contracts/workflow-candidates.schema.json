@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workflow candidates",
+  "description": "Transitions seen by the person (observed, basis capture-note) apart from guesses (inferred, basis visual); state values from badges; what was not seen.",
+  "type": "object",
+  "required": [
+    "schema",
+    "transitions",
+    "stateValues",
+    "unresolved"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_workflow_candidates@1"
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "from",
+          "to",
+          "action",
+          "fromState",
+          "toState",
+          "basis",
+          "status",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+          },
+          "from": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^IMG-\\d{3}$"
+          },
+          "action": {
+            "type": "string"
+          },
+          "fromState": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "toState": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "basis": {
+            "enum": [
+              "capture-note",
+              "visual"
+            ]
+          },
+          "status": {
+            "enum": [
+              "observed",
+              "inferred",
+              "confirmed",
+              "unknown",
+              "rejected",
+              "conflicting"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+            }
+          }
+        }
+      }
+    },
+    "stateValues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "entity",
+          "values",
+          "evidence"
+        ],
+        "properties": {
+          "entity": {
+            "type": "string"
+          },
+          "values": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+            }
+          }
+        }
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

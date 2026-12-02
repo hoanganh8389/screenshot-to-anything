@@ -23,7 +23,7 @@ export function makeSpec(slice: string, opts: { quiet?: boolean } = {}) {
   draft(r.runDir);
   copyFileSync(join(here, 'owner', 'business-doc.md'), join(r.runDir, 'business-doc.md'));
   copyFileSync(join(here, 'owner', 'questions.md'), join(r.runDir, 'questions.md'));
-  confirm(r.runDir, { by: 'fictional owner (synthetic example)', simulated: true });
+  confirm(r.runDir, { by: 'fictional owner (synthetic example)', simulated: true, at: '2026-12-03T00:00:00.000Z' }); // fixed time: the rebuild is byte-for-byte reproducible
   const g = gate(r.runDir, { source: shots });
   const s = spec(r.runDir, { source: shots });
   if (!s.gate.ready) throw new Error(`gate not open for ${slice}:\n${g.findings.filter((f) => f.level === 'error').map((f) => `  ${f.code} ${f.message}`).join('\n')}`);

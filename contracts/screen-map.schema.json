@@ -1,0 +1,368 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Screen map",
+  "description": "Screenshots grouped into screens (same record type and kind), with fields, tables, actions, filters, messages and state values.",
+  "type": "object",
+  "required": [
+    "schema",
+    "app",
+    "nav",
+    "screens"
+  ],
+  "properties": {
+    "schema": {
+      "const": "s2a_screen_map@1"
+    },
+    "app": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nav": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "label",
+          "evidence"
+        ],
+        "properties": {
+          "label": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+            }
+          }
+        }
+      }
+    },
+    "screens": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "entity",
+          "title",
+          "kind",
+          "images",
+          "states",
+          "fields",
+          "tables",
+          "actions",
+          "filters",
+          "search",
+          "messages",
+          "stateValues"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^SCR-\\d{2}$"
+          },
+          "entity": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "list",
+              "form",
+              "detail",
+              "report",
+              "other"
+            ]
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^IMG-\\d{3}$"
+            }
+          },
+          "states": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "valueType",
+                "required",
+                "samples",
+                "evidence"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "valueType": {
+                  "enum": [
+                    "text",
+                    "code",
+                    "number",
+                    "money",
+                    "percent",
+                    "date",
+                    "enum",
+                    "bool",
+                    "ref"
+                  ]
+                },
+                "master": {
+                  "type": "string"
+                },
+                "required": {
+                  "type": "boolean"
+                },
+                "samples": {
+                  "type": "integer"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "tables": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "columns",
+                "rows",
+                "evidence"
+              ],
+              "properties": {
+                "columns": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "label",
+                      "valueType",
+                      "required",
+                      "samples",
+                      "evidence"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string"
+                      },
+                      "valueType": {
+                        "enum": [
+                          "text",
+                          "code",
+                          "number",
+                          "money",
+                          "percent",
+                          "date",
+                          "enum",
+                          "bool",
+                          "ref"
+                        ]
+                      },
+                      "master": {
+                        "type": "string"
+                      },
+                      "required": {
+                        "type": "boolean"
+                      },
+                      "samples": {
+                        "type": "integer"
+                      },
+                      "evidence": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                        }
+                      }
+                    }
+                  }
+                },
+                "rows": {
+                  "type": "integer"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "actions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "evidence"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "filters": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "evidence"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "search": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "evidence"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "stateValues": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "evidence"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "totals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label",
+                "evidence"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          },
+          "messages": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "text",
+                "kind",
+                "evidence"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "kind": {
+                  "enum": [
+                    "alert",
+                    "empty-state"
+                  ]
+                },
+                "state": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "evidence": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "pattern": "^(EV-\\d{3,}|IMG-\\d{3})$"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

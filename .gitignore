@@ -18,3 +18,4 @@ research/poc/node_modules/
 !examples/*/app/screens/*.png
 examples/*/app/test-results/
 examples/*/app/playwright-report/
+.release/

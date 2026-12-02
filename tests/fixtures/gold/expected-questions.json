@@ -1,0 +1,28 @@
+{
+  "schema": "s2a_expected_questions@1",
+  "note": "Critical questions a careful analyst would ask from these synthetic screenshots. Written by the tool's author AFTER the tool existed: an optimistic, biased yardstick. Replace with an independent analyst's list before quoting recall.",
+  "quotation": [
+    { "id": "discount-limit", "impact": "money", "match": "Chiết khấu không được vượt quá 30%" },
+    { "id": "amount-formula", "impact": "money", "match": "Thành tiền = Số lượng × Đơn giá" },
+    { "id": "total", "impact": "money", "match": "BR-\\d+: is the total exactly the sum" },
+    { "id": "currency", "impact": "money", "match": "Which currency" },
+    { "id": "number-unique", "impact": "identity", "match": "Số báo giá: is it unique" },
+    { "id": "customer-master", "impact": "identity", "match": "Khách hàng: is it the shared" },
+    { "id": "lock-after-send", "impact": "data-loss", "match": "after this action, what is locked" },
+    { "id": "delete", "impact": "data-loss", "match": "\"Xóa\" do" },
+    { "id": "who-sees", "impact": "security", "match": "who can see and change" },
+    { "id": "won-lost", "impact": "workflow", "match": "become \"Thắng\"" },
+    { "id": "price-source", "impact": "money", "match": "Đơn giá.*(typed|computed|price list)" }
+  ],
+  "inventory": [
+    { "id": "balance", "impact": "money", "match": "Balance = previous Balance" },
+    { "id": "lock-after-post", "impact": "data-loss", "match": "after this action, what is locked" },
+    { "id": "issue-above-stock", "impact": "money", "match": "Quantity exceeds stock on hand" },
+    { "id": "on-hand-computed", "impact": "money", "match": "On hand: typed by people, or computed" },
+    { "id": "number-unique", "impact": "identity", "match": "Receipt no.: is it unique" },
+    { "id": "item-master", "impact": "identity", "match": "Item code: is it the shared" },
+    { "id": "who-posts", "impact": "security", "match": "Goods receipt: who can see and change" },
+    { "id": "negative-stock", "impact": "money", "match": "below zero" },
+    { "id": "cancel-posted", "impact": "data-loss", "match": "cancel" }
+  ]
+}

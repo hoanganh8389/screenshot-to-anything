@@ -1,23 +1,59 @@
 {
   "name": "screenshot-to-anything",
-  "version": "0.0.0",
-  "private": true,
+  "version": "0.1.0",
+  "description": "Screenshot to app: read screenshots of the software you rent, recover its business rules with evidence, confirm them, and rebuild your own app on OpenSilk with Clone Everything. Start with 90% done (target). Just add your screenshots.",
   "type": "module",
   "license": "MIT",
+  "bin": {
+    "screenshot-to-anything": "./dist/cli.js",
+    "s2a": "./dist/cli.js"
+  },
+  "exports": {
+    ".": "./dist/mod.js"
+  },
   "engines": {
     "node": ">=22.18"
   },
+  "files": [
+    "dist/",
+    "SKILL.md",
+    "skills/",
+    "contracts/",
+    "README.md",
+    "README.vi.md",
+    "LICENSE",
+    "SECURITY.md",
+    "PRIVACY.md"
+  ],
   "scripts": {
-    "fixtures": "node tests/fixtures/source/make.mjs",
     "test": "node --test --no-warnings --test-concurrency=1 tests/*.test.ts",
-    "build": "node --no-warnings scripts/build.mjs"
+    "test:junit": "node --test --no-warnings --test-concurrency=1 --test-reporter=spec --test-reporter-destination=stdout --test-reporter=junit --test-reporter-destination=.reports/core.xml tests/*.test.ts",
+    "build": "node --no-warnings scripts/build.mjs",
+    "prepare": "node --no-warnings scripts/build.mjs",
+    "fixtures": "node tests/fixtures/source/make.mjs",
+    "bench": "node --no-warnings benchmarks/run.ts"
+  },
+  "dependencies": {
+    "clone-everything": "github:hoanganh8389/clone-everything#3f59c4a795c8c0eea1db10cbd9cbe9db18b4a107",
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0"
   },
   "devDependencies": {
     "playwright": "1.57.0"
   },
-  "dependencies": {
-    "clone-everything": "github:hoanganh8389/clone-everything#3f59c4a795c8c0eea1db10cbd9cbe9db18b4a107",
-    "jpeg-js": "^0.4.4",
-    "pngjs": "^7.0.0"
-  }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hoanganh8389/screenshot-to-anything.git"
+  },
+  "homepage": "https://github.com/hoanganh8389/screenshot-to-anything#readme",
+  "keywords": [
+    "screenshot-to-app",
+    "screenshot-to-code",
+    "vibe-coding",
+    "agent-skills",
+    "business-software",
+    "opensilk",
+    "clone-everything",
+    "saas-alternative"
+  ]
 }

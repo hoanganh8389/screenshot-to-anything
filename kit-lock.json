@@ -1,0 +1,19 @@
+{
+  "schema": "s2a_kit_lock@1",
+  "readOn": "2026-12-03",
+  "note": "Upstream versions this release was built and tested against (P0). Never build from a floating main; change this file in a PR with the reason.",
+  "cloneEverything": { "repo": "hoanganh8389/clone-everything", "version": "0.2.0", "commit": "3f59c4a795c8c0eea1db10cbd9cbe9db18b4a107", "license": "MIT", "use": "runtime dependency: checkDoc, toSpec, acceptanceChecklist, buildReportSkeleton" },
+  "openSilk": { "repo": "hoanganh8389/open-silk", "release": "v0.7.8", "commit": "b880b16", "license": "GPL-2.0-or-later", "packages": { "@bizcity/platform": "b5d5ea839cc1fa72…", "@bizcity/web-shell": "0aee1526b3a0d552…", "@bizcity/contracts": "866d2410c5f7541d…" }, "use": "the two example apps (release tarballs)" },
+  "excelToAnything": { "repo": "hoanganh8389/excel-to-anything", "commit": "53faae5", "use": "reference for conventions (input adapter, gate, verify, examples); no code dependency" },
+  "kits": {
+    "opensilk-agent-kit": { "commit": "7e15010", "pinsCore": "open-silk v0.7.0", "note": "the examples use core v0.7.8 directly; the kit still pins v0.7.0 (upstream gap)" },
+    "opensilk-crm-kit": { "commit": "e68a424" },
+    "opensilk-accounting-kit": { "commit": "e3e3aff" },
+    "opensilk-erp-kit": { "commit": "872f799" },
+    "opensilk-skills": { "commit": "70608dd" },
+    "opensilk-growth": { "commit": "b0cdf5a" },
+    "opensilk-benchmarks": { "commit": "dc3c466" }
+  },
+  "runtime": { "pngjs": { "npm": "7.0.0", "license": "MIT", "role": "decode / encode PNG for redaction" }, "jpeg-js": { "npm": "0.4.4", "license": "BSD-3-Clause", "role": "decode JPEG for redaction" } },
+  "dev": { "playwright": { "npm": "1.57.0", "license": "Apache-2.0", "role": "fixtures, E2E of the example apps" }, "tesseract.js": { "npm": "6.0.1", "license": "Apache-2.0", "role": "PoC only (research/poc), not shipped" } }
+}

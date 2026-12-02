@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="AT-1: valid until defaults to quote date + 15 days; an earlier date is refused" time="1.328492" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-2: total follows the lines (8.190.000, then 4.790.000 after removing a line)" time="0.107946" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-3: line amounts are computed by the server, rounded to whole đồng" time="0.077638" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-4: discount 30 accepted, 35 refused with the message seen on the screenshot" time="0.060110" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-5: a sent quotation is locked (app and database)" time="0.091571" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-6: a quotation without customer is refused and names the field" time="0.003025" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-7: quotation number is unique and has the BG-#### format" time="0.032830" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-8: a quotation without lines cannot be sent" time="0.033550" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-9: an item missing from the price list, or priced 0, is refused" time="0.052625" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-10: delete = archive, only for drafts" time="0.129776" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-11: won / lost only from sent" time="0.104751" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-12: only the sales manager edits the price list" time="0.019134" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="security: another tenant sees none of these quotations" time="0.038082" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="security: without a key nothing is readable" time="0.000786" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="integrity: status and total cannot be typed" time="0.071083" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="integrity: the same Idempotency-Key adds a line once" time="0.054742" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="integration: sending writes quote.quotation.sent to the outbox and evidence to the audit log" time="0.058154" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
-	<testcase name="AT-1 (domain): valid until defaults to quote date + 15 days and may not be before it" time="0.001895" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-2 (domain): total = sum of the line amounts (03-chi-tiet-bao-gia-nhap.png: 8.190.000)" time="0.000302" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-3 (domain): amount = qty × price × (1 − discount%), rounded to whole đồng, half up" time="0.000203" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-4 (domain): discount 0 to 30 is accepted, above 30 refused with the screenshot message" time="0.000163" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-5 (domain): only a draft can change" time="0.000154" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-8 (domain): a quotation without lines cannot be sent" time="0.000125" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-9 (domain): an item without a price is refused" time="0.000177" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
-	<testcase name="AT-11 (domain): won / lost only from sent" time="0.000127" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-1: valid until defaults to quote date + 15 days; an earlier date is refused" time="1.864380" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-2: total follows the lines (8.190.000, then 4.790.000 after removing a line)" time="0.105524" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-3: line amounts are computed by the server, rounded to whole đồng" time="0.072964" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-4: discount 30 accepted, 35 refused with the message seen on the screenshot" time="0.047724" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-5: a sent quotation is locked (app and database)" time="0.073604" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-6: a quotation without customer is refused and names the field" time="0.001611" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-7: quotation number is unique and has the BG-#### format" time="0.027219" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-8: a quotation without lines cannot be sent" time="0.028133" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-9: an item missing from the price list, or priced 0, is refused" time="0.037539" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-10: delete = archive, only for drafts" time="0.114778" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-11: won / lost only from sent" time="0.082496" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-12: only the sales manager edits the price list" time="0.014734" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="security: another tenant sees none of these quotations" time="0.029321" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="security: without a key nothing is readable" time="0.000757" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="integrity: status and total cannot be typed" time="0.055546" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="integrity: the same Idempotency-Key adds a line once" time="0.045011" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="integration: sending writes quote.quotation.sent to the outbox and evidence to the audit log" time="0.053180" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\app.test.ts"/>
+	<testcase name="AT-1 (domain): valid until defaults to quote date + 15 days and may not be before it" time="0.002002" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-2 (domain): total = sum of the line amounts (03-chi-tiet-bao-gia-nhap.png: 8.190.000)" time="0.000334" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-3 (domain): amount = qty × price × (1 − discount%), rounded to whole đồng, half up" time="0.000219" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-4 (domain): discount 0 to 30 is accepted, above 30 refused with the screenshot message" time="0.000197" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-5 (domain): only a draft can change" time="0.000171" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-8 (domain): a quotation without lines cannot be sent" time="0.000176" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-9 (domain): an item without a price is refused" time="0.000226" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
+	<testcase name="AT-11 (domain): won / lost only from sent" time="0.000162" classname="test" file="D:\projects\screenshot-to-anything\examples\quotation\app\test\domain.test.ts"/>
 	<!-- tests 25 -->
 	<!-- suites 0 -->
 	<!-- pass 25 -->
@@ -32,5 +32,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 4685.5361 -->
+	<!-- duration_ms 7039.9888 -->
 </testsuites>

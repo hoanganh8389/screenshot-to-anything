@@ -227,6 +227,12 @@ export function draftBusinessDoc(x: Pick<Extraction, 'screenMap' | 'workflow' | 
     if (f.valueType === 'ref' && (f.master ?? masterOf(f.label))) ask('identity', `${s.entity} · ${f.label}: is it the shared ${f.master ?? masterOf(f.label)} list, or free text?`, f.evidence.slice(0, 2));
     if (s.kind === 'list' && (f.valueType === 'money' || f.valueType === 'number') && !x.hypotheses.some((h) => h.target === f.label)) ask('money', `${s.entity} · ${f.label}: typed by people, or computed from other records (which ones)?`, f.evidence.slice(0, 2));
   }
+  // a money column shown on a form but never typed there (no input under it) comes from somewhere: ask where
+  for (const s of screens.filter((s) => s.kind === 'form')) for (const c of s.tables[0]?.columns ?? []) {
+    if (c.valueType !== 'money' || x.hypotheses.some((h) => h.target === c.label)) continue;
+    const typed = c.evidence.some((id) => ev.get(id)?.component === 'input');
+    if (!typed) ask('money', `${s.entity} · ${c.label} is shown on the form but not typed there: where does it come from (a price list, another record), and can people change it?`, c.evidence.slice(0, 3));
+  }
   const moneyFields = screens.flatMap((s) => [...s.fields, ...s.tables.flatMap((t) => t.columns)]).filter((f) => f.valueType === 'money');
   if (moneyFields.length) ask('money', `Which currency, and how many decimals are kept for ${[...new Set(moneyFields.map((f) => f.label))].slice(0, 4).join(', ')}?`, moneyFields.flatMap((f) => f.evidence.slice(0, 1)));
   for (const [, group] of entities) {

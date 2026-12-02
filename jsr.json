@@ -1,0 +1,19 @@
+{
+  "name": "@opensilk/screenshot-to-anything",
+  "version": "0.1.0",
+  "license": "MIT",
+  "exports": {
+    ".": "./mod.ts"
+  },
+  "publish": {
+    "include": [
+      "mod.ts",
+      "src/**/*.ts",
+      "contracts/*.json",
+      "README.md",
+      "LICENSE",
+      "SKILL.md",
+      "skills/**/*.md"
+    ]
+  }
+}

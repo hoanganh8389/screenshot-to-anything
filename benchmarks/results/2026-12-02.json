@@ -1,0 +1,100 @@
+{
+  "schema": "s2a_benchmark@1",
+  "date": "2026-12-02",
+  "node": "v24.15.0",
+  "fixtures": "synthetic (tests/fixtures/source/screens.mjs)",
+  "slices": [
+    {
+      "slice": "quotation",
+      "images": 6,
+      "reading": {
+        "agent": {
+          "textRecall": 0.979,
+          "groundedRecall": 0.974,
+          "precision": 0.945,
+          "componentAccuracy": 0.995,
+          "stateAccuracy": 1,
+          "goldElements": 194
+        },
+        "tesseract": {
+          "textRecall": 0.758,
+          "groundedRecall": 0.706,
+          "wordPrecision": 0.861,
+          "goldElements": 194
+        }
+      },
+      "screens": {
+        "expected": 3,
+        "found": 3,
+        "exact": 3
+      },
+      "hypotheses": {
+        "proposed": 3,
+        "keptByOwner": 3,
+        "dropped": 0,
+        "list": [
+          "Hiệu lực đến = Ngày báo giá + 15 days",
+          "Tổng cộng = sum of Thành tiền",
+          "Thành tiền = Số lượng × Đơn giá × (1 − Chiết khấu %)"
+        ]
+      },
+      "questions": {
+        "total": 20,
+        "blocking": 12,
+        "expectedCritical": 11,
+        "recalled": 11,
+        "missed": []
+      },
+      "timeMs": {
+        "inspect": 25,
+        "extract": 31,
+        "draft": 12
+      }
+    },
+    {
+      "slice": "inventory",
+      "images": 5,
+      "reading": {
+        "agent": {
+          "textRecall": 0.946,
+          "groundedRecall": 0.946,
+          "precision": 0.91,
+          "componentAccuracy": 1,
+          "stateAccuracy": 1,
+          "goldElements": 129
+        },
+        "tesseract": {
+          "textRecall": 0.829,
+          "groundedRecall": 0.744,
+          "wordPrecision": 0.868,
+          "goldElements": 129
+        }
+      },
+      "screens": {
+        "expected": 5,
+        "found": 5,
+        "exact": 5
+      },
+      "hypotheses": {
+        "proposed": 1,
+        "keptByOwner": 1,
+        "dropped": 0,
+        "list": [
+          "Balance = previous Balance + In − Out"
+        ]
+      },
+      "questions": {
+        "total": 17,
+        "blocking": 16,
+        "expectedCritical": 9,
+        "recalled": 9,
+        "missed": []
+      },
+      "timeMs": {
+        "inspect": 13,
+        "extract": 13,
+        "draft": 6
+      }
+    }
+  ]
+}

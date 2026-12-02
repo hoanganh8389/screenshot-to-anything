@@ -1,0 +1,2056 @@
+{
+ "schema": "s2a_gold@1",
+ "slice": "quotation",
+ "lang": "vi",
+ "note": "Gold labels written from the DOM of the synthetic screens (tests/fixtures/source/screens.mjs). bbox = [x, y, width, height] in CSS pixels of a 1280x800 viewport, origin top-left.",
+ "screens": [
+  {
+   "id": "S01",
+   "file": "01-danh-sach-bao-gia.png",
+   "title": "Danh sách báo giá",
+   "state": "list",
+   "elements": [
+    {
+     "component": "app-title",
+     "text": "Bán Hàng Mẫu",
+     "bbox": [
+      16,
+      13,
+      111,
+      22
+     ]
+    },
+    {
+     "component": "banner",
+     "text": "DỮ LIỆU MẪU",
+     "bbox": [
+      1175,
+      14,
+      89,
+      21
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Tổng quan",
+     "bbox": [
+      0,
+      60,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo giá",
+     "bbox": [
+      0,
+      96,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Bảng giá",
+     "bbox": [
+      0,
+      131,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Khách hàng",
+     "bbox": [
+      0,
+      167,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo cáo",
+     "bbox": [
+      0,
+      202,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "heading",
+     "text": "Báo giá",
+     "bbox": [
+      224,
+      68,
+      1032,
+      28
+     ]
+    },
+    {
+     "component": "search",
+     "text": "Tìm số báo giá, khách hàng",
+     "bbox": [
+      224,
+      113,
+      280,
+      34
+     ]
+    },
+    {
+     "component": "filter",
+     "text": "Trạng thái: Tất cả",
+     "bbox": [
+      512,
+      112,
+      143,
+      35
+     ]
+    },
+    {
+     "component": "button",
+     "text": "+ Tạo báo giá",
+     "bbox": [
+      1140,
+      113,
+      116,
+      34
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Số báo giá",
+     "bbox": [
+      225,
+      160,
+      142,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Khách hàng",
+     "bbox": [
+      366,
+      160,
+      274,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Ngày báo giá",
+     "bbox": [
+      640,
+      160,
+      169,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Hiệu lực đến",
+     "bbox": [
+      809,
+      160,
+      162,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Tổng tiền",
+     "bbox": [
+      971,
+      160,
+      148,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Trạng thái",
+     "bbox": [
+      1119,
+      160,
+      137,
+      35
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "BG-0001",
+     "bbox": [
+      225,
+      195,
+      142,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "Công ty Mẫu An Bình",
+     "bbox": [
+      366,
+      195,
+      274,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "01/12/2026",
+     "bbox": [
+      640,
+      195,
+      169,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "16/12/2026",
+     "bbox": [
+      809,
+      195,
+      162,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "8.190.000",
+     "bbox": [
+      971,
+      195,
+      148,
+      37
+     ]
+    },
+    {
+     "component": "badge",
+     "text": "Nháp",
+     "bbox": [
+      1129,
+      204,
+      45,
+      19
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "BG-0002",
+     "bbox": [
+      225,
+      231,
+      142,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "Cửa hàng Thử Nghiệm",
+     "bbox": [
+      366,
+      231,
+      274,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "28/11/2026",
+     "bbox": [
+      640,
+      231,
+      169,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "13/12/2026",
+     "bbox": [
+      809,
+      231,
+      162,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "5.100.000",
+     "bbox": [
+      971,
+      231,
+      148,
+      37
+     ]
+    },
+    {
+     "component": "badge",
+     "text": "Đã gửi",
+     "bbox": [
+      1129,
+      241,
+      51,
+      19
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "BG-0003",
+     "bbox": [
+      225,
+      268,
+      142,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "Công ty Mẫu An Bình",
+     "bbox": [
+      366,
+      268,
+      274,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "20/11/2026",
+     "bbox": [
+      640,
+      268,
+      169,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "05/12/2026",
+     "bbox": [
+      809,
+      268,
+      162,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "12.400.000",
+     "bbox": [
+      971,
+      268,
+      148,
+      37
+     ]
+    },
+    {
+     "component": "badge",
+     "text": "Thắng",
+     "bbox": [
+      1129,
+      278,
+      49,
+      19
+     ]
+    },
+    {
+     "component": "pager",
+     "text": "1–3 / 3",
+     "bbox": [
+      224,
+      314,
+      1032,
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "file": "02-tao-bao-gia.png",
+   "title": "Tạo báo giá",
+   "state": "create",
+   "elements": [
+    {
+     "component": "app-title",
+     "text": "Bán Hàng Mẫu",
+     "bbox": [
+      16,
+      13,
+      111,
+      22
+     ]
+    },
+    {
+     "component": "banner",
+     "text": "DỮ LIỆU MẪU",
+     "bbox": [
+      1175,
+      14,
+      89,
+      21
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Tổng quan",
+     "bbox": [
+      0,
+      60,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo giá",
+     "bbox": [
+      0,
+      96,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Bảng giá",
+     "bbox": [
+      0,
+      131,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Khách hàng",
+     "bbox": [
+      0,
+      167,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo cáo",
+     "bbox": [
+      0,
+      202,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "heading",
+     "text": "Tạo báo giá",
+     "bbox": [
+      224,
+      68,
+      1032,
+      28
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Số báo giá",
+     "bbox": [
+      241,
+      137,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "input",
+     "text": "BG-0004",
+     "bbox": [
+      413,
+      129,
+      220,
+      34
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Khách hàng",
+     "bbox": [
+      746,
+      137,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "input",
+     "text": "Công ty Mẫu An Bình",
+     "bbox": [
+      918,
+      129,
+      220,
+      34
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Ngày báo giá",
+     "bbox": [
+      241,
+      180,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "input",
+     "text": "02/12/2026",
+     "bbox": [
+      413,
+      173,
+      220,
+      34
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Hiệu lực đến",
+     "bbox": [
+      746,
+      180,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "input",
+     "text": "17/12/2026",
+     "bbox": [
+      918,
+      173,
+      220,
+      34
+     ]
+    },
+    {
+     "component": "column",
+     "text": "STT",
+     "bbox": [
+      225,
+      240,
+      72,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Mặt hàng",
+     "bbox": [
+      297,
+      240,
+      377,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Số lượng",
+     "bbox": [
+      674,
+      240,
+      137,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Đơn giá",
+     "bbox": [
+      811,
+      240,
+      135,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Chiết khấu %",
+     "bbox": [
+      946,
+      240,
+      167,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Thành tiền",
+     "bbox": [
+      1113,
+      240,
+      143,
+      35
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1",
+     "bbox": [
+      225,
+      275,
+      72,
+      51
+     ]
+    },
+    {
+     "component": "input",
+     "text": "00123 · Bàn làm việc",
+     "bbox": [
+      307,
+      283,
+      200,
+      34
+     ]
+    },
+    {
+     "component": "input",
+     "text": "2",
+     "bbox": [
+      741,
+      283,
+      60,
+      34
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1.500.000",
+     "bbox": [
+      811,
+      275,
+      135,
+      51
+     ]
+    },
+    {
+     "component": "input",
+     "text": "10",
+     "bbox": [
+      1043,
+      283,
+      60,
+      34
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.700.000",
+     "bbox": [
+      1113,
+      275,
+      143,
+      51
+     ]
+    },
+    {
+     "component": "button",
+     "text": "+ Thêm dòng",
+     "bbox": [
+      224,
+      334,
+      115,
+      34
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Hủy",
+     "bbox": [
+      1106,
+      334,
+      55,
+      34
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Lưu nháp",
+     "bbox": [
+      1168,
+      334,
+      88,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "file": "03-chi-tiet-bao-gia-nhap.png",
+   "title": "Chi tiết báo giá BG-0001",
+   "state": "detail",
+   "elements": [
+    {
+     "component": "app-title",
+     "text": "Bán Hàng Mẫu",
+     "bbox": [
+      16,
+      13,
+      111,
+      22
+     ]
+    },
+    {
+     "component": "banner",
+     "text": "DỮ LIỆU MẪU",
+     "bbox": [
+      1175,
+      14,
+      89,
+      21
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Tổng quan",
+     "bbox": [
+      0,
+      60,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo giá",
+     "bbox": [
+      0,
+      96,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Bảng giá",
+     "bbox": [
+      0,
+      131,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Khách hàng",
+     "bbox": [
+      0,
+      167,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo cáo",
+     "bbox": [
+      0,
+      202,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "heading",
+     "text": "Báo giá BG-0001 Nháp",
+     "bbox": [
+      224,
+      68,
+      1032,
+      28
+     ]
+    },
+    {
+     "component": "badge",
+     "text": "Nháp",
+     "bbox": [
+      386,
+      76,
+      47,
+      19
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Khách hàng",
+     "bbox": [
+      241,
+      130,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "Công ty Mẫu An Bình",
+     "bbox": [
+      413,
+      129,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Người lập",
+     "bbox": [
+      746,
+      130,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "Nhân viên A",
+     "bbox": [
+      918,
+      129,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Ngày báo giá",
+     "bbox": [
+      241,
+      159,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "01/12/2026",
+     "bbox": [
+      413,
+      159,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Hiệu lực đến",
+     "bbox": [
+      746,
+      159,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "16/12/2026",
+     "bbox": [
+      918,
+      159,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "column",
+     "text": "STT",
+     "bbox": [
+      225,
+      212,
+      84,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Mặt hàng",
+     "bbox": [
+      308,
+      212,
+      288,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Số lượng",
+     "bbox": [
+      596,
+      212,
+      145,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Đơn giá",
+     "bbox": [
+      741,
+      212,
+      156,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Chiết khấu %",
+     "bbox": [
+      898,
+      212,
+      193,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Thành tiền",
+     "bbox": [
+      1091,
+      212,
+      165,
+      35
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1",
+     "bbox": [
+      225,
+      247,
+      84,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00123 · Bàn làm việc",
+     "bbox": [
+      308,
+      247,
+      288,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2",
+     "bbox": [
+      596,
+      247,
+      145,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1.500.000",
+     "bbox": [
+      741,
+      247,
+      156,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "10",
+     "bbox": [
+      898,
+      247,
+      193,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.700.000",
+     "bbox": [
+      1091,
+      247,
+      165,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2",
+     "bbox": [
+      225,
+      283,
+      84,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00456 · Ghế xoay",
+     "bbox": [
+      308,
+      283,
+      288,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "4",
+     "bbox": [
+      596,
+      283,
+      145,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "850.000",
+     "bbox": [
+      741,
+      283,
+      156,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "0",
+     "bbox": [
+      898,
+      283,
+      193,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "3.400.000",
+     "bbox": [
+      1091,
+      283,
+      165,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "3",
+     "bbox": [
+      225,
+      320,
+      84,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00789 · Tủ hồ sơ",
+     "bbox": [
+      308,
+      320,
+      288,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1",
+     "bbox": [
+      596,
+      320,
+      145,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.200.000",
+     "bbox": [
+      741,
+      320,
+      156,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "5",
+     "bbox": [
+      898,
+      320,
+      193,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.090.000",
+     "bbox": [
+      1091,
+      320,
+      165,
+      37
+     ]
+    },
+    {
+     "component": "total-label",
+     "text": "Tổng cộng",
+     "bbox": [
+      1092,
+      367,
+      71,
+      21
+     ]
+    },
+    {
+     "component": "total-value",
+     "text": "8.190.000",
+     "bbox": [
+      1187,
+      367,
+      69,
+      21
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Sửa",
+     "bbox": [
+      224,
+      398,
+      53,
+      34
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Xóa",
+     "bbox": [
+      285,
+      398,
+      54,
+      34
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Gửi khách hàng",
+     "bbox": [
+      1129,
+      398,
+      127,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "file": "04-loi-chiet-khau.png",
+   "title": "Lỗi chiết khấu",
+   "state": "error",
+   "elements": [
+    {
+     "component": "app-title",
+     "text": "Bán Hàng Mẫu",
+     "bbox": [
+      16,
+      13,
+      111,
+      22
+     ]
+    },
+    {
+     "component": "banner",
+     "text": "DỮ LIỆU MẪU",
+     "bbox": [
+      1175,
+      14,
+      89,
+      21
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Tổng quan",
+     "bbox": [
+      0,
+      60,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo giá",
+     "bbox": [
+      0,
+      96,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Bảng giá",
+     "bbox": [
+      0,
+      131,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Khách hàng",
+     "bbox": [
+      0,
+      167,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo cáo",
+     "bbox": [
+      0,
+      202,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "heading",
+     "text": "Sửa báo giá BG-0001",
+     "bbox": [
+      224,
+      68,
+      1032,
+      28
+     ]
+    },
+    {
+     "component": "alert",
+     "text": "Chiết khấu không được vượt quá 30%.",
+     "bbox": [
+      224,
+      112,
+      1032,
+      42
+     ]
+    },
+    {
+     "component": "column",
+     "text": "STT",
+     "bbox": [
+      225,
+      166,
+      82,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Mặt hàng",
+     "bbox": [
+      307,
+      166,
+      285,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Số lượng",
+     "bbox": [
+      592,
+      166,
+      156,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Đơn giá",
+     "bbox": [
+      748,
+      166,
+      154,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Chiết khấu %",
+     "bbox": [
+      902,
+      166,
+      191,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Thành tiền",
+     "bbox": [
+      1093,
+      166,
+      163,
+      35
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1",
+     "bbox": [
+      225,
+      201,
+      82,
+      51
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00123 · Bàn làm việc",
+     "bbox": [
+      307,
+      201,
+      285,
+      51
+     ]
+    },
+    {
+     "component": "input",
+     "text": "2",
+     "bbox": [
+      678,
+      210,
+      60,
+      34
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1.500.000",
+     "bbox": [
+      748,
+      201,
+      154,
+      51
+     ]
+    },
+    {
+     "component": "input",
+     "text": "35",
+     "bbox": [
+      1023,
+      210,
+      60,
+      34
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "—",
+     "bbox": [
+      1093,
+      201,
+      163,
+      51
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Hủy",
+     "bbox": [
+      1106,
+      260,
+      55,
+      34
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Lưu nháp",
+     "bbox": [
+      1168,
+      260,
+      88,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "file": "05-bao-gia-da-gui.png",
+   "title": "Báo giá đã gửi",
+   "state": "after-action",
+   "elements": [
+    {
+     "component": "app-title",
+     "text": "Bán Hàng Mẫu",
+     "bbox": [
+      16,
+      13,
+      111,
+      22
+     ]
+    },
+    {
+     "component": "banner",
+     "text": "DỮ LIỆU MẪU",
+     "bbox": [
+      1175,
+      14,
+      89,
+      21
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Tổng quan",
+     "bbox": [
+      0,
+      60,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo giá",
+     "bbox": [
+      0,
+      96,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Bảng giá",
+     "bbox": [
+      0,
+      131,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Khách hàng",
+     "bbox": [
+      0,
+      167,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo cáo",
+     "bbox": [
+      0,
+      202,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "heading",
+     "text": "Báo giá BG-0001 Đã gửi",
+     "bbox": [
+      224,
+      68,
+      1032,
+      28
+     ]
+    },
+    {
+     "component": "badge",
+     "text": "Đã gửi",
+     "bbox": [
+      386,
+      76,
+      53,
+      19
+     ]
+    },
+    {
+     "component": "alert",
+     "text": "Báo giá đã gửi khách hàng. Không sửa được nội dung.",
+     "bbox": [
+      224,
+      112,
+      1032,
+      42
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Khách hàng",
+     "bbox": [
+      241,
+      183,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "Công ty Mẫu An Bình",
+     "bbox": [
+      413,
+      183,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Người lập",
+     "bbox": [
+      746,
+      183,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "Nhân viên A",
+     "bbox": [
+      918,
+      183,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Ngày báo giá",
+     "bbox": [
+      241,
+      213,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "01/12/2026",
+     "bbox": [
+      413,
+      212,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "field-label",
+     "text": "Hiệu lực đến",
+     "bbox": [
+      746,
+      213,
+      160,
+      18
+     ]
+    },
+    {
+     "component": "value",
+     "text": "16/12/2026",
+     "bbox": [
+      918,
+      212,
+      321,
+      20
+     ]
+    },
+    {
+     "component": "column",
+     "text": "STT",
+     "bbox": [
+      225,
+      265,
+      84,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Mặt hàng",
+     "bbox": [
+      308,
+      265,
+      288,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Số lượng",
+     "bbox": [
+      596,
+      265,
+      145,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Đơn giá",
+     "bbox": [
+      741,
+      265,
+      156,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Chiết khấu %",
+     "bbox": [
+      898,
+      265,
+      193,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Thành tiền",
+     "bbox": [
+      1091,
+      265,
+      165,
+      35
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1",
+     "bbox": [
+      225,
+      300,
+      84,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00123 · Bàn làm việc",
+     "bbox": [
+      308,
+      300,
+      288,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2",
+     "bbox": [
+      596,
+      300,
+      145,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1.500.000",
+     "bbox": [
+      741,
+      300,
+      156,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "10",
+     "bbox": [
+      898,
+      300,
+      193,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.700.000",
+     "bbox": [
+      1091,
+      300,
+      165,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2",
+     "bbox": [
+      225,
+      337,
+      84,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00456 · Ghế xoay",
+     "bbox": [
+      308,
+      337,
+      288,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "4",
+     "bbox": [
+      596,
+      337,
+      145,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "850.000",
+     "bbox": [
+      741,
+      337,
+      156,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "0",
+     "bbox": [
+      898,
+      337,
+      193,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "3.400.000",
+     "bbox": [
+      1091,
+      337,
+      165,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "3",
+     "bbox": [
+      225,
+      374,
+      84,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "00789 · Tủ hồ sơ",
+     "bbox": [
+      308,
+      374,
+      288,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "1",
+     "bbox": [
+      596,
+      374,
+      145,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.200.000",
+     "bbox": [
+      741,
+      374,
+      156,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "5",
+     "bbox": [
+      898,
+      374,
+      193,
+      37
+     ]
+    },
+    {
+     "component": "cell",
+     "text": "2.090.000",
+     "bbox": [
+      1091,
+      374,
+      165,
+      37
+     ]
+    },
+    {
+     "component": "total-label",
+     "text": "Tổng cộng",
+     "bbox": [
+      1092,
+      421,
+      71,
+      21
+     ]
+    },
+    {
+     "component": "total-value",
+     "text": "8.190.000",
+     "bbox": [
+      1187,
+      421,
+      69,
+      21
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Đánh dấu thua",
+     "bbox": [
+      997,
+      452,
+      121,
+      34
+     ]
+    },
+    {
+     "component": "button",
+     "text": "Đánh dấu thắng",
+     "bbox": [
+      1126,
+      452,
+      130,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "file": "06-danh-sach-trong.png",
+   "title": "Danh sách báo giá trống",
+   "state": "empty",
+   "elements": [
+    {
+     "component": "app-title",
+     "text": "Bán Hàng Mẫu",
+     "bbox": [
+      16,
+      13,
+      111,
+      22
+     ]
+    },
+    {
+     "component": "banner",
+     "text": "DỮ LIỆU MẪU",
+     "bbox": [
+      1175,
+      14,
+      89,
+      21
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Tổng quan",
+     "bbox": [
+      0,
+      60,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo giá",
+     "bbox": [
+      0,
+      96,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Bảng giá",
+     "bbox": [
+      0,
+      131,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Khách hàng",
+     "bbox": [
+      0,
+      167,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "nav",
+     "text": "Báo cáo",
+     "bbox": [
+      0,
+      202,
+      199,
+      36
+     ]
+    },
+    {
+     "component": "heading",
+     "text": "Báo giá",
+     "bbox": [
+      224,
+      68,
+      1032,
+      28
+     ]
+    },
+    {
+     "component": "search",
+     "text": "Tìm số báo giá, khách hàng",
+     "bbox": [
+      224,
+      113,
+      280,
+      34
+     ]
+    },
+    {
+     "component": "filter",
+     "text": "Trạng thái: Thắng",
+     "bbox": [
+      512,
+      112,
+      145,
+      35
+     ]
+    },
+    {
+     "component": "button",
+     "text": "+ Tạo báo giá",
+     "bbox": [
+      1140,
+      113,
+      116,
+      34
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Số báo giá",
+     "bbox": [
+      225,
+      160,
+      164,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Khách hàng",
+     "bbox": [
+      388,
+      160,
+      177,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Ngày báo giá",
+     "bbox": [
+      565,
+      160,
+      195,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Hiệu lực đến",
+     "bbox": [
+      760,
+      160,
+      187,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Tổng tiền",
+     "bbox": [
+      947,
+      160,
+      151,
+      35
+     ]
+    },
+    {
+     "component": "column",
+     "text": "Trạng thái",
+     "bbox": [
+      1098,
+      160,
+      158,
+      35
+     ]
+    },
+    {
+     "component": "empty-state",
+     "text": "Không có báo giá nào khớp bộ lọc.",
+     "bbox": [
+      224,
+      195,
+      1032,
+      100
+     ]
+    }
+   ]
+  }
+ ]
+}

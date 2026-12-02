@@ -1,0 +1,21 @@
+{
+  "name": "screenshot-to-anything",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "fixtures": "node tests/fixtures/source/make.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.57.0"
+  },
+  "dependencies": {
+    "clone-everything": "github:hoanganh8389/clone-everything#3f59c4a795c8c0eea1db10cbd9cbe9db18b4a107",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.scratch/
+.screenshot-to-anything/
+.clone/
+# real screenshots never go in the repo; synthetic fixtures live under examples/*/screenshots and tests/fixtures
+*.png
+*.jpg
+*.jpeg
+*.webp
+!examples/*/screenshots/*.png
+!tests/fixtures/**/*.png
+!tests/fixtures/**/*.jpg
+!tests/fixtures/**/*.webp
+!assets/*.png
+research/poc/node_modules/
+*.traineddata

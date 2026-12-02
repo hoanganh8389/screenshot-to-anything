@@ -1,0 +1,182 @@
+{
+ "tool": "coding agent (blind subagent, vision)",
+ "runs": [
+  {
+   "slice": "quotation",
+   "producer": {
+    "kind": "agent",
+    "name": "blind PoC subagent",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-03",
+    "remote": true
+   },
+   "schemaErrors": 0,
+   "totals": {
+    "gold": 194,
+    "read": 190,
+    "grounded": 189,
+    "observed": 200,
+    "correct": 189,
+    "component": 189,
+    "states": 6,
+    "stateOk": 6,
+    "textRecall": 0.979,
+    "groundedRecall": 0.974,
+    "precision": 0.945,
+    "componentAccuracy": 0.995,
+    "stateAccuracy": 1
+   },
+   "perImage": [
+    {
+     "image": "IMG-001",
+     "file": "01-danh-sach-bao-gia.png",
+     "gold": 35,
+     "read": 35,
+     "grounded": 35,
+     "observed": 36,
+     "correct": 35,
+     "state": "list",
+     "goldState": "list"
+    },
+    {
+     "image": "IMG-002",
+     "file": "02-tao-bao-gia.png",
+     "gold": 30,
+     "read": 28,
+     "grounded": 27,
+     "observed": 31,
+     "correct": 27,
+     "state": "create",
+     "goldState": "create"
+    },
+    {
+     "image": "IMG-003",
+     "file": "03-chi-tiet-bao-gia-nhap.png",
+     "gold": 45,
+     "read": 44,
+     "grounded": 44,
+     "observed": 46,
+     "correct": 44,
+     "state": "detail",
+     "goldState": "detail"
+    },
+    {
+     "image": "IMG-004",
+     "file": "04-loi-chiet-khau.png",
+     "gold": 22,
+     "read": 22,
+     "grounded": 22,
+     "observed": 23,
+     "correct": 22,
+     "state": "error",
+     "goldState": "error"
+    },
+    {
+     "image": "IMG-005",
+     "file": "05-bao-gia-da-gui.png",
+     "gold": 45,
+     "read": 44,
+     "grounded": 44,
+     "observed": 46,
+     "correct": 44,
+     "state": "after-action",
+     "goldState": "after-action"
+    },
+    {
+     "image": "IMG-006",
+     "file": "06-danh-sach-trong.png",
+     "gold": 17,
+     "read": 17,
+     "grounded": 17,
+     "observed": 18,
+     "correct": 17,
+     "state": "empty",
+     "goldState": "empty"
+    }
+   ]
+  },
+  {
+   "slice": "inventory",
+   "producer": {
+    "kind": "agent",
+    "name": "blind PoC subagent",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-03",
+    "remote": true
+   },
+   "schemaErrors": 0,
+   "totals": {
+    "gold": 129,
+    "read": 122,
+    "grounded": 122,
+    "observed": 134,
+    "correct": 122,
+    "component": 122,
+    "states": 5,
+    "stateOk": 5,
+    "textRecall": 0.946,
+    "groundedRecall": 0.946,
+    "precision": 0.91,
+    "componentAccuracy": 1,
+    "stateAccuracy": 1
+   },
+   "perImage": [
+    {
+     "image": "IMG-001",
+     "file": "01-items.png",
+     "gold": 30,
+     "read": 30,
+     "grounded": 30,
+     "observed": 31,
+     "correct": 30,
+     "state": "list",
+     "goldState": "list"
+    },
+    {
+     "image": "IMG-002",
+     "file": "02-new-receipt.png",
+     "gold": 24,
+     "read": 21,
+     "grounded": 21,
+     "observed": 25,
+     "correct": 21,
+     "state": "create",
+     "goldState": "create"
+    },
+    {
+     "image": "IMG-003",
+     "file": "03-receipt-posted.png",
+     "gold": 23,
+     "read": 22,
+     "grounded": 22,
+     "observed": 24,
+     "correct": 22,
+     "state": "after-action",
+     "goldState": "after-action"
+    },
+    {
+     "image": "IMG-004",
+     "file": "04-issue-error.png",
+     "gold": 24,
+     "read": 21,
+     "grounded": 21,
+     "observed": 25,
+     "correct": 21,
+     "state": "error",
+     "goldState": "error"
+    },
+    {
+     "image": "IMG-005",
+     "file": "05-stock-card.png",
+     "gold": 28,
+     "read": 28,
+     "grounded": 28,
+     "observed": 29,
+     "correct": 28,
+     "state": "report",
+     "goldState": "report"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Redaction plan",
+  "description": "Boxes to fill solid black, per image id of manifest.json. bbox = [x, y, width, height] in image pixels, origin top-left.",
+  "type": "object",
+  "required": ["schema", "images"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "s2a_redaction_plan@1" },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["image", "boxes"],
+        "additionalProperties": false,
+        "properties": {
+          "image": { "type": "string", "pattern": "^IMG-\\d{3}$" },
+          "boxes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["bbox", "reason"],
+              "additionalProperties": false,
+              "properties": {
+                "bbox": { "type": "array", "items": { "type": "number" } },
+                "reason": { "enum": ["name", "phone", "email", "address", "identifier", "amount", "qr-code", "secret", "other"] }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

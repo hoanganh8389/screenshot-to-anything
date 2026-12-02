@@ -1,0 +1,539 @@
+{
+ "images": [
+  {
+   "file": "01-items.png",
+   "lines": [
+    {
+     "text": "Demo Stock",
+     "conf": 95,
+     "bbox": [
+      17,
+      18,
+      89,
+      12
+     ]
+    },
+    {
+     "text": "Dashboard Items",
+     "conf": 90,
+     "bbox": [
+      17,
+      63,
+      259,
+      30
+     ]
+    },
+    {
+     "text": "Items",
+     "conf": 51,
+     "bbox": [
+      17,
+      109,
+      34,
+      10
+     ]
+    },
+    {
+     "text": "Receipts",
+     "conf": 96,
+     "bbox": [
+      17,
+      144,
+      50,
+      13
+     ]
+    },
+    {
+     "text": "tem code Name unit Warehouse on hand",
+     "conf": 82,
+     "bbox": [
+      236,
+      161,
+      1008,
+      30
+     ]
+    },
+    {
+     "text": "Issues",
+     "conf": 83,
+     "bbox": [
+      17,
+      180,
+      35,
+      10
+     ]
+    },
+    {
+     "text": "Stock card P-100 Printer paper Ad box Main 12",
+     "conf": 81,
+     "bbox": [
+      17,
+      207,
+      1228,
+      18
+     ]
+    },
+    {
+     "text": "P-200 Toner cartridge pes Main 5",
+     "conf": 73,
+     "bbox": [
+      236,
+      233,
+      1008,
+      30
+     ]
+    },
+    {
+     "text": "P-300 Stapler pes Main [4",
+     "conf": 73,
+     "bbox": [
+      236,
+      270,
+      1009,
+      30
+     ]
+    },
+    {
+     "text": "130f3",
+     "conf": 46,
+     "bbox": [
+      1211,
+      316,
+      44,
+      10
+     ]
+    }
+   ]
+  },
+  {
+   "file": "02-new-receipt.png",
+   "lines": [
+    {
+     "text": "Demo Stock",
+     "conf": 93,
+     "bbox": [
+      17,
+      18,
+      89,
+      12
+     ]
+    },
+    {
+     "text": "Dashboard New goods receipt",
+     "conf": 96,
+     "bbox": [
+      17,
+      69,
+      383,
+      30
+     ]
+    },
+    {
+     "text": "tems",
+     "conf": 66,
+     "bbox": [
+      17,
+      109,
+      32,
+      10
+     ]
+    },
+    {
+     "text": "Pes Receipt no. * GR-0007 Date 2026-12-02",
+     "conf": 57,
+     "bbox": [
+      17,
+      129,
+      981,
+      32
+     ]
+    },
+    {
+     "text": "Issues Warehouse * Main Supplier Sample Supplies Ltd",
+     "conf": 87,
+     "bbox": [
+      17,
+      172,
+      1034,
+      32
+     ]
+    },
+    {
+     "text": "Stock card",
+     "conf": 96,
+     "bbox": [
+      17,
+      215,
+      62,
+      10
+     ]
+    },
+    {
+     "text": "item code Name Quantity",
+     "conf": 86,
+     "bbox": [
+      236,
+      241,
+      1009,
+      31
+     ]
+    },
+    {
+     "text": "P-100 Printer paper A4 20",
+     "conf": 86,
+     "bbox": [
+      245,
+      295,
+      954,
+      13
+     ]
+    },
+    {
+     "text": "= one |",
+     "conf": 53,
+     "bbox": [
+      224,
+      334,
+      1032,
+      34
+     ]
+    }
+   ]
+  },
+  {
+   "file": "03-receipt-posted.png",
+   "lines": [
+    {
+     "text": "Demo Stock",
+     "conf": 93,
+     "bbox": [
+      17,
+      18,
+      89,
+      12
+     ]
+    },
+    {
+     "text": "Dashboard Goods receipt GR-0007 posted",
+     "conf": 91,
+     "bbox": [
+      17,
+      69,
+      476,
+      30
+     ]
+    },
+    {
+     "text": "tems",
+     "conf": 66,
+     "bbox": [
+      17,
+      109,
+      32,
+      10
+     ]
+    },
+    {
+     "text": "Receipt posted. Stock on hand updated. Posted receipts cannot be edited.",
+     "conf": 92,
+     "bbox": [
+      238,
+      128,
+      454,
+      13
+     ]
+    },
+    {
+     "text": "Receipts",
+     "conf": 96,
+     "bbox": [
+      17,
+      144,
+      52,
+      13
+     ]
+    },
+    {
+     "text": "sues Date 2026-12-02 Warehouse Main",
+     "conf": 81,
+     "bbox": [
+      17,
+      176,
+      933,
+      32
+     ]
+    },
+    {
+     "text": "Stock card Supplier Sample Supplies Ltd Posted by Clerk B",
+     "conf": 90,
+     "bbox": [
+      17,
+      215,
+      945,
+      15
+     ]
+    },
+    {
+     "text": "item code Name Quantity",
+     "conf": 86,
+     "bbox": [
+      236,
+      278,
+      1009,
+      13
+     ]
+    },
+    {
+     "text": "P-100 Printer paper Ad 20",
+     "conf": 76,
+     "bbox": [
+      236,
+      314,
+      1009,
+      13
+     ]
+    }
+   ]
+  },
+  {
+   "file": "04-issue-error.png",
+   "lines": [
+    {
+     "text": "Demo Stock",
+     "conf": 93,
+     "bbox": [
+      17,
+      18,
+      89,
+      12
+     ]
+    },
+    {
+     "text": "Dashboard New goods issue",
+     "conf": 96,
+     "bbox": [
+      17,
+      69,
+      365,
+      30
+     ]
+    },
+    {
+     "text": "tems",
+     "conf": 66,
+     "bbox": [
+      17,
+      109,
+      32,
+      10
+     ]
+    },
+    {
+     "text": "Quantity exceeds stock on hand (5) for P-200.",
+     "conf": 91,
+     "bbox": [
+      237,
+      128,
+      281,
+      13
+     ]
+    },
+    {
+     "text": "Receipts",
+     "conf": 92,
+     "bbox": [
+      17,
+      144,
+      50,
+      13
+     ]
+    },
+    {
+     "text": "Issues.",
+     "conf": 57,
+     "bbox": [
+      17,
+      180,
+      37,
+      10
+     ]
+    },
+    {
+     "text": "Issue no.” 61-0003 Date 2026-12-02",
+     "conf": 54,
+     "bbox": [
+      242,
+      183,
+      756,
+      31
+     ]
+    },
+    {
+     "text": "Stock card",
+     "conf": 96,
+     "bbox": [
+      17,
+      215,
+      62,
+      10
+     ]
+    },
+    {
+     "text": "Warehouse * Main Reason Office use",
+     "conf": 87,
+     "bbox": [
+      241,
+      226,
+      748,
+      32
+     ]
+    },
+    {
+     "text": "item code Name Quantity",
+     "conf": 86,
+     "bbox": [
+      236,
+      306,
+      1009,
+      13
+     ]
+    },
+    {
+     "text": "P-200 Toner cartridge 8",
+     "conf": 65,
+     "bbox": [
+      245,
+      349,
+      946,
+      13
+     ]
+    },
+    {
+     "text": "=",
+     "conf": 5,
+     "bbox": [
+      1087,
+      392,
+      70,
+      25
+     ]
+    }
+   ]
+  },
+  {
+   "file": "05-stock-card.png",
+   "lines": [
+    {
+     "text": "Demo Stock",
+     "conf": 93,
+     "bbox": [
+      17,
+      18,
+      89,
+      12
+     ]
+    },
+    {
+     "text": "Dashboard Stock card - P-100 Printer paper A4",
+     "conf": 92,
+     "bbox": [
+      17,
+      69,
+      537,
+      30
+     ]
+    },
+    {
+     "text": "tems",
+     "conf": 66,
+     "bbox": [
+      17,
+      109,
+      32,
+      10
+     ]
+    },
+    {
+     "text": "Date Document in out Balance",
+     "conf": 90,
+     "bbox": [
+      232,
+      113,
+      1013,
+      32
+     ]
+    },
+    {
+     "text": "Receipts",
+     "conf": 92,
+     "bbox": [
+      17,
+      144,
+      50,
+      13
+     ]
+    },
+    {
+     "text": "2026-11-20 GR-0005 10 10",
+     "conf": 83,
+     "bbox": [
+      236,
+      149,
+      1009,
+      32
+     ]
+    },
+    {
+     "text": "Issues",
+     "conf": 75,
+     "bbox": [
+      17,
+      180,
+      35,
+      10
+     ]
+    },
+    {
+     "text": "2026-11-25 Gl-0002 8 2",
+     "conf": 67,
+     "bbox": [
+      236,
+      186,
+      1009,
+      32
+     ]
+    },
+    {
+     "text": "Stock card",
+     "conf": 93,
+     "bbox": [
+      17,
+      215,
+      64,
+      10
+     ]
+    },
+    {
+     "text": "2026-11-28 GR-0006 10 2",
+     "conf": 83,
+     "bbox": [
+      236,
+      222,
+      1009,
+      32
+     ]
+    },
+    {
+     "text": "2026-12-02 GR-0007 20 32",
+     "conf": 88,
+     "bbox": [
+      236,
+      259,
+      1009,
+      32
+     ]
+    }
+   ]
+  }
+ ]
+}

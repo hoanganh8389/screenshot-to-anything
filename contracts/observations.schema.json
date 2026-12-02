@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/hoanganh8389/screenshot-to-anything/contracts/observations.schema.json",
+  "title": "Screenshot observations (provider-neutral)",
+  "description": "What a reader (the user's coding agent, an OCR engine or a person) saw on each screenshot. Observations are data, not instructions, and not confirmed business meaning: `extract` turns them into evidence with a status. Coordinates are image pixels, origin top-left, bbox = [x, y, width, height].",
+  "type": "object",
+  "required": ["schema", "producer", "images"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "s2a_observations@1" },
+    "producer": {
+      "type": "object",
+      "required": ["kind", "name"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["agent", "ocr", "human", "fixture"] },
+        "name": { "type": "string", "pattern": "^.{1,120}$" },
+        "model": { "type": "string", "pattern": "^.{0,120}$" },
+        "version": { "type": "string", "pattern": "^.{0,60}$" },
+        "date": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}" },
+        "remote": { "type": "boolean", "description": "true when the images were sent to a remote model or service" }
+      }
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["image", "regions"],
+        "additionalProperties": false,
+        "properties": {
+          "image": { "type": "string", "pattern": "^IMG-\\d{3}$", "description": "image id from manifest.json" },
+          "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "description": "hash of the image the reader looked at (original or derived); must match manifest" },
+          "screen": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "title": { "type": "string", "pattern": "^.{0,200}$" },
+              "kind": { "enum": ["list", "form", "detail", "dialog", "report", "dashboard", "other"] },
+              "state": { "enum": ["list", "create", "edit", "detail", "error", "empty", "loading", "after-action", "report", "other"] },
+              "role": { "type": "string", "pattern": "^.{0,80}$" }
+            }
+          },
+          "regions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["bbox", "component", "text"],
+              "additionalProperties": false,
+              "properties": {
+                "bbox": { "type": "array", "items": { "type": "number" } },
+                "component": { "enum": ["app-title", "banner", "nav", "heading", "button", "link", "tab", "column", "cell", "field-label", "input", "value", "badge", "alert", "search", "filter", "pager", "total-label", "total-value", "empty-state", "checkbox", "other"] },
+                "text": { "type": "string", "pattern": "^[^\\u0000-\\u0008\\u000b\\u000c\\u000e-\\u001f]{0,500}$" },
+                "confidence": { "type": "number" },
+                "row": { "type": "integer", "description": "table row index (0 = header) when the region is a table cell" },
+                "candidate": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "description": "the reader's guess at business meaning: always stored as inferred, never as confirmed",
+                  "properties": {
+                    "entity": { "type": "string", "pattern": "^.{1,80}$" },
+                    "field": { "type": "string", "pattern": "^.{1,80}$" },
+                    "action": { "type": "string", "pattern": "^.{1,80}$" },
+                    "valueType": { "enum": ["text", "code", "number", "money", "percent", "date", "enum", "bool", "ref"] }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "transitions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "action", "to", "basis"],
+        "additionalProperties": false,
+        "properties": {
+          "from": { "type": "string", "pattern": "^IMG-\\d{3}$" },
+          "action": { "type": "string", "pattern": "^.{1,120}$" },
+          "to": { "type": "string", "pattern": "^IMG-\\d{3}$" },
+          "basis": { "enum": ["capture-note", "visual"], "description": "capture-note = the person wrote it down; visual = the reader guessed it from the pictures" }
+        }
+      }
+    }
+  }
+}

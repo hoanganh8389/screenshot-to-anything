@@ -1,0 +1,144 @@
+{
+ "tool": "tesseract.js",
+ "version": "6.0.1",
+ "date": "2026-12-02",
+ "runs": [
+  {
+   "slice": "quotation",
+   "langs": "vie+eng",
+   "initMs": 1772,
+   "msPerImage": [
+    1057,
+    776,
+    1136,
+    762,
+    1460,
+    533
+   ],
+   "totals": {
+    "gold": 194,
+    "read": 147,
+    "grounded": 137,
+    "words": 417,
+    "wordsCorrect": 359,
+    "textRecall": 0.758,
+    "groundedRecall": 0.706,
+    "wordPrecision": 0.861
+   },
+   "perImage": [
+    {
+     "file": "01-danh-sach-bao-gia.png",
+     "gold": 35,
+     "read": 27,
+     "grounded": 26,
+     "words": 73,
+     "wordsCorrect": 64
+    },
+    {
+     "file": "02-tao-bao-gia.png",
+     "gold": 30,
+     "read": 22,
+     "grounded": 20,
+     "words": 64,
+     "wordsCorrect": 51
+    },
+    {
+     "file": "03-chi-tiet-bao-gia-nhap.png",
+     "gold": 45,
+     "read": 34,
+     "grounded": 32,
+     "words": 88,
+     "wordsCorrect": 76
+    },
+    {
+     "file": "04-loi-chiet-khau.png",
+     "gold": 22,
+     "read": 16,
+     "grounded": 16,
+     "words": 46,
+     "wordsCorrect": 41
+    },
+    {
+     "file": "05-bao-gia-da-gui.png",
+     "gold": 45,
+     "read": 34,
+     "grounded": 31,
+     "words": 98,
+     "wordsCorrect": 82
+    },
+    {
+     "file": "06-danh-sach-trong.png",
+     "gold": 17,
+     "read": 14,
+     "grounded": 12,
+     "words": 48,
+     "wordsCorrect": 45
+    }
+   ]
+  },
+  {
+   "slice": "inventory",
+   "langs": "eng",
+   "initMs": 294,
+   "msPerImage": [
+    590,
+    547,
+    523,
+    496,
+    490
+   ],
+   "totals": {
+    "gold": 129,
+    "read": 107,
+    "grounded": 96,
+    "words": 190,
+    "wordsCorrect": 165,
+    "textRecall": 0.829,
+    "groundedRecall": 0.744,
+    "wordPrecision": 0.868
+   },
+   "perImage": [
+    {
+     "file": "01-items.png",
+     "gold": 30,
+     "read": 23,
+     "grounded": 22,
+     "words": 35,
+     "wordsCorrect": 29
+    },
+    {
+     "file": "02-new-receipt.png",
+     "gold": 24,
+     "read": 19,
+     "grounded": 16,
+     "words": 36,
+     "wordsCorrect": 28
+    },
+    {
+     "file": "03-receipt-posted.png",
+     "gold": 23,
+     "read": 20,
+     "grounded": 18,
+     "words": 44,
+     "wordsCorrect": 41
+    },
+    {
+     "file": "04-issue-error.png",
+     "gold": 24,
+     "read": 20,
+     "grounded": 16,
+     "words": 39,
+     "wordsCorrect": 34
+    },
+    {
+     "file": "05-stock-card.png",
+     "gold": 28,
+     "read": 25,
+     "grounded": 24,
+     "words": 36,
+     "wordsCorrect": 33
+    }
+   ]
+  }
+ ]
+}

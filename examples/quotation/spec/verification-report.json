@@ -6,7 +6,7 @@
   "environment": {
     "node": "v24.15.0",
     "platform": "win32-x64",
-    "date": "2026-12-02T18:25:04.761Z"
+    "date": "2026-12-02T18:41:30.675Z"
   },
   "inputs": {
     "app": "examples/quotation/app/.reports/screens.json",

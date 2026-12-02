@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <testsuites>
-	<testcase name="AT-1: the stock card of P-100 shows balances 10, 2, 12, 32 in date order" time="1.245521" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-2: posting a receipt adds to on hand, writes a movement and locks the receipt" time="0.134294" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-3: an issue above stock on hand is refused with the screenshot message, nothing posted" time="0.155912" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-4: a goods receipt without Date is refused and names it" time="0.001522" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-5: a goods issue without Issue no. is refused and names it" time="0.005982" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-6: on hand comes from the movements and cannot be typed" time="0.172572" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-7: document numbers are unique and follow GR-#### / GI-####" time="0.024211" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-8: a line quantity of 0 or 2.5 is refused" time="0.063389" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-9: posting twice posts once" time="0.088739" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-10: changing an item code keeps its stock card and on hand" time="0.088950" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-11: stock movements cannot be updated or deleted" time="0.003729" classname="test" file="test/app.test.ts"/>
-	<testcase name="security: the clerk cannot change the item list; another tenant sees nothing" time="0.047534" classname="test" file="test/app.test.ts"/>
-	<testcase name="integrity: two issues of the last units, at the same time: one passes, one is refused" time="0.166115" classname="test" file="test/app.test.ts"/>
-	<testcase name="integration: posting writes stock.receipt.posted to the outbox with the item identity" time="0.072681" classname="test" file="test/app.test.ts"/>
-	<testcase name="AT-1 (domain): stock card balances of 05-stock-card.png are 10, 2, 12, 32" time="0.001288" classname="test" file="test/domain.test.ts"/>
-	<testcase name="AT-3 (domain): issuing 8 of P-200 with 5 on hand is refused with the screenshot message; 5 is allowed" time="0.000629" classname="test" file="test/domain.test.ts"/>
-	<testcase name="AT-8 (domain): quantity is a whole number greater than 0" time="0.000312" classname="test" file="test/domain.test.ts"/>
-	<testcase name="AT-2 (domain): a posted document is locked, and posting needs a line" time="0.000181" classname="test" file="test/domain.test.ts"/>
+	<testcase name="AT-1: the stock card of P-100 shows balances 10, 2, 12, 32 in date order" time="1.375397" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-2: posting a receipt adds to on hand, writes a movement and locks the receipt" time="0.134374" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-3: an issue above stock on hand is refused with the screenshot message, nothing posted" time="0.178655" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-4: a goods receipt without Date is refused and names it" time="0.003118" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-5: a goods issue without Issue no. is refused and names it" time="0.001877" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-6: on hand comes from the movements and cannot be typed" time="0.213223" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-7: document numbers are unique and follow GR-#### / GI-####" time="0.030074" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-8: a line quantity of 0 or 2.5 is refused" time="0.057545" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-9: posting twice posts once" time="0.091207" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-10: changing an item code keeps its stock card and on hand" time="0.087198" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-11: stock movements cannot be updated or deleted" time="0.003406" classname="test" file="test/app.test.ts"/>
+	<testcase name="security: the clerk cannot change the item list; another tenant sees nothing" time="0.034387" classname="test" file="test/app.test.ts"/>
+	<testcase name="integrity: two issues of the last units, at the same time: one passes, one is refused" time="0.161797" classname="test" file="test/app.test.ts"/>
+	<testcase name="integration: posting writes stock.receipt.posted to the outbox with the item identity" time="0.071455" classname="test" file="test/app.test.ts"/>
+	<testcase name="AT-1 (domain): stock card balances of 05-stock-card.png are 10, 2, 12, 32" time="0.001208" classname="test" file="test/domain.test.ts"/>
+	<testcase name="AT-3 (domain): issuing 8 of P-200 with 5 on hand is refused with the screenshot message; 5 is allowed" time="0.000606" classname="test" file="test/domain.test.ts"/>
+	<testcase name="AT-8 (domain): quantity is a whole number greater than 0" time="0.000366" classname="test" file="test/domain.test.ts"/>
+	<testcase name="AT-2 (domain): a posted document is locked, and posting needs a line" time="0.000205" classname="test" file="test/domain.test.ts"/>
 	<!-- tests 18 -->
 	<!-- suites 0 -->
 	<!-- pass 18 -->
@@ -25,5 +25,5 @@
 	<!-- cancelled 0 -->
 	<!-- skipped 0 -->
 	<!-- todo 0 -->
-	<!-- duration_ms 3756.2728 -->
+	<!-- duration_ms 4379.5494 -->
 </testsuites>

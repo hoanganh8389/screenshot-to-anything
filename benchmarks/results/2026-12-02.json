@@ -46,9 +46,9 @@
         "missed": []
       },
       "timeMs": {
-        "inspect": 25,
-        "extract": 31,
-        "draft": 12
+        "inspect": 7,
+        "extract": 24,
+        "draft": 9
       }
     },
     {
@@ -91,8 +91,8 @@
         "missed": []
       },
       "timeMs": {
-        "inspect": 13,
-        "extract": 13,
+        "inspect": 5,
+        "extract": 10,
         "draft": 6
       }
     }

@@ -1,0 +1,44 @@
+screenshot-to-anything v0.1.0 · local release test log (GitHub Actions could not run: account locked for billing)
+date: 2026-12-02T18:40Z · win32-x64 · Postgres: postgres (PostgreSQL) 16.15
+
+== core tests, node v24.15.0
+ℹ tests 35
+ℹ pass 35
+ℹ fail 0
+ℹ skipped 0
+== core tests, node 22.18.0
+ℹ tests 35
+ℹ pass 35
+ℹ fail 0
+ℹ skipped 0
+== examples/quotation/app: tests on PostgreSQL
+ℹ tests 25
+ℹ pass 25
+ℹ fail 0
+ℹ skipped 0
+== examples/quotation/app: Playwright E2E (chromium)
+  6 passed (11.3s)
+== s2a verify quotation
+VERIFIED: coverage 20 matched + 18 mapped + 0 excluded / 38 (0 required missing) · tests 31 passed, 0 failed, 0 skipped · acceptance 12/12
+== examples/inventory/app: tests on PostgreSQL
+ℹ tests 18
+ℹ pass 18
+ℹ fail 0
+ℹ skipped 0
+== examples/inventory/app: Playwright E2E (chromium)
+  4 passed (10.9s)
+== s2a verify inventory
+VERIFIED: coverage 30 matched + 8 mapped + 0 excluded / 38 (0 required missing) · tests 22 passed, 0 failed, 0 skipped · acceptance 11/11
+== benchmark
+quotation: agent text recall 0.979 (grounded 0.974, precision 0.945) · tesseract 0.758 · screens 3/3 · hypotheses 3/3 kept · critical questions 11/11 (missed: -) · 7+24+9 ms
+inventory: agent text recall 0.946 (grounded 0.946, precision 0.91) · tesseract 0.829 · screens 5/5 · hypotheses 1/1 kept · critical questions 9/9 (missed: -) · 5+10+6 ms
+== build + npm pack --dry-run
+built 13 files into dist/
+copied contracts/ into dist/
+npm notice package size: 62.5 kB
+npm notice total files: 58
+== jsr publish --dry-run
+Success Dry run complete
+== README audit (opensilk-growth)
+screenshot-to-anything: score 100/100
+  all checks pass

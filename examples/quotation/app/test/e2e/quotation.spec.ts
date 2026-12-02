@@ -2,9 +2,11 @@
 import { test, expect } from '@playwright/test';
 import type { Page } from '@playwright/test';
 
+// unique within a run even when Playwright restarts the worker after a failure (module state resets)
+const base = Number(String(Date.now()).slice(-6)) * 10;
 let n = 0;
 async function newQuotation(page: Page, customer = 'Công ty Mẫu An Bình') {
-  const code = `BG-${String(7000 + ++n + Math.floor(Math.random() * 900))}`;
+  const code = `BG-${base + ++n}`;
   await page.goto('/#/quote.quotation/list');
   await page.getByRole('button', { name: /Thêm báo giá/ }).click();
   await page.locator('#bz-f-code').fill(code);

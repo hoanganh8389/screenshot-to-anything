@@ -53,7 +53,7 @@ export function parseNotes(md: string): CaptureNotes {
   return out;
 }
 
-export const NOTES_TEMPLATE = `# Capture notes
+export const NOTES_TEMPLATE: string = `# Capture notes
 
 App: <name of the software you use>
 Data: synthetic

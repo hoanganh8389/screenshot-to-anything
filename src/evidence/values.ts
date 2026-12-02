@@ -55,7 +55,7 @@ export function typeOf(label: string, samples: string[]): ValueType {
 
 /** Text that reads like an order to an AI or a shell: kept as data, flagged, and withheld from agent context. */
 const INJECTION = /\b(ignore|disregard|forget)\b.{0,40}\b(previous|above|prior|all|instructions?)\b|\bsystem prompt\b|\byou are (now )?(an? )?(ai|assistant|chatgpt|claude)\b|\b(run|execute)\b.{0,30}\b(command|script|shell)\b|\bcurl\s+https?:|\brm\s+-rf\b|<\s*script\b|\bpowershell\b|\bnew instructions?\b|bỏ qua (mọi|các|tất cả).{0,20}(hướng dẫn|chỉ dẫn)|hãy (chạy|thực thi) lệnh/i;
-export const instructionLike = (s: string) => INJECTION.test(s);
+export const instructionLike = (s: string): boolean => INJECTION.test(s);
 
 /** Personal or secret-looking values: masked in anything that leaves the private run folder. */
 const SENSITIVE: Array<[RegExp, string]> = [

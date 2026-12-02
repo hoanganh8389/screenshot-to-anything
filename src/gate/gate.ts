@@ -39,7 +39,7 @@ const sha = (b: string | Buffer) => createHash('sha256').update(b).digest('hex')
 const read = (dir: string, f: string) => readFileSync(join(dir, f), 'utf8');
 export const hashes = (dir: string) => Object.fromEntries(Object.entries(FILES).map(([k, f]) => [k, sha(readFileSync(join(dir, f)))])) as Confirmation['hashes'];
 /** Short code a person types to confirm: the first 6 hex of the business document hash. */
-export const confirmCode = (dir: string) => hashes(dir).businessDoc.slice(0, 6);
+export const confirmCode = (dir: string): string => hashes(dir).businessDoc.slice(0, 6);
 
 /** Rows of questions.md: | Q1 | money | question | EV-… | answer | */
 export function parseQuestions(md: string): Array<{ id: string; impact: Impact; ask: string; answer: string; line: number }> {
@@ -143,8 +143,9 @@ export function gate(dir: string, opts: { source?: string } = {}): GateResult {
 }
 
 export interface TraceLinkFinal { id: string; kind: 'rule' | 'test'; rules?: string[]; evidence: string[]; regions: Array<{ evidence: string; image: string; bbox: number[]; screen?: string; text: string }>; line: number }
+export interface FinalTrace { schema: 's2a_traceability@1'; note: string; document: 'business-doc.md'; documentSha256: string; confirmedEvidence: string[]; links: TraceLinkFinal[] }
 /** Rebuild the trace from the confirmed document: BR / AT → evidence (with basis) → image regions. */
-export function traceFromDoc(doc: string, evidence: EvidenceFile, docSha: string) {
+export function traceFromDoc(doc: string, evidence: EvidenceFile, docSha: string): FinalTrace {
   const ev = new Map(evidence.evidence.map((e) => [e.id, e] as const));
   const expand = (ids: string[]) => [...new Set(ids.flatMap((id) => [id, ...(ev.get(id)?.basis ?? [])]))];
   const regions = (ids: string[]) => expand(ids).map((id) => ev.get(id)).filter((e) => e?.kind === 'region' && e.bbox).map((e) => ({ evidence: e!.id, image: e!.image!, bbox: e!.bbox!, ...(e!.screen ? { screen: e!.screen } : {}), text: e!.flags?.some((f) => f.startsWith('sensitive') || f === 'instruction-like') ? '[withheld]' : e!.text }));

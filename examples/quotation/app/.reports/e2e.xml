@@ -1,0 +1,16 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="0" time="11.145237000000002">
+<testsuite name="quotation.spec.ts" timestamp="2026-12-02T17:59:49.507Z" hostname="" tests="6" failures="0" skipped="0" time="5.649" errors="0">
+<testcase name="AT-2 / AT-3 (UI): lines are computed by the server and the total follows them" classname="quotation.spec.ts" time="1.713">
+</testcase>
+<testcase name="AT-4 (UI): a discount above 30 is refused with the message seen on the screenshot" classname="quotation.spec.ts" time="0.679">
+</testcase>
+<testcase name="AT-5 / AT-11 (UI): after Gửi khách hàng the quotation is locked; it can then be marked won" classname="quotation.spec.ts" time="0.933">
+</testcase>
+<testcase name="AT-12 (UI): the salesperson does not get a create button on the price list" classname="quotation.spec.ts" time="0.41">
+</testcase>
+<testcase name="usability (UI): a line can be added with the keyboard only" classname="quotation.spec.ts" time="0.636">
+</testcase>
+<testcase name="screens (UI): list, detail with lines, for the README" classname="quotation.spec.ts" time="1.278">
+</testcase>
+</testsuite>
+</testsuites>

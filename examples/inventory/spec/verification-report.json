@@ -1,0 +1,376 @@
+{
+  "schema": "s2a_verification_report@1",
+  "status": "VERIFIED",
+  "scope": "Labels the screenshots showed vs the app's screen metadata; acceptance tests of the confirmed business document vs the app's real test runs.",
+  "tool": "screenshot-to-anything 0.1.0",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32-x64",
+    "date": "2026-12-02T18:09:42.097Z"
+  },
+  "inputs": {
+    "app": "examples/inventory/app/.reports/screens.json",
+    "screens": 4,
+    "testReports": [
+      "app/.reports/node.xml",
+      "app/.reports/e2e.xml"
+    ],
+    "documentSha256": "6dba17c2d91786e062ac6a794640599c8391fd5803d6c0f512281cb3a24acb71",
+    "confirmation": "simulated (synthetic fixture)"
+  },
+  "coverage": {
+    "total": 38,
+    "matched": 30,
+    "mapped": 8,
+    "excluded": 0,
+    "missing": 0,
+    "requiredMissing": 0,
+    "items": [
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Item code",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Name",
+        "required": true,
+        "result": "matched",
+        "to": "stock.item.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Unit",
+        "required": true,
+        "result": "matched",
+        "to": "stock.item.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Warehouse",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "On hand",
+        "required": true,
+        "result": "matched",
+        "to": "stock.item.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "action",
+        "label": "New item",
+        "required": true,
+        "result": "mapped",
+        "to": "core create button of Items (stock.item.create, manager only: BR / security test)"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "search",
+        "label": "Search code or name",
+        "required": false,
+        "result": "mapped",
+        "to": "list search of Items over Item code and Name (searchable: code, name)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Receipt no.",
+        "required": true,
+        "result": "matched",
+        "to": "stock.receipt.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Date",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Warehouse",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Supplier",
+        "required": true,
+        "result": "matched",
+        "to": "stock.receipt.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Item code",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Name",
+        "required": true,
+        "result": "matched",
+        "to": "stock.item.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Quantity",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs), whole numbers > 0 (BR-8)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "action",
+        "label": "Add line",
+        "required": true,
+        "result": "mapped",
+        "to": "button \"+ Add line\" of the lines panel (web/lines.mjs, slot detail:stock.receipt|issue:after-info); e2e AT-2 / AT-3"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "action",
+        "label": "Cancel",
+        "required": true,
+        "result": "mapped",
+        "to": "core form button \"Huỷ\" (core 0.7.8 chrome is Vietnamese only: upstream gap)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "action",
+        "label": "Post receipt",
+        "required": true,
+        "result": "matched",
+        "to": "stock.receipt.action stock.receipt.post"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Date",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Warehouse",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Supplier",
+        "required": true,
+        "result": "matched",
+        "to": "stock.receipt.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Posted by",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Item code",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Name",
+        "required": true,
+        "result": "matched",
+        "to": "stock.item.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Quantity",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs), whole numbers > 0 (BR-8)"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "field",
+        "label": "Issue no.",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "field",
+        "label": "Date",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "field",
+        "label": "Warehouse",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "field",
+        "label": "Reason",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.form"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "column",
+        "label": "Item code",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "column",
+        "label": "Name",
+        "required": true,
+        "result": "matched",
+        "to": "stock.item.form"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "column",
+        "label": "Quantity",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs), whole numbers > 0 (BR-8)"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "action",
+        "label": "Cancel",
+        "required": true,
+        "result": "mapped",
+        "to": "core form button \"Huỷ\" (core 0.7.8 chrome is Vietnamese only: upstream gap)"
+      },
+      {
+        "screen": "SCR-04",
+        "kind": "action",
+        "label": "Post issue",
+        "required": true,
+        "result": "matched",
+        "to": "stock.issue.action stock.issue.post"
+      },
+      {
+        "screen": "SCR-05",
+        "kind": "column",
+        "label": "Date",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.filter"
+      },
+      {
+        "screen": "SCR-05",
+        "kind": "column",
+        "label": "Document",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.list"
+      },
+      {
+        "screen": "SCR-05",
+        "kind": "column",
+        "label": "In",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.list"
+      },
+      {
+        "screen": "SCR-05",
+        "kind": "column",
+        "label": "Out",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.list"
+      },
+      {
+        "screen": "SCR-05",
+        "kind": "column",
+        "label": "Balance",
+        "required": true,
+        "result": "matched",
+        "to": "stock.card.list"
+      }
+    ]
+  },
+  "acceptance": {
+    "tests": 22,
+    "passed": 22,
+    "failed": 0,
+    "skipped": 0,
+    "required": [
+      "AT-1",
+      "AT-2",
+      "AT-3",
+      "AT-4",
+      "AT-5",
+      "AT-6",
+      "AT-7",
+      "AT-8",
+      "AT-9",
+      "AT-10",
+      "AT-11"
+    ],
+    "covered": [
+      "AT-1",
+      "AT-2",
+      "AT-3",
+      "AT-4",
+      "AT-5",
+      "AT-6",
+      "AT-7",
+      "AT-8",
+      "AT-9",
+      "AT-10",
+      "AT-11"
+    ],
+    "notCovered": [],
+    "failing": []
+  },
+  "reasons": [],
+  "notCompared": [
+    "Behaviour of the source software beyond what the screenshots and capture notes show (hidden rules, background jobs, permissions not captured).",
+    "Data migration and history: screenshots cannot reconstruct complete records; use an authorized export and its own reconciliation.",
+    "Pixel similarity: the app uses its own OpenSilk screens on purpose; look and brand of the source are not copied.",
+    "Performance and scale beyond the tests that ran."
+  ]
+}

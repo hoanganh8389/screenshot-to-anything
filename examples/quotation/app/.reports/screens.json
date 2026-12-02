@@ -1,0 +1,374 @@
+{
+ "screens": [
+  {
+   "key": "quote.price-item",
+   "entity": "quote.price-item",
+   "class": "config",
+   "label": "Bảng giá",
+   "views": [
+    "list",
+    "form",
+    "detail"
+   ],
+   "list": {
+    "action": "quote.price-item.list",
+    "columns": [
+     {
+      "name": "code",
+      "label": "Mã hàng",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "name",
+      "label": "Tên hàng",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "unit_price",
+      "label": "Đơn giá",
+      "type": "money",
+      "sort": true
+     }
+    ],
+    "search": [
+     "code",
+     "name"
+    ],
+    "filters": [],
+    "defaultSort": [
+     {
+      "field": "code",
+      "dir": "asc"
+     }
+    ],
+    "archived": true
+   },
+   "form": {
+    "fields": [
+     {
+      "name": "code",
+      "kind": "code",
+      "label": "Mã hàng",
+      "required": true,
+      "max": 40,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "name",
+      "kind": "text",
+      "label": "Tên hàng",
+      "required": true,
+      "max": 200,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "unit_price",
+      "kind": "money",
+      "label": "Đơn giá",
+      "required": true,
+      "min": 0,
+      "scale": 0,
+      "masked": false,
+      "readOnly": false
+     }
+    ]
+   },
+   "detail": {
+    "action": "quote.price-item.get",
+    "activities": true,
+    "activityList": "quote.price-item.activities",
+    "note": "quote.price-item.note"
+   },
+   "actions": [
+    {
+     "verb": "create",
+     "id": "quote.price-item.create",
+     "label": "Thêm mặt hàng",
+     "effect": "write",
+     "permission": "quote:price-list"
+    },
+    {
+     "verb": "update",
+     "id": "quote.price-item.update",
+     "label": "Sửa mặt hàng",
+     "effect": "write",
+     "permission": "quote:price-list"
+    },
+    {
+     "verb": "archive",
+     "id": "quote.price-item.archive",
+     "label": "Lưu trữ / khôi phục mặt hàng",
+     "effect": "write",
+     "permission": "quote:price-list"
+    }
+   ],
+   "bulk": [],
+   "import": {
+    "verb": "import",
+    "id": "quote.price-item.import",
+    "label": "Nhập mặt hàng",
+    "effect": "write",
+    "permission": "quote:price-list"
+   },
+   "export": {
+    "action": "quote.price-item.export",
+    "formats": [
+     "csv",
+     "json",
+     "ndjson"
+    ]
+   },
+   "menu": {
+    "group": "quote",
+    "label": "Bảng giá",
+    "order": 20
+   }
+  },
+  {
+   "key": "quote.quotation",
+   "entity": "quote.quotation",
+   "class": "record",
+   "label": "Báo giá",
+   "views": [
+    "list",
+    "form",
+    "detail"
+   ],
+   "list": {
+    "action": "quote.quotation.list",
+    "columns": [
+     {
+      "name": "code",
+      "label": "Số báo giá",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "customer",
+      "label": "Khách hàng",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "quote_date",
+      "label": "Ngày báo giá",
+      "type": "date",
+      "sort": true
+     },
+     {
+      "name": "valid_until",
+      "label": "Hiệu lực đến",
+      "type": "date",
+      "sort": true
+     },
+     {
+      "name": "total",
+      "label": "Tổng tiền",
+      "type": "money",
+      "sort": true
+     },
+     {
+      "name": "status",
+      "label": "Trạng thái",
+      "type": "enum",
+      "sort": true,
+      "valueLabels": {
+       "nhap": "Nháp",
+       "da-gui": "Đã gửi",
+       "thang": "Thắng",
+       "thua": "Thua"
+      }
+     }
+    ],
+    "search": [
+     "code",
+     "customer"
+    ],
+    "filters": [
+     {
+      "name": "status",
+      "label": "Trạng thái",
+      "type": "enum",
+      "ops": [
+       "eq",
+       "ne",
+       "in",
+       "nin"
+      ],
+      "values": [
+       "nhap",
+       "da-gui",
+       "thang",
+       "thua"
+      ],
+      "valueLabels": {
+       "nhap": "Nháp",
+       "da-gui": "Đã gửi",
+       "thang": "Thắng",
+       "thua": "Thua"
+      }
+     },
+     {
+      "name": "quote_date",
+      "label": "Ngày báo giá",
+      "type": "date",
+      "ops": [
+       "eq",
+       "ne",
+       "gt",
+       "gte",
+       "lt",
+       "lte",
+       "between",
+       "null"
+      ]
+     }
+    ],
+    "defaultSort": [
+     {
+      "field": "code",
+      "dir": "asc"
+     }
+    ],
+    "archived": true
+   },
+   "form": {
+    "fields": [
+     {
+      "name": "code",
+      "kind": "code",
+      "label": "Số báo giá",
+      "required": true,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "customer",
+      "kind": "text",
+      "label": "Khách hàng",
+      "required": true,
+      "max": 200,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "quote_date",
+      "kind": "date",
+      "label": "Ngày báo giá",
+      "required": true,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "valid_until",
+      "kind": "date",
+      "label": "Hiệu lực đến",
+      "required": false,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "total",
+      "kind": "money",
+      "label": "Tổng tiền",
+      "required": false,
+      "default": 0,
+      "scale": 0,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "status",
+      "kind": "enum",
+      "label": "Trạng thái",
+      "required": false,
+      "values": [
+       "nhap",
+       "da-gui",
+       "thang",
+       "thua"
+      ],
+      "valueLabels": {
+       "nhap": "Nháp",
+       "da-gui": "Đã gửi",
+       "thang": "Thắng",
+       "thua": "Thua"
+      },
+      "default": "nhap",
+      "masked": false,
+      "readOnly": false
+     }
+    ]
+   },
+   "detail": {
+    "action": "quote.quotation.get",
+    "activities": true,
+    "activityList": "quote.quotation.activities",
+    "note": "quote.quotation.note"
+   },
+   "actions": [
+    {
+     "verb": "create",
+     "id": "quote.quotation.create",
+     "label": "Thêm báo giá",
+     "effect": "write",
+     "permission": "quote:write"
+    },
+    {
+     "verb": "update",
+     "id": "quote.quotation.update",
+     "label": "Sửa báo giá",
+     "effect": "write",
+     "permission": "quote:write"
+    },
+    {
+     "verb": "archive",
+     "id": "quote.quotation.archive",
+     "label": "Lưu trữ / khôi phục báo giá",
+     "effect": "write",
+     "permission": "quote:write"
+    },
+    {
+     "verb": "send",
+     "id": "quote.quotation.send",
+     "label": "Gửi khách hàng",
+     "effect": "write",
+     "permission": "quote:write"
+    },
+    {
+     "verb": "win",
+     "id": "quote.quotation.win",
+     "label": "Đánh dấu thắng",
+     "effect": "write",
+     "permission": "quote:write"
+    },
+    {
+     "verb": "lose",
+     "id": "quote.quotation.lose",
+     "label": "Đánh dấu thua",
+     "effect": "write",
+     "permission": "quote:write"
+    }
+   ],
+   "bulk": [],
+   "import": null,
+   "export": {
+    "action": "quote.quotation.export",
+    "formats": [
+     "csv",
+     "json",
+     "ndjson"
+    ]
+   },
+   "menu": {
+    "group": "quote",
+    "label": "Báo giá",
+    "order": 10
+   }
+  }
+ ]
+}

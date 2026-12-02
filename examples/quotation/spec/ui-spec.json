@@ -1,0 +1,150 @@
+{
+  "schema": "s2a_ui_spec@1",
+  "note": "Presentation only (labels, order, filters, buttons as seen). It never adds records or rules: the confirmed business document and its BusinessSpec stay the source of truth. Build screens with OpenSilk screen primitives; do not copy the look, logo or name of the source software.",
+  "menu": [
+    "Tổng quan",
+    "Báo giá",
+    "Bảng giá",
+    "Khách hàng",
+    "Báo cáo"
+  ],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "entity": "Báo giá",
+      "kind": "list",
+      "title": "Báo giá",
+      "columns": [
+        "Số báo giá",
+        "Khách hàng",
+        "Ngày báo giá",
+        "Hiệu lực đến",
+        "Tổng tiền",
+        "Trạng thái"
+      ],
+      "fields": [],
+      "filters": [
+        "Trạng thái: Tất cả",
+        "Trạng thái: Thắng"
+      ],
+      "search": [
+        "Tìm số báo giá, khách hàng"
+      ],
+      "actions": [
+        "Tạo báo giá"
+      ],
+      "tables": [],
+      "messages": [
+        "Không có báo giá nào khớp bộ lọc."
+      ],
+      "images": [
+        "IMG-001",
+        "IMG-006"
+      ]
+    },
+    {
+      "id": "SCR-02",
+      "entity": "Báo giá",
+      "kind": "form",
+      "title": "Tạo báo giá",
+      "columns": [],
+      "fields": [
+        {
+          "label": "Số báo giá",
+          "required": true
+        },
+        {
+          "label": "Khách hàng",
+          "required": true
+        },
+        {
+          "label": "Ngày báo giá",
+          "required": true
+        },
+        {
+          "label": "Hiệu lực đến",
+          "required": false
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "actions": [
+        "Thêm dòng",
+        "Hủy",
+        "Lưu nháp"
+      ],
+      "tables": [
+        {
+          "columns": [
+            "STT",
+            "Mặt hàng",
+            "Số lượng",
+            "Đơn giá",
+            "Chiết khấu %",
+            "Thành tiền"
+          ]
+        }
+      ],
+      "messages": [
+        "Chiết khấu không được vượt quá 30%."
+      ],
+      "images": [
+        "IMG-002",
+        "IMG-004"
+      ]
+    },
+    {
+      "id": "SCR-03",
+      "entity": "Báo giá",
+      "kind": "detail",
+      "title": "Báo giá BG-0001",
+      "columns": [],
+      "fields": [
+        {
+          "label": "Khách hàng",
+          "required": false
+        },
+        {
+          "label": "Người lập",
+          "required": false
+        },
+        {
+          "label": "Ngày báo giá",
+          "required": false
+        },
+        {
+          "label": "Hiệu lực đến",
+          "required": false
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "actions": [
+        "Sửa",
+        "Xóa",
+        "Gửi khách hàng",
+        "Đánh dấu thua",
+        "Đánh dấu thắng"
+      ],
+      "tables": [
+        {
+          "columns": [
+            "STT",
+            "Mặt hàng",
+            "Số lượng",
+            "Đơn giá",
+            "Chiết khấu %",
+            "Thành tiền"
+          ]
+        }
+      ],
+      "messages": [
+        "Báo giá đã gửi khách hàng. Không sửa được nội dung."
+      ],
+      "images": [
+        "IMG-003",
+        "IMG-005"
+      ]
+    }
+  ]
+}

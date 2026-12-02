@@ -1,0 +1,290 @@
+{
+  "schema": "s2a_business_context@1",
+  "note": "Compact context for the coding agent. Labels and value shapes only: no cell values, no names, no instruction-like text (see screenshot-evidence.json in the private run folder). Everything here is observed or inferred, not confirmed.",
+  "app": "Demo Stock (a fictional stock app drawn for this example)",
+  "data": "synthetic",
+  "screens": [
+    {
+      "id": "SCR-01",
+      "entity": "Items",
+      "title": "Items",
+      "kind": "list",
+      "states": [
+        "list"
+      ],
+      "fields": [],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "type": "ref",
+              "master": "item"
+            },
+            {
+              "label": "Name",
+              "type": "text"
+            },
+            {
+              "label": "Unit",
+              "type": "ref",
+              "master": "unit"
+            },
+            {
+              "label": "Warehouse",
+              "type": "ref",
+              "master": "warehouse"
+            },
+            {
+              "label": "On hand",
+              "type": "number"
+            }
+          ],
+          "rows": 3
+        }
+      ],
+      "actions": [
+        "New item"
+      ],
+      "filters": [],
+      "messages": [],
+      "stateValues": []
+    },
+    {
+      "id": "SCR-02",
+      "entity": "Goods receipt",
+      "title": "New goods receipt",
+      "kind": "form",
+      "states": [
+        "create"
+      ],
+      "fields": [
+        {
+          "label": "Receipt no.",
+          "type": "code",
+          "required": true
+        },
+        {
+          "label": "Warehouse",
+          "type": "ref",
+          "master": "warehouse",
+          "required": true
+        },
+        {
+          "label": "Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "label": "Supplier",
+          "type": "ref",
+          "master": "supplier"
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "type": "ref",
+              "master": "item"
+            },
+            {
+              "label": "Name",
+              "type": "text"
+            },
+            {
+              "label": "Quantity",
+              "type": "number"
+            }
+          ],
+          "rows": 1
+        }
+      ],
+      "actions": [
+        "Add line",
+        "Cancel",
+        "Post receipt"
+      ],
+      "filters": [],
+      "messages": [],
+      "stateValues": []
+    },
+    {
+      "id": "SCR-03",
+      "entity": "Goods receipt",
+      "title": "Goods receipt GR-0007",
+      "kind": "detail",
+      "states": [
+        "after-action"
+      ],
+      "fields": [
+        {
+          "label": "Date",
+          "type": "date"
+        },
+        {
+          "label": "Supplier",
+          "type": "ref",
+          "master": "supplier"
+        },
+        {
+          "label": "Warehouse",
+          "type": "ref",
+          "master": "warehouse"
+        },
+        {
+          "label": "Posted by",
+          "type": "ref",
+          "master": "employee"
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "type": "ref",
+              "master": "item"
+            },
+            {
+              "label": "Name",
+              "type": "text"
+            },
+            {
+              "label": "Quantity",
+              "type": "number"
+            }
+          ],
+          "rows": 1
+        }
+      ],
+      "actions": [],
+      "filters": [],
+      "messages": [
+        "Receipt posted. Stock on hand updated. Posted receipts cannot be edited."
+      ],
+      "stateValues": [
+        "Posted"
+      ]
+    },
+    {
+      "id": "SCR-04",
+      "entity": "Goods issue",
+      "title": "New goods issue",
+      "kind": "form",
+      "states": [
+        "error"
+      ],
+      "fields": [
+        {
+          "label": "Issue no.",
+          "type": "code",
+          "required": true
+        },
+        {
+          "label": "Warehouse",
+          "type": "ref",
+          "master": "warehouse",
+          "required": true
+        },
+        {
+          "label": "Date",
+          "type": "date",
+          "required": true
+        },
+        {
+          "label": "Reason",
+          "type": "text"
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "type": "ref",
+              "master": "item"
+            },
+            {
+              "label": "Name",
+              "type": "text"
+            },
+            {
+              "label": "Quantity",
+              "type": "number"
+            }
+          ],
+          "rows": 1
+        }
+      ],
+      "actions": [
+        "Cancel",
+        "Post issue"
+      ],
+      "filters": [],
+      "messages": [
+        "Quantity exceeds stock on hand (5) for P-200."
+      ],
+      "stateValues": []
+    },
+    {
+      "id": "SCR-05",
+      "entity": "Stock card",
+      "title": "Stock card · P-100 Printer paper A4",
+      "kind": "report",
+      "states": [
+        "report"
+      ],
+      "fields": [],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Date",
+              "type": "date"
+            },
+            {
+              "label": "Document",
+              "type": "code"
+            },
+            {
+              "label": "In",
+              "type": "number"
+            },
+            {
+              "label": "Out",
+              "type": "number"
+            },
+            {
+              "label": "Balance",
+              "type": "number"
+            }
+          ],
+          "rows": 4
+        }
+      ],
+      "actions": [],
+      "filters": [],
+      "messages": [],
+      "stateValues": []
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "EV-147",
+      "entity": "Stock card",
+      "expression": "Balance = previous Balance + In − Out",
+      "rows": 4
+    }
+  ],
+  "transitions": [
+    {
+      "from": "IMG-002",
+      "action": "Post receipt",
+      "to": "IMG-003",
+      "basis": "capture-note"
+    }
+  ],
+  "unknowns": []
+}

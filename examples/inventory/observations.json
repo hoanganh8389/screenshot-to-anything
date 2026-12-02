@@ -1,0 +1,1839 @@
+{
+ "schema": "s2a_observations@1",
+ "producer": {
+  "kind": "agent",
+  "name": "blind PoC subagent",
+  "model": "claude-opus-5-5",
+  "date": "2026-12-03",
+  "remote": true
+ },
+ "images": [
+  {
+   "image": "IMG-001",
+   "screen": {
+    "title": "Items",
+    "kind": "list",
+    "state": "list"
+   },
+   "regions": [
+    {
+     "bbox": [
+      16,
+      14,
+      91,
+      20
+     ],
+     "component": "app-title",
+     "text": "Demo Stock"
+    },
+    {
+     "bbox": [
+      1173,
+      14,
+      91,
+      20
+     ],
+     "component": "banner",
+     "text": "SAMPLE DATA"
+    },
+    {
+     "bbox": [
+      16,
+      70,
+      68,
+      16
+     ],
+     "component": "nav",
+     "text": "Dashboard"
+    },
+    {
+     "bbox": [
+      16,
+      106,
+      36,
+      16
+     ],
+     "component": "nav",
+     "text": "Items"
+    },
+    {
+     "bbox": [
+      16,
+      141,
+      52,
+      16
+     ],
+     "component": "nav",
+     "text": "Receipts"
+    },
+    {
+     "bbox": [
+      16,
+      177,
+      37,
+      16
+     ],
+     "component": "nav",
+     "text": "Issues"
+    },
+    {
+     "bbox": [
+      16,
+      212,
+      64,
+      16
+     ],
+     "component": "nav",
+     "text": "Stock card"
+    },
+    {
+     "bbox": [
+      224,
+      71,
+      55,
+      24
+     ],
+     "component": "heading",
+     "text": "Items"
+    },
+    {
+     "bbox": [
+      224,
+      112,
+      260,
+      34
+     ],
+     "component": "search",
+     "text": "Search code or name"
+    },
+    {
+     "bbox": [
+      1153,
+      112,
+      103,
+      34
+     ],
+     "component": "button",
+     "text": "+ New item",
+     "candidate": {
+      "action": "create"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      168,
+      65,
+      16
+     ],
+     "component": "column",
+     "text": "Item code",
+     "row": 0,
+     "candidate": {
+      "entity": "item",
+      "field": "code",
+      "valueType": "code"
+     }
+    },
+    {
+     "bbox": [
+      438,
+      168,
+      29,
+      16
+     ],
+     "component": "column",
+     "text": "Name",
+     "row": 0,
+     "candidate": {
+      "entity": "item",
+      "field": "name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      748,
+      168,
+      29,
+      16
+     ],
+     "component": "column",
+     "text": "Unit",
+     "row": 0,
+     "candidate": {
+      "entity": "item",
+      "field": "unit",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      863,
+      168,
+      65,
+      16
+     ],
+     "component": "column",
+     "text": "Warehouse",
+     "row": 0,
+     "candidate": {
+      "entity": "item",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      1195,
+      168,
+      50,
+      16
+     ],
+     "component": "column",
+     "text": "On hand",
+     "row": 0,
+     "candidate": {
+      "entity": "item",
+      "field": "on_hand",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      204,
+      38,
+      16
+     ],
+     "component": "cell",
+     "text": "P-100",
+     "row": 1,
+     "candidate": {
+      "entity": "item",
+      "field": "code",
+      "valueType": "code"
+     }
+    },
+    {
+     "bbox": [
+      438,
+      204,
+      122,
+      16
+     ],
+     "component": "cell",
+     "text": "Printer paper A4",
+     "row": 1,
+     "candidate": {
+      "entity": "item",
+      "field": "name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      748,
+      204,
+      23,
+      16
+     ],
+     "component": "cell",
+     "text": "box",
+     "row": 1,
+     "candidate": {
+      "entity": "item",
+      "field": "unit",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      863,
+      204,
+      30,
+      16
+     ],
+     "component": "cell",
+     "text": "Main",
+     "row": 1,
+     "candidate": {
+      "entity": "item",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      1229,
+      204,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "12",
+     "row": 1,
+     "candidate": {
+      "entity": "item",
+      "field": "on_hand",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      240,
+      38,
+      16
+     ],
+     "component": "cell",
+     "text": "P-200",
+     "row": 2,
+     "candidate": {
+      "entity": "item",
+      "field": "code",
+      "valueType": "code"
+     }
+    },
+    {
+     "bbox": [
+      438,
+      240,
+      114,
+      16
+     ],
+     "component": "cell",
+     "text": "Toner cartridge",
+     "row": 2,
+     "candidate": {
+      "entity": "item",
+      "field": "name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      748,
+      240,
+      23,
+      16
+     ],
+     "component": "cell",
+     "text": "pcs",
+     "row": 2,
+     "candidate": {
+      "entity": "item",
+      "field": "unit",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      863,
+      240,
+      30,
+      16
+     ],
+     "component": "cell",
+     "text": "Main",
+     "row": 2,
+     "candidate": {
+      "entity": "item",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      1237,
+      240,
+      8,
+      16
+     ],
+     "component": "cell",
+     "text": "5",
+     "row": 2,
+     "candidate": {
+      "entity": "item",
+      "field": "on_hand",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      277,
+      38,
+      16
+     ],
+     "component": "cell",
+     "text": "P-300",
+     "row": 3,
+     "candidate": {
+      "entity": "item",
+      "field": "code",
+      "valueType": "code"
+     }
+    },
+    {
+     "bbox": [
+      438,
+      277,
+      53,
+      16
+     ],
+     "component": "cell",
+     "text": "Stapler",
+     "row": 3,
+     "candidate": {
+      "entity": "item",
+      "field": "name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      748,
+      277,
+      23,
+      16
+     ],
+     "component": "cell",
+     "text": "pcs",
+     "row": 3,
+     "candidate": {
+      "entity": "item",
+      "field": "unit",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      863,
+      277,
+      30,
+      16
+     ],
+     "component": "cell",
+     "text": "Main",
+     "row": 3,
+     "candidate": {
+      "entity": "item",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      1237,
+      277,
+      8,
+      16
+     ],
+     "component": "cell",
+     "text": "0",
+     "row": 3,
+     "candidate": {
+      "entity": "item",
+      "field": "on_hand",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1210,
+      313,
+      46,
+      16
+     ],
+     "component": "pager",
+     "text": "1–3 of 3"
+    }
+   ]
+  },
+  {
+   "image": "IMG-002",
+   "screen": {
+    "title": "New goods receipt",
+    "kind": "form",
+    "state": "create"
+   },
+   "regions": [
+    {
+     "bbox": [
+      16,
+      14,
+      91,
+      20
+     ],
+     "component": "app-title",
+     "text": "Demo Stock"
+    },
+    {
+     "bbox": [
+      1173,
+      14,
+      91,
+      20
+     ],
+     "component": "banner",
+     "text": "SAMPLE DATA"
+    },
+    {
+     "bbox": [
+      16,
+      70,
+      68,
+      16
+     ],
+     "component": "nav",
+     "text": "Dashboard"
+    },
+    {
+     "bbox": [
+      16,
+      106,
+      36,
+      16
+     ],
+     "component": "nav",
+     "text": "Items"
+    },
+    {
+     "bbox": [
+      16,
+      141,
+      52,
+      16
+     ],
+     "component": "nav",
+     "text": "Receipts"
+    },
+    {
+     "bbox": [
+      16,
+      177,
+      37,
+      16
+     ],
+     "component": "nav",
+     "text": "Issues"
+    },
+    {
+     "bbox": [
+      16,
+      212,
+      64,
+      16
+     ],
+     "component": "nav",
+     "text": "Stock card"
+    },
+    {
+     "bbox": [
+      224,
+      71,
+      187,
+      24
+     ],
+     "component": "heading",
+     "text": "New goods receipt"
+    },
+    {
+     "bbox": [
+      241,
+      138,
+      91,
+      16
+     ],
+     "component": "field-label",
+     "text": "Receipt no. *"
+    },
+    {
+     "bbox": [
+      413,
+      129,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "GR-0007",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "number",
+      "valueType": "code"
+     }
+    },
+    {
+     "bbox": [
+      241,
+      181,
+      77,
+      16
+     ],
+     "component": "field-label",
+     "text": "Warehouse *"
+    },
+    {
+     "bbox": [
+      413,
+      172,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "Main",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      746,
+      138,
+      42,
+      16
+     ],
+     "component": "field-label",
+     "text": "Date *"
+    },
+    {
+     "bbox": [
+      918,
+      129,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "2026-12-02",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      746,
+      181,
+      56,
+      16
+     ],
+     "component": "field-label",
+     "text": "Supplier"
+    },
+    {
+     "bbox": [
+      918,
+      172,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "Sample Supplies Ltd",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "supplier",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      249,
+      65,
+      16
+     ],
+     "component": "column",
+     "text": "Item code",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_code",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      646,
+      249,
+      29,
+      16
+     ],
+     "component": "column",
+     "text": "Name",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      1187,
+      249,
+      58,
+      16
+     ],
+     "component": "column",
+     "text": "Quantity",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "quantity",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      283,
+      120,
+      33
+     ],
+     "component": "input",
+     "text": "P-100",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_code",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      646,
+      292,
+      122,
+      16
+     ],
+     "component": "cell",
+     "text": "Printer paper A4",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      1175,
+      283,
+      70,
+      33
+     ],
+     "component": "input",
+     "text": "20",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "quantity",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      224,
+      334,
+      95,
+      34
+     ],
+     "component": "button",
+     "text": "+ Add line",
+     "candidate": {
+      "action": "add_line"
+     }
+    },
+    {
+     "bbox": [
+      1075,
+      334,
+      71,
+      34
+     ],
+     "component": "button",
+     "text": "Cancel",
+     "candidate": {
+      "action": "cancel"
+     }
+    },
+    {
+     "bbox": [
+      1154,
+      334,
+      102,
+      34
+     ],
+     "component": "button",
+     "text": "Post receipt",
+     "candidate": {
+      "action": "post"
+     }
+    }
+   ]
+  },
+  {
+   "image": "IMG-003",
+   "screen": {
+    "title": "Goods receipt GR-0007",
+    "kind": "detail",
+    "state": "after-action"
+   },
+   "regions": [
+    {
+     "bbox": [
+      16,
+      14,
+      91,
+      20
+     ],
+     "component": "app-title",
+     "text": "Demo Stock"
+    },
+    {
+     "bbox": [
+      1173,
+      14,
+      91,
+      20
+     ],
+     "component": "banner",
+     "text": "SAMPLE DATA"
+    },
+    {
+     "bbox": [
+      16,
+      70,
+      68,
+      16
+     ],
+     "component": "nav",
+     "text": "Dashboard"
+    },
+    {
+     "bbox": [
+      16,
+      106,
+      36,
+      16
+     ],
+     "component": "nav",
+     "text": "Items"
+    },
+    {
+     "bbox": [
+      16,
+      141,
+      52,
+      16
+     ],
+     "component": "nav",
+     "text": "Receipts"
+    },
+    {
+     "bbox": [
+      16,
+      177,
+      37,
+      16
+     ],
+     "component": "nav",
+     "text": "Issues"
+    },
+    {
+     "bbox": [
+      16,
+      212,
+      64,
+      16
+     ],
+     "component": "nav",
+     "text": "Stock card"
+    },
+    {
+     "bbox": [
+      224,
+      71,
+      231,
+      24
+     ],
+     "component": "heading",
+     "text": "Goods receipt GR-0007"
+    },
+    {
+     "bbox": [
+      449,
+      77,
+      50,
+      17
+     ],
+     "component": "badge",
+     "text": "Posted",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "status",
+      "valueType": "enum"
+     }
+    },
+    {
+     "bbox": [
+      224,
+      112,
+      1032,
+      42
+     ],
+     "component": "alert",
+     "text": "Receipt posted. Stock on hand updated. Posted receipts cannot be edited."
+    },
+    {
+     "bbox": [
+      241,
+      185,
+      28,
+      16
+     ],
+     "component": "field-label",
+     "text": "Date"
+    },
+    {
+     "bbox": [
+      413,
+      185,
+      72,
+      16
+     ],
+     "component": "value",
+     "text": "2026-12-02",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      241,
+      214,
+      56,
+      16
+     ],
+     "component": "field-label",
+     "text": "Supplier"
+    },
+    {
+     "bbox": [
+      413,
+      214,
+      137,
+      16
+     ],
+     "component": "value",
+     "text": "Sample Supplies Ltd",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "supplier",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      746,
+      185,
+      63,
+      16
+     ],
+     "component": "field-label",
+     "text": "Warehouse"
+    },
+    {
+     "bbox": [
+      918,
+      185,
+      29,
+      16
+     ],
+     "component": "value",
+     "text": "Main",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      746,
+      214,
+      63,
+      16
+     ],
+     "component": "field-label",
+     "text": "Posted by"
+    },
+    {
+     "bbox": [
+      918,
+      214,
+      50,
+      16
+     ],
+     "component": "value",
+     "text": "Clerk B",
+     "candidate": {
+      "entity": "goods_receipt",
+      "field": "posted_by",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      275,
+      65,
+      16
+     ],
+     "component": "column",
+     "text": "Item code",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_code",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      536,
+      275,
+      29,
+      16
+     ],
+     "component": "column",
+     "text": "Name",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      1187,
+      275,
+      58,
+      16
+     ],
+     "component": "column",
+     "text": "Quantity",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "quantity",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      311,
+      38,
+      16
+     ],
+     "component": "cell",
+     "text": "P-100",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_code",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      536,
+      311,
+      122,
+      16
+     ],
+     "component": "cell",
+     "text": "Printer paper A4",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "item_name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      1229,
+      311,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "20",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_receipt_line",
+      "field": "quantity",
+      "valueType": "number"
+     }
+    }
+   ]
+  },
+  {
+   "image": "IMG-004",
+   "screen": {
+    "title": "New goods issue",
+    "kind": "form",
+    "state": "error"
+   },
+   "regions": [
+    {
+     "bbox": [
+      16,
+      14,
+      91,
+      20
+     ],
+     "component": "app-title",
+     "text": "Demo Stock"
+    },
+    {
+     "bbox": [
+      1173,
+      14,
+      91,
+      20
+     ],
+     "component": "banner",
+     "text": "SAMPLE DATA"
+    },
+    {
+     "bbox": [
+      16,
+      70,
+      68,
+      16
+     ],
+     "component": "nav",
+     "text": "Dashboard"
+    },
+    {
+     "bbox": [
+      16,
+      106,
+      36,
+      16
+     ],
+     "component": "nav",
+     "text": "Items"
+    },
+    {
+     "bbox": [
+      16,
+      141,
+      52,
+      16
+     ],
+     "component": "nav",
+     "text": "Receipts"
+    },
+    {
+     "bbox": [
+      16,
+      177,
+      37,
+      16
+     ],
+     "component": "nav",
+     "text": "Issues"
+    },
+    {
+     "bbox": [
+      16,
+      212,
+      64,
+      16
+     ],
+     "component": "nav",
+     "text": "Stock card"
+    },
+    {
+     "bbox": [
+      224,
+      71,
+      165,
+      24
+     ],
+     "component": "heading",
+     "text": "New goods issue"
+    },
+    {
+     "bbox": [
+      224,
+      112,
+      1032,
+      42
+     ],
+     "component": "alert",
+     "text": "Quantity exceeds stock on hand (5) for P-200."
+    },
+    {
+     "bbox": [
+      241,
+      192,
+      77,
+      16
+     ],
+     "component": "field-label",
+     "text": "Issue no. *"
+    },
+    {
+     "bbox": [
+      413,
+      183,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "GI-0003",
+     "candidate": {
+      "entity": "goods_issue",
+      "field": "number",
+      "valueType": "code"
+     }
+    },
+    {
+     "bbox": [
+      241,
+      235,
+      77,
+      16
+     ],
+     "component": "field-label",
+     "text": "Warehouse *"
+    },
+    {
+     "bbox": [
+      413,
+      226,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "Main",
+     "candidate": {
+      "entity": "goods_issue",
+      "field": "warehouse",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      746,
+      192,
+      42,
+      16
+     ],
+     "component": "field-label",
+     "text": "Date *"
+    },
+    {
+     "bbox": [
+      918,
+      183,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "2026-12-02",
+     "candidate": {
+      "entity": "goods_issue",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      746,
+      235,
+      42,
+      16
+     ],
+     "component": "field-label",
+     "text": "Reason"
+    },
+    {
+     "bbox": [
+      918,
+      226,
+      220,
+      33
+     ],
+     "component": "input",
+     "text": "Office use",
+     "candidate": {
+      "entity": "goods_issue",
+      "field": "reason",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      303,
+      65,
+      16
+     ],
+     "component": "column",
+     "text": "Item code",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_issue_line",
+      "field": "item_code",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      655,
+      303,
+      29,
+      16
+     ],
+     "component": "column",
+     "text": "Name",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_issue_line",
+      "field": "item_name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      1187,
+      303,
+      58,
+      16
+     ],
+     "component": "column",
+     "text": "Quantity",
+     "row": 0,
+     "candidate": {
+      "entity": "goods_issue_line",
+      "field": "quantity",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      337,
+      120,
+      33
+     ],
+     "component": "input",
+     "text": "P-200",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_issue_line",
+      "field": "item_code",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      655,
+      346,
+      114,
+      16
+     ],
+     "component": "cell",
+     "text": "Toner cartridge",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_issue_line",
+      "field": "item_name",
+      "valueType": "text"
+     }
+    },
+    {
+     "bbox": [
+      1175,
+      337,
+      70,
+      33
+     ],
+     "component": "input",
+     "text": "8",
+     "row": 1,
+     "candidate": {
+      "entity": "goods_issue_line",
+      "field": "quantity",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1087,
+      388,
+      70,
+      33
+     ],
+     "component": "button",
+     "text": "Cancel",
+     "candidate": {
+      "action": "cancel"
+     }
+    },
+    {
+     "bbox": [
+      1165,
+      388,
+      91,
+      33
+     ],
+     "component": "button",
+     "text": "Post issue",
+     "candidate": {
+      "action": "post"
+     }
+    }
+   ]
+  },
+  {
+   "image": "IMG-005",
+   "screen": {
+    "title": "Stock card · P-100 Printer paper A4",
+    "kind": "report",
+    "state": "report"
+   },
+   "regions": [
+    {
+     "bbox": [
+      16,
+      14,
+      91,
+      20
+     ],
+     "component": "app-title",
+     "text": "Demo Stock"
+    },
+    {
+     "bbox": [
+      1173,
+      14,
+      91,
+      20
+     ],
+     "component": "banner",
+     "text": "SAMPLE DATA"
+    },
+    {
+     "bbox": [
+      16,
+      70,
+      68,
+      16
+     ],
+     "component": "nav",
+     "text": "Dashboard"
+    },
+    {
+     "bbox": [
+      16,
+      106,
+      36,
+      16
+     ],
+     "component": "nav",
+     "text": "Items"
+    },
+    {
+     "bbox": [
+      16,
+      141,
+      52,
+      16
+     ],
+     "component": "nav",
+     "text": "Receipts"
+    },
+    {
+     "bbox": [
+      16,
+      177,
+      37,
+      16
+     ],
+     "component": "nav",
+     "text": "Issues"
+    },
+    {
+     "bbox": [
+      16,
+      212,
+      64,
+      16
+     ],
+     "component": "nav",
+     "text": "Stock card"
+    },
+    {
+     "bbox": [
+      224,
+      71,
+      333,
+      24
+     ],
+     "component": "heading",
+     "text": "Stock card · P-100 Printer paper A4"
+    },
+    {
+     "bbox": [
+      235,
+      122,
+      29,
+      16
+     ],
+     "component": "column",
+     "text": "Date",
+     "row": 0,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      535,
+      122,
+      58,
+      16
+     ],
+     "component": "column",
+     "text": "Document",
+     "row": 0,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "document",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      880,
+      122,
+      14,
+      16
+     ],
+     "component": "column",
+     "text": "In",
+     "row": 0,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "qty_in",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1009,
+      122,
+      22,
+      16
+     ],
+     "component": "column",
+     "text": "Out",
+     "row": 0,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "qty_out",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1195,
+      122,
+      50,
+      16
+     ],
+     "component": "column",
+     "text": "Balance",
+     "row": 0,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "balance",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      158,
+      76,
+      16
+     ],
+     "component": "cell",
+     "text": "2026-11-20",
+     "row": 1,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      535,
+      158,
+      53,
+      16
+     ],
+     "component": "cell",
+     "text": "GR-0005",
+     "row": 1,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "document",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      878,
+      158,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "10",
+     "row": 1,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "qty_in",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1229,
+      158,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "10",
+     "row": 1,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "balance",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      194,
+      76,
+      16
+     ],
+     "component": "cell",
+     "text": "2026-11-25",
+     "row": 2,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      535,
+      194,
+      53,
+      16
+     ],
+     "component": "cell",
+     "text": "GI-0002",
+     "row": 2,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "document",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      1023,
+      194,
+      8,
+      16
+     ],
+     "component": "cell",
+     "text": "8",
+     "row": 2,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "qty_out",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1237,
+      194,
+      8,
+      16
+     ],
+     "component": "cell",
+     "text": "2",
+     "row": 2,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "balance",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      231,
+      76,
+      16
+     ],
+     "component": "cell",
+     "text": "2026-11-28",
+     "row": 3,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      535,
+      231,
+      53,
+      16
+     ],
+     "component": "cell",
+     "text": "GR-0006",
+     "row": 3,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "document",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      878,
+      231,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "10",
+     "row": 3,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "qty_in",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1229,
+      231,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "12",
+     "row": 3,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "balance",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      235,
+      268,
+      76,
+      16
+     ],
+     "component": "cell",
+     "text": "2026-12-02",
+     "row": 4,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "date",
+      "valueType": "date"
+     }
+    },
+    {
+     "bbox": [
+      535,
+      268,
+      53,
+      16
+     ],
+     "component": "cell",
+     "text": "GR-0007",
+     "row": 4,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "document",
+      "valueType": "ref"
+     }
+    },
+    {
+     "bbox": [
+      878,
+      268,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "20",
+     "row": 4,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "qty_in",
+      "valueType": "number"
+     }
+    },
+    {
+     "bbox": [
+      1229,
+      268,
+      16,
+      16
+     ],
+     "component": "cell",
+     "text": "32",
+     "row": 4,
+     "candidate": {
+      "entity": "stock_movement",
+      "field": "balance",
+      "valueType": "number"
+     }
+    }
+   ]
+  }
+ ]
+}

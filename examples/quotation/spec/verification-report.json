@@ -1,0 +1,378 @@
+{
+  "schema": "s2a_verification_report@1",
+  "status": "VERIFIED",
+  "scope": "Labels the screenshots showed vs the app's screen metadata; acceptance tests of the confirmed business document vs the app's real test runs.",
+  "tool": "screenshot-to-anything 0.1.0",
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32-x64",
+    "date": "2026-12-02T18:09:42.374Z"
+  },
+  "inputs": {
+    "app": "examples/quotation/app/.reports/screens.json",
+    "screens": 2,
+    "testReports": [
+      "app/.reports/node.xml",
+      "app/.reports/e2e.xml"
+    ],
+    "documentSha256": "76ab013fe82ab1d4b4262fa69c8b2399e568c2a2c259fa76a8e430cac95047e5",
+    "confirmation": "simulated (synthetic fixture)"
+  },
+  "coverage": {
+    "total": 38,
+    "matched": 20,
+    "mapped": 18,
+    "excluded": 0,
+    "missing": 0,
+    "requiredMissing": 0,
+    "items": [
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Số báo giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Khách hàng",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Ngày báo giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Hiệu lực đến",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Tổng tiền",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "column",
+        "label": "Trạng thái",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "action",
+        "label": "Tạo báo giá",
+        "required": true,
+        "result": "mapped",
+        "to": "core create button \"+ Thêm báo giá\" (quote.quotation.create); e2e AT-2 creates through it"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "filter",
+        "label": "Trạng thái: Tất cả",
+        "required": false,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "filter",
+        "label": "Trạng thái: Thắng",
+        "required": false,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-01",
+        "kind": "search",
+        "label": "Tìm số báo giá, khách hàng",
+        "required": false,
+        "result": "mapped",
+        "to": "list search over Số báo giá and Khách hàng (searchable: code, customer)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Số báo giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Khách hàng",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Ngày báo giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "field",
+        "label": "Hiệu lực đến",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "STT",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column STT (web/lines.mjs)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Mặt hàng",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and item picker (web/lines.mjs)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Số lượng",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Đơn giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.price-item.form"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Chiết khấu %",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs), 0 to 30 (BR-4)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "column",
+        "label": "Thành tiền",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column (web/lines.mjs), computed by quote.line.add (BR-3); e2e AT-2 / AT-3"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "action",
+        "label": "Thêm dòng",
+        "required": true,
+        "result": "mapped",
+        "to": "button \"+ Thêm dòng\" of the lines panel (web/lines.mjs, slot detail:quote.quotation:after-info); e2e AT-2 / AT-3"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "action",
+        "label": "Hủy",
+        "required": true,
+        "result": "mapped",
+        "to": "core form button \"Huỷ\" (same word, other diacritic placement)"
+      },
+      {
+        "screen": "SCR-02",
+        "kind": "action",
+        "label": "Lưu nháp",
+        "required": true,
+        "result": "mapped",
+        "to": "submit of the core create form (a new quotation is always Nháp, BR-1 / validator quote.rules)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Khách hàng",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Người lập",
+        "required": true,
+        "result": "mapped",
+        "to": "created_by of the core entity, shown in Hoạt động (activity log)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Ngày báo giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "field",
+        "label": "Hiệu lực đến",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "STT",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column STT (web/lines.mjs)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Mặt hàng",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and item picker (web/lines.mjs)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Số lượng",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Đơn giá",
+        "required": true,
+        "result": "matched",
+        "to": "quote.price-item.form"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Chiết khấu %",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column and input (web/lines.mjs), 0 to 30 (BR-4)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "column",
+        "label": "Thành tiền",
+        "required": true,
+        "result": "mapped",
+        "to": "lines panel column (web/lines.mjs), computed by quote.line.add (BR-3); e2e AT-2 / AT-3"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "action",
+        "label": "Sửa",
+        "required": true,
+        "result": "mapped",
+        "to": "core update button \"Sửa báo giá\" (quote.quotation.update)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "action",
+        "label": "Xóa",
+        "required": true,
+        "result": "mapped",
+        "to": "core \"Lưu trữ / khôi phục báo giá\" (quote.quotation.archive): delete = archive, drafts only (BR-10, test AT-10)"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "action",
+        "label": "Gửi khách hàng",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.action quote.quotation.send"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "action",
+        "label": "Đánh dấu thua",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.action quote.quotation.lose"
+      },
+      {
+        "screen": "SCR-03",
+        "kind": "action",
+        "label": "Đánh dấu thắng",
+        "required": true,
+        "result": "matched",
+        "to": "quote.quotation.action quote.quotation.win"
+      }
+    ]
+  },
+  "acceptance": {
+    "tests": 31,
+    "passed": 31,
+    "failed": 0,
+    "skipped": 0,
+    "required": [
+      "AT-1",
+      "AT-2",
+      "AT-3",
+      "AT-4",
+      "AT-5",
+      "AT-6",
+      "AT-7",
+      "AT-8",
+      "AT-9",
+      "AT-10",
+      "AT-11",
+      "AT-12"
+    ],
+    "covered": [
+      "AT-1",
+      "AT-2",
+      "AT-3",
+      "AT-4",
+      "AT-5",
+      "AT-6",
+      "AT-7",
+      "AT-8",
+      "AT-9",
+      "AT-10",
+      "AT-11",
+      "AT-12"
+    ],
+    "notCovered": [],
+    "failing": []
+  },
+  "reasons": [],
+  "notCompared": [
+    "Behaviour of the source software beyond what the screenshots and capture notes show (hidden rules, background jobs, permissions not captured).",
+    "Data migration and history: screenshots cannot reconstruct complete records; use an authorized export and its own reconciliation.",
+    "Pixel similarity: the app uses its own OpenSilk screens on purpose; look and brand of the source are not copied.",
+    "Performance and scale beyond the tests that ran."
+  ]
+}

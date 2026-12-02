@@ -1,0 +1,738 @@
+{
+ "screens": [
+  {
+   "key": "stock.item",
+   "entity": "stock.item",
+   "class": "config",
+   "label": "Items",
+   "views": [
+    "list",
+    "form",
+    "detail"
+   ],
+   "list": {
+    "action": "stock.item.list",
+    "columns": [
+     {
+      "name": "code",
+      "label": "Item code",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "name",
+      "label": "Name",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "unit",
+      "label": "Unit",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "warehouse",
+      "label": "Warehouse",
+      "type": "enum",
+      "sort": true,
+      "valueLabels": {
+       "main": "Main"
+      }
+     },
+     {
+      "name": "on_hand",
+      "label": "On hand",
+      "type": "number",
+      "sort": true
+     }
+    ],
+    "search": [
+     "code",
+     "name"
+    ],
+    "filters": [],
+    "defaultSort": [
+     {
+      "field": "code",
+      "dir": "asc"
+     }
+    ],
+    "archived": true
+   },
+   "form": {
+    "fields": [
+     {
+      "name": "code",
+      "kind": "code",
+      "label": "Item code",
+      "required": true,
+      "max": 40,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "name",
+      "kind": "text",
+      "label": "Name",
+      "required": true,
+      "max": 200,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "unit",
+      "kind": "text",
+      "label": "Unit",
+      "required": false,
+      "max": 20,
+      "default": "pcs",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "warehouse",
+      "kind": "enum",
+      "label": "Warehouse",
+      "required": false,
+      "values": [
+       "main"
+      ],
+      "valueLabels": {
+       "main": "Main"
+      },
+      "default": "main",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "on_hand",
+      "kind": "number",
+      "label": "On hand",
+      "required": false,
+      "default": 0,
+      "scale": 0,
+      "masked": false,
+      "readOnly": false
+     }
+    ]
+   },
+   "detail": {
+    "action": "stock.item.get",
+    "activities": true,
+    "activityList": "stock.item.activities",
+    "note": "stock.item.note"
+   },
+   "actions": [
+    {
+     "verb": "create",
+     "id": "stock.item.create",
+     "label": "Thêm item",
+     "effect": "write",
+     "permission": "stock:items"
+    },
+    {
+     "verb": "update",
+     "id": "stock.item.update",
+     "label": "Sửa item",
+     "effect": "write",
+     "permission": "stock:items"
+    },
+    {
+     "verb": "archive",
+     "id": "stock.item.archive",
+     "label": "Lưu trữ / khôi phục item",
+     "effect": "write",
+     "permission": "stock:items"
+    }
+   ],
+   "bulk": [],
+   "import": {
+    "verb": "import",
+    "id": "stock.item.import",
+    "label": "Nhập item",
+    "effect": "write",
+    "permission": "stock:items"
+   },
+   "export": {
+    "action": "stock.item.export",
+    "formats": [
+     "csv",
+     "json",
+     "ndjson"
+    ]
+   },
+   "menu": {
+    "group": "stock",
+    "label": "Items",
+    "order": 10
+   }
+  },
+  {
+   "key": "stock.receipt",
+   "entity": "stock.receipt",
+   "class": "record",
+   "label": "Receipts",
+   "views": [
+    "list",
+    "form",
+    "detail"
+   ],
+   "list": {
+    "action": "stock.receipt.list",
+    "columns": [
+     {
+      "name": "code",
+      "label": "Receipt no.",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "doc_date",
+      "label": "Date",
+      "type": "date",
+      "sort": true
+     },
+     {
+      "name": "warehouse",
+      "label": "Warehouse",
+      "type": "enum",
+      "sort": true,
+      "valueLabels": {
+       "main": "Main"
+      }
+     },
+     {
+      "name": "supplier",
+      "label": "Supplier",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "status",
+      "label": "Status",
+      "type": "enum",
+      "sort": true,
+      "valueLabels": {
+       "draft": "Draft",
+       "posted": "Posted"
+      }
+     },
+     {
+      "name": "posted_by",
+      "label": "Posted by",
+      "type": "text",
+      "sort": true
+     }
+    ],
+    "search": [
+     "code",
+     "supplier"
+    ],
+    "filters": [
+     {
+      "name": "status",
+      "label": "Status",
+      "type": "enum",
+      "ops": [
+       "eq",
+       "ne",
+       "in",
+       "nin"
+      ],
+      "values": [
+       "draft",
+       "posted"
+      ],
+      "valueLabels": {
+       "draft": "Draft",
+       "posted": "Posted"
+      }
+     },
+     {
+      "name": "doc_date",
+      "label": "Date",
+      "type": "date",
+      "ops": [
+       "eq",
+       "ne",
+       "gt",
+       "gte",
+       "lt",
+       "lte",
+       "between",
+       "null"
+      ]
+     }
+    ],
+    "defaultSort": [
+     {
+      "field": "code",
+      "dir": "asc"
+     }
+    ],
+    "archived": true
+   },
+   "form": {
+    "fields": [
+     {
+      "name": "code",
+      "kind": "code",
+      "label": "Receipt no.",
+      "required": true,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "doc_date",
+      "kind": "date",
+      "label": "Date",
+      "required": true,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "warehouse",
+      "kind": "enum",
+      "label": "Warehouse",
+      "required": false,
+      "values": [
+       "main"
+      ],
+      "valueLabels": {
+       "main": "Main"
+      },
+      "default": "main",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "supplier",
+      "kind": "text",
+      "label": "Supplier",
+      "required": false,
+      "max": 200,
+      "default": "",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "status",
+      "kind": "enum",
+      "label": "Status",
+      "required": false,
+      "values": [
+       "draft",
+       "posted"
+      ],
+      "valueLabels": {
+       "draft": "Draft",
+       "posted": "Posted"
+      },
+      "default": "draft",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "posted_by",
+      "kind": "text",
+      "label": "Posted by",
+      "required": false,
+      "max": 200,
+      "default": "",
+      "masked": false,
+      "readOnly": false
+     }
+    ]
+   },
+   "detail": {
+    "action": "stock.receipt.get",
+    "activities": true,
+    "activityList": "stock.receipt.activities",
+    "note": "stock.receipt.note"
+   },
+   "actions": [
+    {
+     "verb": "create",
+     "id": "stock.receipt.create",
+     "label": "Thêm goods receipt",
+     "effect": "write",
+     "permission": "stock:write"
+    },
+    {
+     "verb": "update",
+     "id": "stock.receipt.update",
+     "label": "Sửa goods receipt",
+     "effect": "write",
+     "permission": "stock:write"
+    },
+    {
+     "verb": "archive",
+     "id": "stock.receipt.archive",
+     "label": "Lưu trữ / khôi phục goods receipt",
+     "effect": "write",
+     "permission": "stock:write"
+    },
+    {
+     "verb": "post",
+     "id": "stock.receipt.post",
+     "label": "Post receipt",
+     "effect": "write",
+     "permission": "stock:write"
+    }
+   ],
+   "bulk": [],
+   "import": null,
+   "export": {
+    "action": "stock.receipt.export",
+    "formats": [
+     "csv",
+     "json",
+     "ndjson"
+    ]
+   },
+   "menu": {
+    "group": "stock",
+    "label": "Receipts",
+    "order": 20
+   }
+  },
+  {
+   "key": "stock.issue",
+   "entity": "stock.issue",
+   "class": "record",
+   "label": "Issues",
+   "views": [
+    "list",
+    "form",
+    "detail"
+   ],
+   "list": {
+    "action": "stock.issue.list",
+    "columns": [
+     {
+      "name": "code",
+      "label": "Issue no.",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "doc_date",
+      "label": "Date",
+      "type": "date",
+      "sort": true
+     },
+     {
+      "name": "warehouse",
+      "label": "Warehouse",
+      "type": "enum",
+      "sort": true,
+      "valueLabels": {
+       "main": "Main"
+      }
+     },
+     {
+      "name": "reason",
+      "label": "Reason",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "status",
+      "label": "Status",
+      "type": "enum",
+      "sort": true,
+      "valueLabels": {
+       "draft": "Draft",
+       "posted": "Posted"
+      }
+     },
+     {
+      "name": "posted_by",
+      "label": "Posted by",
+      "type": "text",
+      "sort": true
+     }
+    ],
+    "search": [
+     "code",
+     "reason"
+    ],
+    "filters": [
+     {
+      "name": "status",
+      "label": "Status",
+      "type": "enum",
+      "ops": [
+       "eq",
+       "ne",
+       "in",
+       "nin"
+      ],
+      "values": [
+       "draft",
+       "posted"
+      ],
+      "valueLabels": {
+       "draft": "Draft",
+       "posted": "Posted"
+      }
+     },
+     {
+      "name": "doc_date",
+      "label": "Date",
+      "type": "date",
+      "ops": [
+       "eq",
+       "ne",
+       "gt",
+       "gte",
+       "lt",
+       "lte",
+       "between",
+       "null"
+      ]
+     }
+    ],
+    "defaultSort": [
+     {
+      "field": "code",
+      "dir": "asc"
+     }
+    ],
+    "archived": true
+   },
+   "form": {
+    "fields": [
+     {
+      "name": "code",
+      "kind": "code",
+      "label": "Issue no.",
+      "required": true,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "doc_date",
+      "kind": "date",
+      "label": "Date",
+      "required": true,
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "warehouse",
+      "kind": "enum",
+      "label": "Warehouse",
+      "required": false,
+      "values": [
+       "main"
+      ],
+      "valueLabels": {
+       "main": "Main"
+      },
+      "default": "main",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "reason",
+      "kind": "text",
+      "label": "Reason",
+      "required": false,
+      "max": 200,
+      "default": "",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "status",
+      "kind": "enum",
+      "label": "Status",
+      "required": false,
+      "values": [
+       "draft",
+       "posted"
+      ],
+      "valueLabels": {
+       "draft": "Draft",
+       "posted": "Posted"
+      },
+      "default": "draft",
+      "masked": false,
+      "readOnly": false
+     },
+     {
+      "name": "posted_by",
+      "kind": "text",
+      "label": "Posted by",
+      "required": false,
+      "max": 200,
+      "default": "",
+      "masked": false,
+      "readOnly": false
+     }
+    ]
+   },
+   "detail": {
+    "action": "stock.issue.get",
+    "activities": true,
+    "activityList": "stock.issue.activities",
+    "note": "stock.issue.note"
+   },
+   "actions": [
+    {
+     "verb": "create",
+     "id": "stock.issue.create",
+     "label": "Thêm goods issue",
+     "effect": "write",
+     "permission": "stock:write"
+    },
+    {
+     "verb": "update",
+     "id": "stock.issue.update",
+     "label": "Sửa goods issue",
+     "effect": "write",
+     "permission": "stock:write"
+    },
+    {
+     "verb": "archive",
+     "id": "stock.issue.archive",
+     "label": "Lưu trữ / khôi phục goods issue",
+     "effect": "write",
+     "permission": "stock:write"
+    },
+    {
+     "verb": "post",
+     "id": "stock.issue.post",
+     "label": "Post issue",
+     "effect": "write",
+     "permission": "stock:write"
+    }
+   ],
+   "bulk": [],
+   "import": null,
+   "export": {
+    "action": "stock.issue.export",
+    "formats": [
+     "csv",
+     "json",
+     "ndjson"
+    ]
+   },
+   "menu": {
+    "group": "stock",
+    "label": "Issues",
+    "order": 30
+   }
+  },
+  {
+   "key": "stock.card",
+   "entity": "stock.card",
+   "class": "replica",
+   "label": "Stock card",
+   "views": [
+    "list"
+   ],
+   "list": {
+    "action": "stock.card.list",
+    "columns": [
+     {
+      "name": "item_code",
+      "label": "Item code",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "move_date",
+      "label": "Date",
+      "type": "date",
+      "sort": true
+     },
+     {
+      "name": "document",
+      "label": "Document",
+      "type": "text",
+      "sort": true
+     },
+     {
+      "name": "qty_in",
+      "label": "In",
+      "type": "number",
+      "sort": true
+     },
+     {
+      "name": "qty_out",
+      "label": "Out",
+      "type": "number",
+      "sort": true
+     },
+     {
+      "name": "balance",
+      "label": "Balance",
+      "type": "number",
+      "sort": true
+     }
+    ],
+    "search": [
+     "item_code"
+    ],
+    "filters": [
+     {
+      "name": "item_code",
+      "label": "Item code",
+      "type": "text",
+      "ops": [
+       "eq",
+       "ne",
+       "in",
+       "nin",
+       "prefix",
+       "like"
+      ]
+     },
+     {
+      "name": "move_date",
+      "label": "Date",
+      "type": "date",
+      "ops": [
+       "eq",
+       "ne",
+       "gt",
+       "gte",
+       "lt",
+       "lte",
+       "between",
+       "null"
+      ]
+     }
+    ],
+    "defaultSort": [
+     {
+      "field": "item_code",
+      "dir": "asc"
+     }
+    ],
+    "archived": false
+   },
+   "form": null,
+   "detail": null,
+   "actions": [],
+   "bulk": [],
+   "import": null,
+   "export": {
+    "action": "stock.card.export",
+    "formats": [
+     "csv",
+     "json",
+     "ndjson"
+    ]
+   },
+   "menu": {
+    "group": "stock",
+    "label": "Stock card",
+    "order": 40
+   }
+  }
+ ]
+}

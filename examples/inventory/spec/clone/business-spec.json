@@ -1,0 +1,755 @@
+{
+  "schema": "clone_everything_spec@2",
+  "app": "Stock",
+  "purpose": "A small store room receives office supplies and issues them to staff. The clerk needs stock on hand that is always right and never negative, and a stock card per item. The app replaces the rented stock software in screenshots/ with one the company owns, on OpenSilk.",
+  "reports": [
+    "Stock card: Date, Document, In, Out, Balance, for one item"
+  ],
+  "outOfScope": [
+    "Dashboard: later",
+    "Several warehouses, transfers, stock counts, costing and valuation (send values to an accounting app later)",
+    "Copying the look, logo or name of the software in the screenshots"
+  ],
+  "contracts": {
+    "entity": {
+      "opensilk": "module",
+      "items": [
+        {
+          "name": "Goods receipt",
+          "fields": [
+            {
+              "name": "Receipt no."
+            },
+            {
+              "name": "Date"
+            },
+            {
+              "name": "Warehouse",
+              "ref": "warehouse"
+            },
+            {
+              "name": "Supplier"
+            },
+            {
+              "name": "Status"
+            },
+            {
+              "name": "Posted by",
+              "ref": "employee"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 24
+          }
+        },
+        {
+          "name": "Goods receipt line",
+          "fields": [
+            {
+              "name": "Item code",
+              "ref": "item"
+            },
+            {
+              "name": "Quantity"
+            },
+            {
+              "name": "belongs to Goods receipt"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 25
+          }
+        },
+        {
+          "name": "Goods issue",
+          "fields": [
+            {
+              "name": "Issue no."
+            },
+            {
+              "name": "Date"
+            },
+            {
+              "name": "Warehouse",
+              "ref": "warehouse"
+            },
+            {
+              "name": "Reason"
+            },
+            {
+              "name": "Status"
+            },
+            {
+              "name": "Posted by",
+              "ref": "employee"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 26
+          }
+        },
+        {
+          "name": "Goods issue line",
+          "fields": [
+            {
+              "name": "Item code",
+              "ref": "item"
+            },
+            {
+              "name": "Quantity"
+            },
+            {
+              "name": "belongs to Goods issue"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 27
+          }
+        },
+        {
+          "name": "Stock movement",
+          "fields": [
+            {
+              "name": "Item code",
+              "ref": "item"
+            },
+            {
+              "name": "Date"
+            },
+            {
+              "name": "Document"
+            },
+            {
+              "name": "In"
+            },
+            {
+              "name": "Out"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 28
+          }
+        }
+      ]
+    },
+    "masterData": {
+      "opensilk": "master-data",
+      "items": [
+        {
+          "name": "item",
+          "authority": "opensilk-core",
+          "usedBy": [
+            "Goods receipt line.Item code",
+            "Goods issue line.Item code",
+            "Stock movement.Item code"
+          ],
+          "source": {
+            "section": "Master data",
+            "line": 18
+          }
+        },
+        {
+          "name": "warehouse",
+          "authority": "opensilk-core",
+          "usedBy": [
+            "Goods receipt.Warehouse",
+            "Goods issue.Warehouse"
+          ],
+          "source": {
+            "section": "Master data",
+            "line": 19
+          }
+        },
+        {
+          "name": "employee",
+          "authority": "opensilk-core",
+          "usedBy": [
+            "Goods receipt.Posted by",
+            "Goods issue.Posted by"
+          ],
+          "source": {
+            "section": "Master data",
+            "line": 20
+          }
+        }
+      ]
+    },
+    "document": {
+      "opensilk": "documents",
+      "items": [
+        {
+          "entity": "Goods receipt",
+          "states": [
+            "new",
+            "Draft",
+            "Posted"
+          ],
+          "initial": "new",
+          "final": [
+            "Posted"
+          ]
+        },
+        {
+          "entity": "Goods issue",
+          "states": [
+            "new",
+            "Draft",
+            "Posted"
+          ],
+          "initial": "new",
+          "final": [
+            "Posted"
+          ]
+        }
+      ]
+    },
+    "workflow": {
+      "opensilk": "documents",
+      "items": [
+        {
+          "entity": "Goods receipt",
+          "from": "new",
+          "to": "Draft",
+          "action": "Save",
+          "source": {
+            "section": "Workflow",
+            "line": 32
+          }
+        },
+        {
+          "entity": "Goods receipt",
+          "from": "Draft",
+          "to": "Posted",
+          "guard": "BR-9",
+          "action": "Post receipt",
+          "source": {
+            "section": "Workflow",
+            "line": 33
+          }
+        },
+        {
+          "entity": "Goods issue",
+          "from": "new",
+          "to": "Draft",
+          "action": "Save",
+          "source": {
+            "section": "Workflow",
+            "line": 34
+          }
+        },
+        {
+          "entity": "Goods issue",
+          "from": "Draft",
+          "to": "Posted",
+          "guard": "BR-3",
+          "action": "Post issue",
+          "source": {
+            "section": "Workflow",
+            "line": 35
+          }
+        }
+      ]
+    },
+    "permission": {
+      "opensilk": "authz",
+      "items": [
+        {
+          "name": "Store clerk",
+          "can": "creates and posts goods receipts and goods issues, sees items and the stock card",
+          "scope": "all",
+          "source": {
+            "section": "Users and roles",
+            "line": 13
+          }
+        },
+        {
+          "name": "Store manager",
+          "can": "everything the clerk does, and maintains the item list",
+          "scope": "all",
+          "source": {
+            "section": "Users and roles",
+            "line": 14
+          }
+        }
+      ]
+    },
+    "rule": {
+      "opensilk": "app",
+      "items": [
+        {
+          "id": "BR-1",
+          "text": "On the stock card, Balance = previous Balance + In − Out, per item, in the item's unit, whole numbers in this version (EV-147)",
+          "source": {
+            "section": "Business rules",
+            "line": 39
+          }
+        },
+        {
+          "id": "BR-2",
+          "text": "Posting a receipt adds every line to stock on hand and writes one stock movement per line; a posted receipt or issue cannot be edited, have lines added or removed, or be archived (EV-066)",
+          "source": {
+            "section": "Business rules",
+            "line": 40
+          }
+        },
+        {
+          "id": "BR-3",
+          "text": "Posting an issue is refused when a line's quantity is more than stock on hand of that item, with \"Quantity exceeds stock on hand (5) for P-200.\" (on hand and code of the item); nothing of that issue is posted (EV-089)",
+          "source": {
+            "section": "Business rules",
+            "line": 41
+          }
+        },
+        {
+          "id": "BR-4",
+          "text": "Receipt no., Warehouse and Date are required on a goods receipt (EV-040, EV-042, EV-044)",
+          "source": {
+            "section": "Business rules",
+            "line": 42
+          }
+        },
+        {
+          "id": "BR-5",
+          "text": "Issue no., Warehouse and Date are required on a goods issue (EV-090, EV-092, EV-094)",
+          "source": {
+            "section": "Business rules",
+            "line": 43
+          }
+        },
+        {
+          "id": "BR-6",
+          "text": "On hand of an item = sum of In − Out of its stock movements; nobody types it (EV-015)",
+          "source": {
+            "section": "Business rules",
+            "line": 44
+          }
+        },
+        {
+          "id": "BR-7",
+          "text": "Receipt no. is GR- followed by 4 to 8 digits, Issue no. is GI- followed by 4 to 8 digits, each unique (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 45
+          }
+        },
+        {
+          "id": "BR-8",
+          "text": "The quantity of a line is a whole number greater than 0 (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 46
+          }
+        },
+        {
+          "id": "BR-9",
+          "text": "Posting twice (double click, retry after a timeout) posts once (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 47
+          }
+        },
+        {
+          "id": "BR-10",
+          "text": "Every item keeps one identity for life; stock movements point to that identity, not to the code (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 48
+          }
+        },
+        {
+          "id": "BR-11",
+          "text": "Stock movements are append-only: never edited or deleted (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 49
+          }
+        }
+      ]
+    },
+    "integration": {
+      "opensilk": "sync",
+      "items": [
+        {
+          "kind": "publish",
+          "name": "inventory.receipt.posted",
+          "text": "when a goods receipt is posted",
+          "delivery": "outbox",
+          "source": {
+            "section": "Integrations",
+            "line": 57
+          }
+        },
+        {
+          "kind": "publish",
+          "name": "inventory.issue.posted",
+          "text": "when a goods issue is posted",
+          "delivery": "outbox",
+          "source": {
+            "section": "Integrations",
+            "line": 58
+          }
+        }
+      ]
+    },
+    "acceptance": {
+      "opensilk": "app",
+      "items": [
+        {
+          "id": "AT-1",
+          "given": "P-100 receipts of 10, 10 and 20 and an issue of 8",
+          "when": "the stock card of P-100 is opened",
+          "then": "the balances are 10, 2, 12, 32 in date order",
+          "raw": "Given P-100 receipts of 10, 10 and 20 and an issue of 8, when the stock card of P-100 is opened, then the balances are 10, 2, 12, 32 in date order (BR-1).",
+          "rules": [
+            "BR-1"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 62
+          }
+        },
+        {
+          "id": "AT-2",
+          "given": "P-100 with 12 on hand",
+          "when": "receipt GR-0007 with 20 of P-100 is posted",
+          "then": "on hand is 32, one movement In 20 exists, and adding a line to GR-0007 is refused",
+          "raw": "Given P-100 with 12 on hand, when receipt GR-0007 with 20 of P-100 is posted, then on hand is 32, one movement In 20 exists, and adding a line to GR-0007 is refused (BR-2).",
+          "rules": [
+            "BR-2"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 63
+          }
+        },
+        {
+          "id": "AT-3",
+          "given": "P-200 with 5 on hand",
+          "when": "issue GI-0003 with 8 of P-200 is posted",
+          "then": "the app refuses with \"Quantity exceeds stock on hand (5) for P-200.\" and on hand stays 5; when an issue of 5 is posted, then on hand is 0",
+          "raw": "Given P-200 with 5 on hand, when issue GI-0003 with 8 of P-200 is posted, then the app refuses with \"Quantity exceeds stock on hand (5) for P-200.\" and on hand stays 5; when an issue of 5 is posted, then on hand is 0 (BR-3).",
+          "rules": [
+            "BR-3"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 64
+          }
+        },
+        {
+          "id": "AT-4",
+          "given": "a new goods receipt without Date",
+          "when": "it is saved",
+          "then": "the app refuses and names Date",
+          "raw": "Given a new goods receipt without Date, when it is saved, then the app refuses and names Date (BR-4).",
+          "rules": [
+            "BR-4"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 65
+          }
+        },
+        {
+          "id": "AT-5",
+          "given": "a new goods issue without Issue no.",
+          "when": "it is saved",
+          "then": "the app refuses and names Issue no.",
+          "raw": "Given a new goods issue without Issue no., when it is saved, then the app refuses and names Issue no. (BR-5).",
+          "rules": [
+            "BR-5"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 66
+          }
+        },
+        {
+          "id": "AT-6",
+          "given": "P-100 with movements In 10, Out 8, In 10",
+          "when": "the item list is opened",
+          "then": "On hand of P-100 is 12; when someone tries to change On hand directly, then the app refuses",
+          "raw": "Given P-100 with movements In 10, Out 8, In 10, when the item list is opened, then On hand of P-100 is 12; when someone tries to change On hand directly, then the app refuses (BR-6).",
+          "rules": [
+            "BR-6"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 67
+          }
+        },
+        {
+          "id": "AT-7",
+          "given": "GR-0007 exists",
+          "when": "another GR-0007 is created",
+          "then": "it is refused; when GR-7 is created, then it is refused for its format",
+          "raw": "Given GR-0007 exists, when another GR-0007 is created, then it is refused; when GR-7 is created, then it is refused for its format (BR-7).",
+          "rules": [
+            "BR-7"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 68
+          }
+        },
+        {
+          "id": "AT-8",
+          "given": "a draft receipt",
+          "when": "a line with quantity 0 or 2.5 is added",
+          "then": "it is refused",
+          "raw": "Given a draft receipt, when a line with quantity 0 or 2.5 is added, then it is refused (BR-8).",
+          "rules": [
+            "BR-8"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 69
+          }
+        },
+        {
+          "id": "AT-9",
+          "given": "a draft receipt with 20 of P-100",
+          "when": "Post receipt is sent twice with the same idempotency key and once more after it is posted",
+          "then": "on hand rises by 20 only once",
+          "raw": "Given a draft receipt with 20 of P-100, when Post receipt is sent twice with the same idempotency key and once more after it is posted, then on hand rises by 20 only once (BR-9).",
+          "rules": [
+            "BR-9"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 70
+          }
+        },
+        {
+          "id": "AT-10",
+          "given": "P-100 with movements",
+          "when": "its code is changed to P-101",
+          "then": "its stock card and on hand are unchanged",
+          "raw": "Given P-100 with movements, when its code is changed to P-101, then its stock card and on hand are unchanged (BR-10).",
+          "rules": [
+            "BR-10"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 71
+          }
+        },
+        {
+          "id": "AT-11",
+          "given": "a stock movement",
+          "when": "anyone tries to update or delete it in the database",
+          "then": "it is refused",
+          "raw": "Given a stock movement, when anyone tries to update or delete it in the database, then it is refused (BR-11).",
+          "rules": [
+            "BR-11"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 72
+          }
+        }
+      ]
+    },
+    "traceability": {
+      "opensilk": "app",
+      "items": [
+        {
+          "id": "entity:Goods receipt",
+          "section": "Records",
+          "line": 24
+        },
+        {
+          "id": "entity:Goods receipt line",
+          "section": "Records",
+          "line": 25
+        },
+        {
+          "id": "entity:Goods issue",
+          "section": "Records",
+          "line": 26
+        },
+        {
+          "id": "entity:Goods issue line",
+          "section": "Records",
+          "line": 27
+        },
+        {
+          "id": "entity:Stock movement",
+          "section": "Records",
+          "line": 28
+        },
+        {
+          "id": "transition:Goods receipt:new->Draft",
+          "section": "Workflow",
+          "line": 32
+        },
+        {
+          "id": "transition:Goods receipt:Draft->Posted",
+          "section": "Workflow",
+          "line": 33
+        },
+        {
+          "id": "transition:Goods issue:new->Draft",
+          "section": "Workflow",
+          "line": 34
+        },
+        {
+          "id": "transition:Goods issue:Draft->Posted",
+          "section": "Workflow",
+          "line": 35
+        },
+        {
+          "id": "role:Store clerk",
+          "section": "Users and roles",
+          "line": 13
+        },
+        {
+          "id": "role:Store manager",
+          "section": "Users and roles",
+          "line": 14
+        },
+        {
+          "id": "BR-1",
+          "section": "Business rules",
+          "line": 39
+        },
+        {
+          "id": "BR-2",
+          "section": "Business rules",
+          "line": 40
+        },
+        {
+          "id": "BR-3",
+          "section": "Business rules",
+          "line": 41
+        },
+        {
+          "id": "BR-4",
+          "section": "Business rules",
+          "line": 42
+        },
+        {
+          "id": "BR-5",
+          "section": "Business rules",
+          "line": 43
+        },
+        {
+          "id": "BR-6",
+          "section": "Business rules",
+          "line": 44
+        },
+        {
+          "id": "BR-7",
+          "section": "Business rules",
+          "line": 45
+        },
+        {
+          "id": "BR-8",
+          "section": "Business rules",
+          "line": 46
+        },
+        {
+          "id": "BR-9",
+          "section": "Business rules",
+          "line": 47
+        },
+        {
+          "id": "BR-10",
+          "section": "Business rules",
+          "line": 48
+        },
+        {
+          "id": "BR-11",
+          "section": "Business rules",
+          "line": 49
+        },
+        {
+          "id": "publish:inventory.receipt.posted",
+          "section": "Integrations",
+          "line": 57
+        },
+        {
+          "id": "publish:inventory.issue.posted",
+          "section": "Integrations",
+          "line": 58
+        },
+        {
+          "id": "AT-1",
+          "section": "Acceptance tests",
+          "line": 62
+        },
+        {
+          "id": "AT-2",
+          "section": "Acceptance tests",
+          "line": 63
+        },
+        {
+          "id": "AT-3",
+          "section": "Acceptance tests",
+          "line": 64
+        },
+        {
+          "id": "AT-4",
+          "section": "Acceptance tests",
+          "line": 65
+        },
+        {
+          "id": "AT-5",
+          "section": "Acceptance tests",
+          "line": 66
+        },
+        {
+          "id": "AT-6",
+          "section": "Acceptance tests",
+          "line": 67
+        },
+        {
+          "id": "AT-7",
+          "section": "Acceptance tests",
+          "line": 68
+        },
+        {
+          "id": "AT-8",
+          "section": "Acceptance tests",
+          "line": 69
+        },
+        {
+          "id": "AT-9",
+          "section": "Acceptance tests",
+          "line": 70
+        },
+        {
+          "id": "AT-10",
+          "section": "Acceptance tests",
+          "line": 71
+        },
+        {
+          "id": "AT-11",
+          "section": "Acceptance tests",
+          "line": 72
+        }
+      ]
+    }
+  },
+  "route": {
+    "kit": "opensilk-erp-kit",
+    "repo": "https://github.com/hoanganh8389/opensilk-erp-kit",
+    "reason": "orders and stock across departments"
+  },
+  "fit": {
+    "level": "conditional",
+    "reasons": [
+      "inventory needs stock movements and period close"
+    ]
+  }
+}

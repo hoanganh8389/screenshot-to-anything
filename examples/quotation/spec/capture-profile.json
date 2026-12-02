@@ -1,0 +1,70 @@
+{
+  "schema": "s2a_capture_profile@1",
+  "app": "Bán Hàng Mẫu (phần mềm báo giá hư cấu, vẽ cho ví dụ)",
+  "data": "synthetic",
+  "images": [
+    {
+      "id": "IMG-001",
+      "file": "01-danh-sach-bao-gia.png",
+      "screen": "Báo giá",
+      "state": "list",
+      "role": "Nhân viên kinh doanh",
+      "note": null
+    },
+    {
+      "id": "IMG-002",
+      "file": "02-tao-bao-gia.png",
+      "screen": "Tạo báo giá",
+      "state": "create",
+      "role": "Nhân viên kinh doanh",
+      "note": "sau khi lưu, mở chi tiết một báo giá nháp (số mẫu)"
+    },
+    {
+      "id": "IMG-003",
+      "file": "03-chi-tiet-bao-gia-nhap.png",
+      "screen": "Báo giá",
+      "state": "detail",
+      "role": "Nhân viên kinh doanh",
+      "note": "cùng báo giá BG-0001"
+    },
+    {
+      "id": "IMG-004",
+      "file": "04-loi-chiet-khau.png",
+      "screen": "Sửa báo giá",
+      "state": "error",
+      "role": "Nhân viên kinh doanh",
+      "note": "gõ chiết khấu 35 rồi bấm Lưu nháp"
+    },
+    {
+      "id": "IMG-005",
+      "file": "05-bao-gia-da-gui.png",
+      "screen": "Báo giá",
+      "state": "after-action",
+      "role": "Nhân viên kinh doanh",
+      "note": null
+    },
+    {
+      "id": "IMG-006",
+      "file": "06-danh-sach-trong.png",
+      "screen": "Báo giá",
+      "state": "empty",
+      "role": "Nhân viên kinh doanh",
+      "note": "lọc Trạng thái: Thắng khi chưa có báo giá thắng"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "IMG-002",
+      "action": "Lưu nháp",
+      "to": "IMG-003",
+      "basis": "capture-note"
+    },
+    {
+      "from": "IMG-003",
+      "action": "Gửi khách hàng",
+      "to": "IMG-005",
+      "basis": "capture-note"
+    }
+  ],
+  "problems": []
+}

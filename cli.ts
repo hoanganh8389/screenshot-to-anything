@@ -181,7 +181,7 @@ Data: ${manifest.data}${manifest.data === 'real' ? ' (REAL DATA: redact first wi
       const tests = str(args.tests)?.split(',').filter(Boolean) ?? [];
       let screens: { screens: Array<Record<string, any>> };
       let app = str(args.screens) ?? '';
-      if (str(args.screens)) screens = JSON.parse(readFileSync(str(args.screens)!, 'utf8'));
+      if (str(args.screens)) { const j = JSON.parse(readFileSync(str(args.screens)!, 'utf8')); screens = j?.data?.screens ? j.data : j; }
       else if (str(args.app)) {
         app = str(args.app)!;
         const headers: Record<string, string> = {};
@@ -189,7 +189,8 @@ Data: ${manifest.data}${manifest.data === 'real' ? ' (REAL DATA: redact first wi
         if (str(args['api-key'])) headers['x-api-key'] = str(args['api-key'])!;
         const r = await fetch(new URL('/api/v1/meta/screens', app), { headers });
         if (!r.ok) { console.error(`GET ${app}/api/v1/meta/screens: HTTP ${r.status}`); return 4; }
-        screens = await r.json() as any;
+        const j = await r.json() as any;
+        screens = j?.data?.screens ? j.data : j; // the core wraps results in { ok, data }
       } else { console.error('verify needs --app URL [--token T] or --screens screens.json, and --tests junit.xml[,…]'); return 2; }
       const map = str(args.map) ? JSON.parse(readFileSync(str(args.map)!, 'utf8')) : undefined;
       const rep = verify(dir, { screens, app, testReports: tests, map, source: str(args.source) });

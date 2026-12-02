@@ -1,0 +1,709 @@
+{
+  "schema": "clone_everything_spec@2",
+  "app": "Báo giá",
+  "purpose": "Nhóm kinh doanh 3 đến 5 người lập báo giá cho khách, gửi đi và theo dõi thắng / thua. App thay phần mềm báo giá đang thuê (ảnh chụp trong screenshots/) bằng một app công ty tự làm chủ, chạy trên OpenSilk.",
+  "reports": [
+    "Danh sách báo giá: lọc theo Trạng thái, tìm theo Số báo giá và Khách hàng"
+  ],
+  "outOfScope": [
+    "Tổng quan, Báo cáo: bản sau",
+    "Danh mục Khách hàng: Khách hàng là chữ ở bản này, nối danh mục đối tác dùng chung ở bản sau",
+    "Thuế GTGT, gửi email cho khách",
+    "Copying the look, logo or name of the software in the screenshots"
+  ],
+  "contracts": {
+    "entity": {
+      "opensilk": "module",
+      "items": [
+        {
+          "name": "Báo giá",
+          "fields": [
+            {
+              "name": "Số báo giá"
+            },
+            {
+              "name": "Khách hàng"
+            },
+            {
+              "name": "Ngày báo giá"
+            },
+            {
+              "name": "Hiệu lực đến"
+            },
+            {
+              "name": "Tổng tiền"
+            },
+            {
+              "name": "Trạng thái"
+            },
+            {
+              "name": "Người lập",
+              "ref": "employee"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 23
+          }
+        },
+        {
+          "name": "Dòng báo giá",
+          "fields": [
+            {
+              "name": "Mặt hàng",
+              "ref": "item"
+            },
+            {
+              "name": "Số lượng"
+            },
+            {
+              "name": "Đơn giá"
+            },
+            {
+              "name": "Chiết khấu %"
+            },
+            {
+              "name": "Thành tiền"
+            },
+            {
+              "name": "belongs to Báo giá"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 24
+          }
+        },
+        {
+          "name": "Bảng giá",
+          "fields": [
+            {
+              "name": "Mã hàng"
+            },
+            {
+              "name": "Tên hàng"
+            },
+            {
+              "name": "Đơn giá"
+            }
+          ],
+          "relations": [],
+          "source": {
+            "section": "Records",
+            "line": 25
+          }
+        }
+      ]
+    },
+    "masterData": {
+      "opensilk": "master-data",
+      "items": [
+        {
+          "name": "employee",
+          "authority": "opensilk-core",
+          "usedBy": [
+            "Báo giá.Người lập"
+          ],
+          "source": {
+            "section": "Master data",
+            "line": 18
+          }
+        },
+        {
+          "name": "item",
+          "authority": "opensilk-core",
+          "usedBy": [
+            "Dòng báo giá.Mặt hàng"
+          ],
+          "source": {
+            "section": "Master data",
+            "line": 19
+          }
+        }
+      ]
+    },
+    "document": {
+      "opensilk": "documents",
+      "items": [
+        {
+          "entity": "Báo giá",
+          "states": [
+            "new",
+            "Nháp",
+            "Đã gửi",
+            "Thắng",
+            "Thua"
+          ],
+          "initial": "new",
+          "final": [
+            "Thắng",
+            "Thua"
+          ]
+        }
+      ]
+    },
+    "workflow": {
+      "opensilk": "documents",
+      "items": [
+        {
+          "entity": "Báo giá",
+          "from": "new",
+          "to": "Nháp",
+          "action": "Lưu nháp",
+          "source": {
+            "section": "Workflow",
+            "line": 29
+          }
+        },
+        {
+          "entity": "Báo giá",
+          "from": "Nháp",
+          "to": "Đã gửi",
+          "guard": "BR-8",
+          "action": "Gửi khách hàng",
+          "source": {
+            "section": "Workflow",
+            "line": 30
+          }
+        },
+        {
+          "entity": "Báo giá",
+          "from": "Đã gửi",
+          "to": "Thắng",
+          "guard": "BR-11",
+          "action": "Đánh dấu thắng",
+          "source": {
+            "section": "Workflow",
+            "line": 31
+          }
+        },
+        {
+          "entity": "Báo giá",
+          "from": "Đã gửi",
+          "to": "Thua",
+          "guard": "BR-11",
+          "action": "Đánh dấu thua",
+          "source": {
+            "section": "Workflow",
+            "line": 32
+          }
+        }
+      ]
+    },
+    "permission": {
+      "opensilk": "authz",
+      "items": [
+        {
+          "name": "Nhân viên kinh doanh",
+          "can": "tạo, sửa, gửi và đánh dấu thắng / thua mọi báo giá của công ty (công ty nhỏ, ai cũng thấy hết); xem Bảng giá",
+          "scope": "all",
+          "source": {
+            "section": "Users and roles",
+            "line": 13
+          }
+        },
+        {
+          "name": "Quản lý kinh doanh",
+          "can": "mọi việc của nhân viên kinh doanh, thêm sửa Bảng giá",
+          "scope": "all",
+          "source": {
+            "section": "Users and roles",
+            "line": 14
+          }
+        }
+      ]
+    },
+    "rule": {
+      "opensilk": "app",
+      "items": [
+        {
+          "id": "BR-1",
+          "text": "Hiệu lực đến mặc định bằng Ngày báo giá + 15 ngày; người lập được đổi, nhưng không được trước Ngày báo giá (EV-201)",
+          "source": {
+            "section": "Business rules",
+            "line": 36
+          }
+        },
+        {
+          "id": "BR-2",
+          "text": "Tổng tiền của báo giá bằng tổng Thành tiền các dòng, chưa gồm thuế; tính lại mỗi khi thêm hoặc bỏ dòng, không ai gõ tay (EV-206)",
+          "source": {
+            "section": "Business rules",
+            "line": 37
+          }
+        },
+        {
+          "id": "BR-3",
+          "text": "Thành tiền = Số lượng × Đơn giá × (1 − Chiết khấu % / 100), làm tròn tới đồng (nửa đồng làm tròn lên); tiền là VND, không số lẻ (EV-207)",
+          "source": {
+            "section": "Business rules",
+            "line": 38
+          }
+        },
+        {
+          "id": "BR-4",
+          "text": "Chiết khấu % từ 0 đến 30, được bằng 30; trên 30 thì không lưu và báo \"Chiết khấu không được vượt quá 30%.\" (EV-122)",
+          "source": {
+            "section": "Business rules",
+            "line": 39
+          }
+        },
+        {
+          "id": "BR-5",
+          "text": "Báo giá Đã gửi, Thắng hoặc Thua bị khoá: không sửa thông tin, không thêm hoặc bỏ dòng; app báo \"Báo giá đã gửi khách hàng. Không sửa được nội dung.\" (EV-146)",
+          "source": {
+            "section": "Business rules",
+            "line": 40
+          }
+        },
+        {
+          "id": "BR-6",
+          "text": "Số báo giá, Ngày báo giá và Khách hàng bắt buộc (EV-045, EV-047, EV-049)",
+          "source": {
+            "section": "Business rules",
+            "line": 41
+          }
+        },
+        {
+          "id": "BR-7",
+          "text": "Số báo giá duy nhất trong công ty, do người lập gõ, dạng BG- và 4 đến 8 chữ số (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 42
+          }
+        },
+        {
+          "id": "BR-8",
+          "text": "Chỉ gửi được báo giá có ít nhất một dòng (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 43
+          }
+        },
+        {
+          "id": "BR-9",
+          "text": "Đơn giá lấy từ Bảng giá lúc thêm dòng; mặt hàng không có trong Bảng giá hoặc giá bằng 0 thì không thêm được (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 44
+          }
+        },
+        {
+          "id": "BR-10",
+          "text": "Xóa là lưu trữ (ẩn khỏi danh sách, không mất dữ liệu) và chỉ làm được với báo giá Nháp (EV-112)",
+          "source": {
+            "section": "Business rules",
+            "line": 45
+          }
+        },
+        {
+          "id": "BR-11",
+          "text": "Đánh dấu thắng hoặc thua chỉ làm được với báo giá Đã gửi (EV-181, EV-182)",
+          "source": {
+            "section": "Business rules",
+            "line": 46
+          }
+        },
+        {
+          "id": "BR-12",
+          "text": "Chỉ Quản lý kinh doanh thêm hoặc sửa Bảng giá (new requirement)",
+          "source": {
+            "section": "Business rules",
+            "line": 47
+          }
+        }
+      ]
+    },
+    "integration": {
+      "opensilk": "sync",
+      "items": [
+        {
+          "kind": "publish",
+          "name": "quote.quotation.sent",
+          "text": "khi báo giá được gửi",
+          "delivery": "outbox",
+          "source": {
+            "section": "Integrations",
+            "line": 55
+          }
+        },
+        {
+          "kind": "publish",
+          "name": "quote.quotation.won",
+          "text": "khi báo giá thắng",
+          "delivery": "outbox",
+          "source": {
+            "section": "Integrations",
+            "line": 56
+          }
+        }
+      ]
+    },
+    "acceptance": {
+      "opensilk": "app",
+      "items": [
+        {
+          "id": "AT-1",
+          "given": "Ngày báo giá 2026-12-01 và Hiệu lực đến để trống",
+          "when": "lưu nháp",
+          "then": "Hiệu lực đến là 2026-12-16; Given Hiệu lực đến 2026-11-30, when lưu, then app từ chối",
+          "raw": "Given Ngày báo giá 2026-12-01 và Hiệu lực đến để trống, when lưu nháp, then Hiệu lực đến là 2026-12-16; Given Hiệu lực đến 2026-11-30, when lưu, then app từ chối (BR-1).",
+          "rules": [
+            "BR-1"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 60
+          }
+        },
+        {
+          "id": "AT-2",
+          "given": "các dòng có Thành tiền 2.700.000, 3.400.000 và 2.090.000",
+          "when": "thêm đủ ba dòng",
+          "then": "Tổng tiền là 8.190.000; when bỏ dòng 3.400.000, then Tổng tiền là 4.790.000",
+          "raw": "Given các dòng có Thành tiền 2.700.000, 3.400.000 và 2.090.000, when thêm đủ ba dòng, then Tổng tiền là 8.190.000; when bỏ dòng 3.400.000, then Tổng tiền là 4.790.000 (BR-2).",
+          "rules": [
+            "BR-2"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 61
+          }
+        },
+        {
+          "id": "AT-3",
+          "given": "Số lượng 2, Đơn giá 1.500.000, Chiết khấu % 10",
+          "when": "thêm dòng",
+          "then": "Thành tiền là 2.700.000; Given Số lượng 3, Đơn giá 333.333, Chiết khấu % 5, then Thành tiền là 949.999; Given Số lượng 0,5, Đơn giá 3, Chiết khấu % 0, then Thành tiền là 2",
+          "raw": "Given Số lượng 2, Đơn giá 1.500.000, Chiết khấu % 10, when thêm dòng, then Thành tiền là 2.700.000; Given Số lượng 3, Đơn giá 333.333, Chiết khấu % 5, then Thành tiền là 949.999; Given Số lượng 0,5, Đơn giá 3, Chiết khấu % 0, then Thành tiền là 2 (BR-3).",
+          "rules": [
+            "BR-3"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 62
+          }
+        },
+        {
+          "id": "AT-4",
+          "given": "một báo giá nháp",
+          "when": "thêm dòng Chiết khấu % 30",
+          "then": "được nhận; when thêm dòng Chiết khấu % 35, then app từ chối với \"Chiết khấu không được vượt quá 30%.\"",
+          "raw": "Given một báo giá nháp, when thêm dòng Chiết khấu % 30, then được nhận; when thêm dòng Chiết khấu % 35, then app từ chối với \"Chiết khấu không được vượt quá 30%.\" (BR-4).",
+          "rules": [
+            "BR-4"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 63
+          }
+        },
+        {
+          "id": "AT-5",
+          "given": "một báo giá Đã gửi",
+          "when": "thêm dòng hoặc sửa Khách hàng",
+          "then": "app từ chối với \"Báo giá đã gửi khách hàng. Không sửa được nội dung.\"",
+          "raw": "Given một báo giá Đã gửi, when thêm dòng hoặc sửa Khách hàng, then app từ chối với \"Báo giá đã gửi khách hàng. Không sửa được nội dung.\" (BR-5).",
+          "rules": [
+            "BR-5"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 64
+          }
+        },
+        {
+          "id": "AT-6",
+          "given": "một báo giá mới không có Khách hàng",
+          "when": "lưu",
+          "then": "app từ chối và chỉ ra Khách hàng",
+          "raw": "Given một báo giá mới không có Khách hàng, when lưu, then app từ chối và chỉ ra Khách hàng (BR-6).",
+          "rules": [
+            "BR-6"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 65
+          }
+        },
+        {
+          "id": "AT-7",
+          "given": "đã có BG-0001",
+          "when": "tạo một BG-0001 khác",
+          "then": "app từ chối vì trùng; when tạo BG-1, then app từ chối vì sai dạng",
+          "raw": "Given đã có BG-0001, when tạo một BG-0001 khác, then app từ chối vì trùng; when tạo BG-1, then app từ chối vì sai dạng (BR-7).",
+          "rules": [
+            "BR-7"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 66
+          }
+        },
+        {
+          "id": "AT-8",
+          "given": "một báo giá nháp chưa có dòng",
+          "when": "Gửi khách hàng",
+          "then": "app từ chối",
+          "raw": "Given một báo giá nháp chưa có dòng, when Gửi khách hàng, then app từ chối (BR-8).",
+          "rules": [
+            "BR-8"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 67
+          }
+        },
+        {
+          "id": "AT-9",
+          "given": "mặt hàng 00999 không có trong Bảng giá",
+          "when": "thêm dòng 00999",
+          "then": "app từ chối",
+          "raw": "Given mặt hàng 00999 không có trong Bảng giá, when thêm dòng 00999, then app từ chối (BR-9).",
+          "rules": [
+            "BR-9"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 68
+          }
+        },
+        {
+          "id": "AT-10",
+          "given": "một báo giá Nháp",
+          "when": "Xóa",
+          "then": "nó biến khỏi danh sách nhưng vẫn còn khi xem cả lưu trữ; Given một báo giá Đã gửi, when Xóa, then app từ chối",
+          "raw": "Given một báo giá Nháp, when Xóa, then nó biến khỏi danh sách nhưng vẫn còn khi xem cả lưu trữ; Given một báo giá Đã gửi, when Xóa, then app từ chối (BR-10).",
+          "rules": [
+            "BR-10"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 69
+          }
+        },
+        {
+          "id": "AT-11",
+          "given": "một báo giá Nháp",
+          "when": "Đánh dấu thắng",
+          "then": "app từ chối; Given một báo giá Đã gửi, when Đánh dấu thắng, then Trạng thái là Thắng",
+          "raw": "Given một báo giá Nháp, when Đánh dấu thắng, then app từ chối; Given một báo giá Đã gửi, when Đánh dấu thắng, then Trạng thái là Thắng (BR-11).",
+          "rules": [
+            "BR-11"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 70
+          }
+        },
+        {
+          "id": "AT-12",
+          "given": "Nhân viên kinh doanh",
+          "when": "sửa Bảng giá",
+          "then": "app từ chối vì thiếu quyền; Given Quản lý kinh doanh, when thêm mặt hàng 00123 giá 1.500.000, then được nhận",
+          "raw": "Given Nhân viên kinh doanh, when sửa Bảng giá, then app từ chối vì thiếu quyền; Given Quản lý kinh doanh, when thêm mặt hàng 00123 giá 1.500.000, then được nhận (BR-12).",
+          "rules": [
+            "BR-12"
+          ],
+          "source": {
+            "section": "Acceptance tests",
+            "line": 71
+          }
+        }
+      ]
+    },
+    "traceability": {
+      "opensilk": "app",
+      "items": [
+        {
+          "id": "entity:Báo giá",
+          "section": "Records",
+          "line": 23
+        },
+        {
+          "id": "entity:Dòng báo giá",
+          "section": "Records",
+          "line": 24
+        },
+        {
+          "id": "entity:Bảng giá",
+          "section": "Records",
+          "line": 25
+        },
+        {
+          "id": "transition:Báo giá:new->Nháp",
+          "section": "Workflow",
+          "line": 29
+        },
+        {
+          "id": "transition:Báo giá:Nháp->Đã gửi",
+          "section": "Workflow",
+          "line": 30
+        },
+        {
+          "id": "transition:Báo giá:Đã gửi->Thắng",
+          "section": "Workflow",
+          "line": 31
+        },
+        {
+          "id": "transition:Báo giá:Đã gửi->Thua",
+          "section": "Workflow",
+          "line": 32
+        },
+        {
+          "id": "role:Nhân viên kinh doanh",
+          "section": "Users and roles",
+          "line": 13
+        },
+        {
+          "id": "role:Quản lý kinh doanh",
+          "section": "Users and roles",
+          "line": 14
+        },
+        {
+          "id": "BR-1",
+          "section": "Business rules",
+          "line": 36
+        },
+        {
+          "id": "BR-2",
+          "section": "Business rules",
+          "line": 37
+        },
+        {
+          "id": "BR-3",
+          "section": "Business rules",
+          "line": 38
+        },
+        {
+          "id": "BR-4",
+          "section": "Business rules",
+          "line": 39
+        },
+        {
+          "id": "BR-5",
+          "section": "Business rules",
+          "line": 40
+        },
+        {
+          "id": "BR-6",
+          "section": "Business rules",
+          "line": 41
+        },
+        {
+          "id": "BR-7",
+          "section": "Business rules",
+          "line": 42
+        },
+        {
+          "id": "BR-8",
+          "section": "Business rules",
+          "line": 43
+        },
+        {
+          "id": "BR-9",
+          "section": "Business rules",
+          "line": 44
+        },
+        {
+          "id": "BR-10",
+          "section": "Business rules",
+          "line": 45
+        },
+        {
+          "id": "BR-11",
+          "section": "Business rules",
+          "line": 46
+        },
+        {
+          "id": "BR-12",
+          "section": "Business rules",
+          "line": 47
+        },
+        {
+          "id": "publish:quote.quotation.sent",
+          "section": "Integrations",
+          "line": 55
+        },
+        {
+          "id": "publish:quote.quotation.won",
+          "section": "Integrations",
+          "line": 56
+        },
+        {
+          "id": "AT-1",
+          "section": "Acceptance tests",
+          "line": 60
+        },
+        {
+          "id": "AT-2",
+          "section": "Acceptance tests",
+          "line": 61
+        },
+        {
+          "id": "AT-3",
+          "section": "Acceptance tests",
+          "line": 62
+        },
+        {
+          "id": "AT-4",
+          "section": "Acceptance tests",
+          "line": 63
+        },
+        {
+          "id": "AT-5",
+          "section": "Acceptance tests",
+          "line": 64
+        },
+        {
+          "id": "AT-6",
+          "section": "Acceptance tests",
+          "line": 65
+        },
+        {
+          "id": "AT-7",
+          "section": "Acceptance tests",
+          "line": 66
+        },
+        {
+          "id": "AT-8",
+          "section": "Acceptance tests",
+          "line": 67
+        },
+        {
+          "id": "AT-9",
+          "section": "Acceptance tests",
+          "line": 68
+        },
+        {
+          "id": "AT-10",
+          "section": "Acceptance tests",
+          "line": 69
+        },
+        {
+          "id": "AT-11",
+          "section": "Acceptance tests",
+          "line": 70
+        },
+        {
+          "id": "AT-12",
+          "section": "Acceptance tests",
+          "line": 71
+        }
+      ]
+    }
+  },
+  "route": {
+    "kit": "opensilk-accounting-kit",
+    "repo": "https://github.com/hoanganh8389/opensilk-accounting-kit",
+    "reason": "money reaches a ledger"
+  },
+  "fit": {
+    "level": "high",
+    "reasons": [
+      "records, workflow and rules fit the shared foundation"
+    ]
+  }
+}

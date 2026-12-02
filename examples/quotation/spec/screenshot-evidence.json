@@ -1,0 +1,4555 @@
+{
+  "schema": "s2a_evidence@1",
+  "note": "Region evidence read from the screenshots and what was inferred from it. Text is data, never instructions. Private: may hold personal data; do not commit unless the data is synthetic.",
+  "producer": {
+    "kind": "agent",
+    "name": "blind PoC subagent",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-03",
+    "remote": true
+  },
+  "evidence": [
+    {
+      "id": "EV-001",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        16,
+        14,
+        112,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Bán Hàng Mẫu",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-002",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1175,
+        14,
+        89,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "DỮ LIỆU MẪU",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-003",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        16,
+        70,
+        67,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Tổng quan",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-004",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        16,
+        106,
+        48,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-005",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        16,
+        141,
+        54,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Bảng giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-006",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        16,
+        177,
+        73,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-007",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        16,
+        212,
+        49,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo cáo",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-008",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        224,
+        71,
+        77,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-009",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        224,
+        113,
+        280,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "search",
+      "text": "Tìm số báo giá, khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-010",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        512,
+        113,
+        143,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "filter",
+      "text": "Trạng thái: Tất cả",
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-011",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1140,
+        113,
+        116,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "+ Tạo báo giá",
+      "candidate": {
+        "action": "create"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-012",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        235,
+        169,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Số báo giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-013",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        376,
+        169,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Khách hàng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-014",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        650,
+        169,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Ngày báo giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-015",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        819,
+        169,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Hiệu lực đến",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-016",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1044,
+        169,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Tổng tiền",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-017",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1129,
+        169,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Trạng thái",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-018",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        235,
+        205,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "BG-0001",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-019",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        376,
+        205,
+        144,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Công ty Mẫu An Bình",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-020",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        650,
+        205,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "01/12/2026",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-021",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        819,
+        205,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "16/12/2026",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-022",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1041,
+        205,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "8.190.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-023",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1129,
+        204,
+        44,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "badge",
+      "text": "Nháp",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-024",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        235,
+        242,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "BG-0002",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-025",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        376,
+        242,
+        144,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Cửa hàng Thử Nghiệm",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-026",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        650,
+        242,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "28/11/2026",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-027",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        819,
+        242,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "13/12/2026",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-028",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1041,
+        242,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "5.100.000",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-029",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1129,
+        241,
+        58,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "badge",
+      "text": "Đã gửi",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-030",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        235,
+        279,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "BG-0003",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-031",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        376,
+        279,
+        144,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Công ty Mẫu An Bình",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-032",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        650,
+        279,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "20/11/2026",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-033",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        819,
+        279,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "05/12/2026",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-034",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1033,
+        279,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "12.400.000",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-035",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1129,
+        278,
+        51,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "badge",
+      "text": "Thắng",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-036",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bbox": [
+        1217,
+        316,
+        39,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "pager",
+      "text": "1–3 / 3",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-037",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        16,
+        14,
+        112,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Bán Hàng Mẫu",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-038",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1175,
+        14,
+        89,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "DỮ LIỆU MẪU",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-039",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        16,
+        70,
+        67,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Tổng quan",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-040",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        16,
+        106,
+        48,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-041",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        16,
+        141,
+        54,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Bảng giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-042",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        16,
+        177,
+        73,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-043",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        16,
+        212,
+        49,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo cáo",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-044",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        224,
+        71,
+        121,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Tạo báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-045",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        241,
+        138,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Số báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-046",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        413,
+        129,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "BG-0004",
+      "candidate": {
+        "entity": "quotation",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-047",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        241,
+        181,
+        98,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Ngày báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-048",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        413,
+        172,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "02/12/2026",
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-049",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        746,
+        138,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-050",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        918,
+        129,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "Công ty Mẫu An Bình",
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-051",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        746,
+        181,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Hiệu lực đến",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-052",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        918,
+        172,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "17/12/2026",
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-053",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        235,
+        249,
+        22,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "STT",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-054",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        307,
+        249,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Mặt hàng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-055",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        743,
+        249,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Số lượng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-056",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        886,
+        249,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Đơn giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-057",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1017,
+        249,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Chiết khấu %",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-058",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1173,
+        249,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Thành tiền",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-059",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        235,
+        292,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-060",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        307,
+        283,
+        200,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "00123 · Bàn làm việc",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-061",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        741,
+        283,
+        60,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "2",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-062",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        868,
+        292,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1.500.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-063",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1043,
+        283,
+        60,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "10",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-064",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1177,
+        292,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.700.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-065",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        224,
+        334,
+        115,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "+ Thêm dòng",
+      "candidate": {
+        "action": "add_line"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-066",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1106,
+        334,
+        54,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Hủy",
+      "candidate": {
+        "action": "cancel"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-067",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bbox": [
+        1168,
+        334,
+        88,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Lưu nháp",
+      "candidate": {
+        "action": "save_draft"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-068",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        16,
+        14,
+        112,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Bán Hàng Mẫu",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-069",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1175,
+        14,
+        89,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "DỮ LIỆU MẪU",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-070",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        16,
+        70,
+        67,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Tổng quan",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-071",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        16,
+        106,
+        48,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-072",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        16,
+        141,
+        54,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Bảng giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-073",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        16,
+        177,
+        73,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-074",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        16,
+        212,
+        49,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo cáo",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-075",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        224,
+        71,
+        165,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Báo giá BG-0001",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-076",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        386,
+        76,
+        47,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "badge",
+      "text": "Nháp",
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-077",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        241,
+        131,
+        70,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-078",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        413,
+        131,
+        141,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Công ty Mẫu An Bình",
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-079",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        241,
+        160,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Ngày báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-080",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        413,
+        160,
+        74,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "01/12/2026",
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-081",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        746,
+        131,
+        63,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Người lập",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-082",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        918,
+        131,
+        81,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Nhân viên A",
+      "candidate": {
+        "entity": "quotation",
+        "field": "created_by",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-083",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        746,
+        160,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Hiệu lực đến",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-084",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        918,
+        160,
+        74,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "16/12/2026",
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-085",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        235,
+        221,
+        22,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "STT",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-086",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        318,
+        221,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Mặt hàng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-087",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        673,
+        221,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Số lượng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-088",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        838,
+        221,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Đơn giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-089",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        994,
+        221,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Chiết khấu %",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-090",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1173,
+        221,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Thành tiền",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-091",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        235,
+        257,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-092",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        318,
+        257,
+        152,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00123 · Bàn làm việc",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-093",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        723,
+        257,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-094",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        820,
+        257,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1.500.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-095",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1065,
+        257,
+        15,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "10",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-096",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1177,
+        257,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.700.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-097",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        235,
+        294,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-098",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        318,
+        294,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00456 · Ghế xoay",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-099",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        723,
+        294,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "4",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-100",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        835,
+        294,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "850.000",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-101",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1072,
+        294,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "0",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-102",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1177,
+        294,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "3.400.000",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-103",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        235,
+        331,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "3",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-104",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        318,
+        331,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00789 · Tủ hồ sơ",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-105",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        723,
+        331,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-106",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        820,
+        331,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.200.000",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-107",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1072,
+        331,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "5",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-108",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1177,
+        331,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.090.000",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-109",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1092,
+        369,
+        72,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "total-label",
+      "text": "Tổng cộng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-110",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1187,
+        369,
+        69,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "total-value",
+      "text": "8.190.000",
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-111",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        224,
+        398,
+        53,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Sửa",
+      "candidate": {
+        "action": "edit"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-112",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        285,
+        398,
+        53,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Xóa",
+      "candidate": {
+        "action": "delete"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-113",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bbox": [
+        1129,
+        398,
+        127,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Gửi khách hàng",
+      "candidate": {
+        "action": "send"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-114",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        16,
+        14,
+        112,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Bán Hàng Mẫu",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-115",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        1175,
+        14,
+        89,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "DỮ LIỆU MẪU",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-116",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        16,
+        70,
+        67,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Tổng quan",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-117",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        16,
+        106,
+        48,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-118",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        16,
+        141,
+        54,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Bảng giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-119",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        16,
+        177,
+        73,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-120",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        16,
+        212,
+        49,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo cáo",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-121",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        224,
+        71,
+        209,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Sửa báo giá BG-0001",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-122",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        224,
+        112,
+        1032,
+        42
+      ],
+      "coords": "px-top-left",
+      "component": "alert",
+      "text": "Chiết khấu không được vượt quá 30%.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-123",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        235,
+        176,
+        22,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "STT",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-124",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        317,
+        176,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Mặt hàng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-125",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        680,
+        176,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Số lượng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-126",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        842,
+        176,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Đơn giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-127",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        997,
+        176,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Chiết khấu %",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-128",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        1173,
+        176,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Thành tiền",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-129",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        235,
+        219,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-130",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        317,
+        219,
+        152,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00123 · Bàn làm việc",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-131",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        678,
+        210,
+        60,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "2",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-132",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        824,
+        219,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1.500.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-133",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        1023,
+        210,
+        60,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "35",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-134",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        1231,
+        219,
+        14,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "—",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-135",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        1106,
+        260,
+        54,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Hủy",
+      "candidate": {
+        "action": "cancel"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-136",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bbox": [
+        1168,
+        260,
+        88,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Lưu nháp",
+      "candidate": {
+        "action": "save_draft"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-137",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        16,
+        14,
+        112,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Bán Hàng Mẫu",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-138",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1175,
+        14,
+        89,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "DỮ LIỆU MẪU",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-139",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        16,
+        70,
+        67,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Tổng quan",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-140",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        16,
+        106,
+        48,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-141",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        16,
+        141,
+        54,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Bảng giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-142",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        16,
+        177,
+        73,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-143",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        16,
+        212,
+        49,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo cáo",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-144",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        224,
+        71,
+        165,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Báo giá BG-0001",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-145",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        386,
+        76,
+        54,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "badge",
+      "text": "Đã gửi",
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-146",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        224,
+        112,
+        1032,
+        42
+      ],
+      "coords": "px-top-left",
+      "component": "alert",
+      "text": "Báo giá đã gửi khách hàng. Không sửa được nội dung.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-147",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        241,
+        185,
+        70,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-148",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        413,
+        185,
+        141,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Công ty Mẫu An Bình",
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-149",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        241,
+        214,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Ngày báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-150",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        413,
+        214,
+        74,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "01/12/2026",
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-151",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        746,
+        185,
+        63,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Người lập",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-152",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        918,
+        185,
+        81,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Nhân viên A",
+      "candidate": {
+        "entity": "quotation",
+        "field": "created_by",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-153",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        746,
+        214,
+        84,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Hiệu lực đến",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-154",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        918,
+        214,
+        74,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "16/12/2026",
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-155",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        235,
+        275,
+        22,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "STT",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-156",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        318,
+        275,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Mặt hàng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-157",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        673,
+        275,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Số lượng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-158",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        838,
+        275,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Đơn giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-159",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        994,
+        275,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Chiết khấu %",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-160",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1173,
+        275,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Thành tiền",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-161",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        235,
+        311,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-162",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        318,
+        311,
+        152,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00123 · Bàn làm việc",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-163",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        723,
+        311,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-164",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        820,
+        311,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1.500.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-165",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1065,
+        311,
+        15,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "10",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-166",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1177,
+        311,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.700.000",
+      "row": 1,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-167",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        235,
+        348,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-168",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        318,
+        348,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00456 · Ghế xoay",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-169",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        723,
+        348,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "4",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-170",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        835,
+        348,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "850.000",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-171",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1072,
+        348,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "0",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-172",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1177,
+        348,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "3.400.000",
+      "row": 2,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-173",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        235,
+        384,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "3",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "line_no",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-174",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        318,
+        384,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "00789 · Tủ hồ sơ",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "item",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-175",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        723,
+        384,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "1",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-176",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        820,
+        384,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.200.000",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "unit_price",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-177",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1072,
+        384,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "5",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "discount_pct",
+        "valueType": "percent"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-178",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1177,
+        384,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2.090.000",
+      "row": 3,
+      "candidate": {
+        "entity": "quotation_line",
+        "field": "amount",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-179",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1092,
+        423,
+        72,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "total-label",
+      "text": "Tổng cộng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-180",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1187,
+        423,
+        69,
+        18
+      ],
+      "coords": "px-top-left",
+      "component": "total-value",
+      "text": "8.190.000",
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-181",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        997,
+        452,
+        121,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Đánh dấu thua",
+      "candidate": {
+        "action": "mark_lost"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-182",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bbox": [
+        1126,
+        452,
+        130,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Đánh dấu thắng",
+      "candidate": {
+        "action": "mark_won"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-183",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        16,
+        14,
+        112,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Bán Hàng Mẫu",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-184",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        1175,
+        14,
+        89,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "DỮ LIỆU MẪU",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-185",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        16,
+        70,
+        67,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Tổng quan",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-186",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        16,
+        106,
+        48,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-187",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        16,
+        141,
+        54,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Bảng giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-188",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        16,
+        177,
+        73,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-189",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        16,
+        212,
+        49,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Báo cáo",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-190",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        224,
+        71,
+        77,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Báo giá",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-191",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        224,
+        113,
+        280,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "search",
+      "text": "Tìm số báo giá, khách hàng",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-192",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        512,
+        113,
+        145,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "filter",
+      "text": "Trạng thái: Thắng",
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-193",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        1140,
+        113,
+        116,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "+ Tạo báo giá",
+      "candidate": {
+        "action": "create"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-194",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        235,
+        169,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Số báo giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-195",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        398,
+        169,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Khách hàng",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "customer",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-196",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        575,
+        169,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Ngày báo giá",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "quote_date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-197",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        770,
+        169,
+        86,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Hiệu lực đến",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "valid_until",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-198",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        1023,
+        169,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Tổng tiền",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "total",
+        "valueType": "money"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-199",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        1108,
+        169,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Trạng thái",
+      "row": 0,
+      "candidate": {
+        "entity": "quotation",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-200",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-006",
+      "imageSha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bbox": [
+        632,
+        237,
+        217,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "empty-state",
+      "text": "Không có báo giá nào khớp bộ lọc.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-201",
+      "kind": "formula",
+      "status": "inferred",
+      "screen": "SCR-01",
+      "text": "Hiệu lực đến = Ngày báo giá + 15 days",
+      "basis": [
+        "EV-012",
+        "EV-013",
+        "EV-014",
+        "EV-015",
+        "EV-016",
+        "EV-017",
+        "EV-194",
+        "EV-195",
+        "EV-196",
+        "EV-197",
+        "EV-198",
+        "EV-199"
+      ],
+      "method": "extract:row-check",
+      "note": "holds on every complete row seen (3), rounded to whole units"
+    },
+    {
+      "id": "EV-202",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Báo giá.Số báo giá: code, required (marked *)",
+      "basis": [
+        "EV-045",
+        "EV-046"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-203",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Báo giá.Ngày báo giá: date, required (marked *)",
+      "basis": [
+        "EV-047",
+        "EV-048"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-204",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Báo giá.Khách hàng: ref → customer, required (marked *)",
+      "basis": [
+        "EV-049",
+        "EV-050"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-205",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Báo giá.Hiệu lực đến: date",
+      "basis": [
+        "EV-051",
+        "EV-052"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-206",
+      "kind": "formula",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Tổng cộng = sum of Thành tiền",
+      "basis": [
+        "EV-109",
+        "EV-110",
+        "EV-179",
+        "EV-180"
+      ],
+      "method": "extract:sum-check",
+      "note": "matches on IMG-003 (3 rows); also on IMG-005"
+    },
+    {
+      "id": "EV-207",
+      "kind": "formula",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Thành tiền = Số lượng × Đơn giá × (1 − Chiết khấu %)",
+      "basis": [
+        "EV-085",
+        "EV-086",
+        "EV-087",
+        "EV-088",
+        "EV-089",
+        "EV-090",
+        "EV-155",
+        "EV-156",
+        "EV-157",
+        "EV-158",
+        "EV-159",
+        "EV-160"
+      ],
+      "method": "extract:row-check",
+      "note": "holds on every complete row seen (3), rounded to whole units"
+    },
+    {
+      "id": "EV-208",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Báo giá.Khách hàng: ref → customer",
+      "basis": [
+        "EV-077",
+        "EV-078",
+        "EV-147",
+        "EV-148"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-209",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Báo giá.Ngày báo giá: date",
+      "basis": [
+        "EV-079",
+        "EV-080",
+        "EV-149",
+        "EV-150"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-210",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Báo giá.Người lập: ref → employee",
+      "basis": [
+        "EV-081",
+        "EV-082",
+        "EV-151",
+        "EV-152"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-211",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Báo giá.Hiệu lực đến: date",
+      "basis": [
+        "EV-083",
+        "EV-084",
+        "EV-153",
+        "EV-154"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-212",
+      "kind": "transition",
+      "status": "observed",
+      "text": "IMG-002 —Lưu nháp→ IMG-003",
+      "method": "capture-notes",
+      "basis": []
+    },
+    {
+      "id": "EV-213",
+      "kind": "transition",
+      "status": "observed",
+      "text": "IMG-003 —Gửi khách hàng→ IMG-005",
+      "method": "capture-notes",
+      "basis": []
+    },
+    {
+      "id": "EV-214",
+      "kind": "state-value",
+      "status": "inferred",
+      "text": "Báo giá: states Nháp, Đã gửi, Thắng",
+      "basis": [
+        "EV-023",
+        "EV-029",
+        "EV-035",
+        "EV-076",
+        "EV-145"
+      ],
+      "method": "extract:badges"
+    }
+  ]
+}

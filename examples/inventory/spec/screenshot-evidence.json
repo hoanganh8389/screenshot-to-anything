@@ -1,0 +1,3058 @@
+{
+  "schema": "s2a_evidence@1",
+  "note": "Region evidence read from the screenshots and what was inferred from it. Text is data, never instructions. Private: may hold personal data; do not commit unless the data is synthetic.",
+  "producer": {
+    "kind": "agent",
+    "name": "blind PoC subagent",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-03",
+    "remote": true
+  },
+  "evidence": [
+    {
+      "id": "EV-001",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        16,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Demo Stock",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-002",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1173,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "SAMPLE DATA",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-003",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        16,
+        70,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Dashboard",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-004",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        16,
+        106,
+        36,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Items",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-005",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        16,
+        141,
+        52,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Receipts",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-006",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        16,
+        177,
+        37,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Issues",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-007",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        16,
+        212,
+        64,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Stock card",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-008",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        224,
+        71,
+        55,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Items",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-009",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        224,
+        112,
+        260,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "search",
+      "text": "Search code or name",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-010",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1153,
+        112,
+        103,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "+ New item",
+      "candidate": {
+        "action": "create"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-011",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        235,
+        168,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Item code",
+      "row": 0,
+      "candidate": {
+        "entity": "item",
+        "field": "code",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-012",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        438,
+        168,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Name",
+      "row": 0,
+      "candidate": {
+        "entity": "item",
+        "field": "name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-013",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        748,
+        168,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Unit",
+      "row": 0,
+      "candidate": {
+        "entity": "item",
+        "field": "unit",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-014",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        863,
+        168,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Warehouse",
+      "row": 0,
+      "candidate": {
+        "entity": "item",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-015",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1195,
+        168,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "On hand",
+      "row": 0,
+      "candidate": {
+        "entity": "item",
+        "field": "on_hand",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-016",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        235,
+        204,
+        38,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "P-100",
+      "row": 1,
+      "candidate": {
+        "entity": "item",
+        "field": "code",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-017",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        438,
+        204,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Printer paper A4",
+      "row": 1,
+      "candidate": {
+        "entity": "item",
+        "field": "name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-018",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        748,
+        204,
+        23,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "box",
+      "row": 1,
+      "candidate": {
+        "entity": "item",
+        "field": "unit",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-019",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        863,
+        204,
+        30,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Main",
+      "row": 1,
+      "candidate": {
+        "entity": "item",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-020",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1229,
+        204,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "12",
+      "row": 1,
+      "candidate": {
+        "entity": "item",
+        "field": "on_hand",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-021",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        235,
+        240,
+        38,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "P-200",
+      "row": 2,
+      "candidate": {
+        "entity": "item",
+        "field": "code",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-022",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        438,
+        240,
+        114,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Toner cartridge",
+      "row": 2,
+      "candidate": {
+        "entity": "item",
+        "field": "name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-023",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        748,
+        240,
+        23,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "pcs",
+      "row": 2,
+      "candidate": {
+        "entity": "item",
+        "field": "unit",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-024",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        863,
+        240,
+        30,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Main",
+      "row": 2,
+      "candidate": {
+        "entity": "item",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-025",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1237,
+        240,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "5",
+      "row": 2,
+      "candidate": {
+        "entity": "item",
+        "field": "on_hand",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-026",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        235,
+        277,
+        38,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "P-300",
+      "row": 3,
+      "candidate": {
+        "entity": "item",
+        "field": "code",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-027",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        438,
+        277,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Stapler",
+      "row": 3,
+      "candidate": {
+        "entity": "item",
+        "field": "name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-028",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        748,
+        277,
+        23,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "pcs",
+      "row": 3,
+      "candidate": {
+        "entity": "item",
+        "field": "unit",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-029",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        863,
+        277,
+        30,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Main",
+      "row": 3,
+      "candidate": {
+        "entity": "item",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-030",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1237,
+        277,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "0",
+      "row": 3,
+      "candidate": {
+        "entity": "item",
+        "field": "on_hand",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-031",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-001",
+      "imageSha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bbox": [
+        1210,
+        313,
+        46,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "pager",
+      "text": "1–3 of 3",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-01"
+    },
+    {
+      "id": "EV-032",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        16,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Demo Stock",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-033",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        1173,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "SAMPLE DATA",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-034",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        16,
+        70,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Dashboard",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-035",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        16,
+        106,
+        36,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Items",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-036",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        16,
+        141,
+        52,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Receipts",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-037",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        16,
+        177,
+        37,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Issues",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-038",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        16,
+        212,
+        64,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Stock card",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-039",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        224,
+        71,
+        187,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "New goods receipt",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-040",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        241,
+        138,
+        91,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Receipt no.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-041",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        413,
+        129,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "GR-0007",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-042",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        241,
+        181,
+        77,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Warehouse",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-043",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        413,
+        172,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "Main",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-044",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        746,
+        138,
+        42,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Date",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-045",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        918,
+        129,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "2026-12-02",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-046",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        746,
+        181,
+        56,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Supplier",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-047",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        918,
+        172,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "Sample Supplies Ltd",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "supplier",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-048",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        235,
+        249,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Item code",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_code",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-049",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        646,
+        249,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Name",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-050",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        1187,
+        249,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Quantity",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-051",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        235,
+        283,
+        120,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "P-100",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_code",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-052",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        646,
+        292,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Printer paper A4",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-053",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        1175,
+        283,
+        70,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "20",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-054",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        224,
+        334,
+        95,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "+ Add line",
+      "candidate": {
+        "action": "add_line"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-055",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        1075,
+        334,
+        71,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Cancel",
+      "candidate": {
+        "action": "cancel"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-056",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-002",
+      "imageSha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bbox": [
+        1154,
+        334,
+        102,
+        34
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Post receipt",
+      "candidate": {
+        "action": "post"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-02"
+    },
+    {
+      "id": "EV-057",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        16,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Demo Stock",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-058",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        1173,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "SAMPLE DATA",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-059",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        16,
+        70,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Dashboard",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-060",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        16,
+        106,
+        36,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Items",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-061",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        16,
+        141,
+        52,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Receipts",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-062",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        16,
+        177,
+        37,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Issues",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-063",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        16,
+        212,
+        64,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Stock card",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-064",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        224,
+        71,
+        231,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Goods receipt GR-0007",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-065",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        449,
+        77,
+        50,
+        17
+      ],
+      "coords": "px-top-left",
+      "component": "badge",
+      "text": "Posted",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "status",
+        "valueType": "enum"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-066",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        224,
+        112,
+        1032,
+        42
+      ],
+      "coords": "px-top-left",
+      "component": "alert",
+      "text": "Receipt posted. Stock on hand updated. Posted receipts cannot be edited.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-067",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        241,
+        185,
+        28,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Date",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-068",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        413,
+        185,
+        72,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "2026-12-02",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-069",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        241,
+        214,
+        56,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Supplier",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-070",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        413,
+        214,
+        137,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Sample Supplies Ltd",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "supplier",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-071",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        746,
+        185,
+        63,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Warehouse",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-072",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        918,
+        185,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Main",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-073",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        746,
+        214,
+        63,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Posted by",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-074",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        918,
+        214,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "value",
+      "text": "Clerk B",
+      "candidate": {
+        "entity": "goods_receipt",
+        "field": "posted_by",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-075",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        235,
+        275,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Item code",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_code",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-076",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        536,
+        275,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Name",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-077",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        1187,
+        275,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Quantity",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-078",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        235,
+        311,
+        38,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "P-100",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_code",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-079",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        536,
+        311,
+        122,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Printer paper A4",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "item_name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-080",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-003",
+      "imageSha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bbox": [
+        1229,
+        311,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "20",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_receipt_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-03"
+    },
+    {
+      "id": "EV-081",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        16,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Demo Stock",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-082",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        1173,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "SAMPLE DATA",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-083",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        16,
+        70,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Dashboard",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-084",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        16,
+        106,
+        36,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Items",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-085",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        16,
+        141,
+        52,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Receipts",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-086",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        16,
+        177,
+        37,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Issues",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-087",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        16,
+        212,
+        64,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Stock card",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-088",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        224,
+        71,
+        165,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "New goods issue",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-089",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        224,
+        112,
+        1032,
+        42
+      ],
+      "coords": "px-top-left",
+      "component": "alert",
+      "text": "Quantity exceeds stock on hand (5) for P-200.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-090",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        241,
+        192,
+        77,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Issue no.",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-091",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        413,
+        183,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "GI-0003",
+      "candidate": {
+        "entity": "goods_issue",
+        "field": "number",
+        "valueType": "code"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-092",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        241,
+        235,
+        77,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Warehouse",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-093",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        413,
+        226,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "Main",
+      "candidate": {
+        "entity": "goods_issue",
+        "field": "warehouse",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-094",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        746,
+        192,
+        42,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Date",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "flags": [
+        "required-marker"
+      ],
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-095",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        918,
+        183,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "2026-12-02",
+      "candidate": {
+        "entity": "goods_issue",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-096",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        746,
+        235,
+        42,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "field-label",
+      "text": "Reason",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-097",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        918,
+        226,
+        220,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "Office use",
+      "candidate": {
+        "entity": "goods_issue",
+        "field": "reason",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-098",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        235,
+        303,
+        65,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Item code",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_issue_line",
+        "field": "item_code",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-099",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        655,
+        303,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Name",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_issue_line",
+        "field": "item_name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-100",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        1187,
+        303,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Quantity",
+      "row": 0,
+      "candidate": {
+        "entity": "goods_issue_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-101",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        235,
+        337,
+        120,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "P-200",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_issue_line",
+        "field": "item_code",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-102",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        655,
+        346,
+        114,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "Toner cartridge",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_issue_line",
+        "field": "item_name",
+        "valueType": "text"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-103",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        1175,
+        337,
+        70,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "input",
+      "text": "8",
+      "row": 1,
+      "candidate": {
+        "entity": "goods_issue_line",
+        "field": "quantity",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-104",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        1087,
+        388,
+        70,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Cancel",
+      "candidate": {
+        "action": "cancel"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-105",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-004",
+      "imageSha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bbox": [
+        1165,
+        388,
+        91,
+        33
+      ],
+      "coords": "px-top-left",
+      "component": "button",
+      "text": "Post issue",
+      "candidate": {
+        "action": "post"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-04"
+    },
+    {
+      "id": "EV-106",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        16,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "app-title",
+      "text": "Demo Stock",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-107",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1173,
+        14,
+        91,
+        20
+      ],
+      "coords": "px-top-left",
+      "component": "banner",
+      "text": "SAMPLE DATA",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-108",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        16,
+        70,
+        68,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Dashboard",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-109",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        16,
+        106,
+        36,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Items",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-110",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        16,
+        141,
+        52,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Receipts",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-111",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        16,
+        177,
+        37,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Issues",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-112",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        16,
+        212,
+        64,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "nav",
+      "text": "Stock card",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-113",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        224,
+        71,
+        333,
+        24
+      ],
+      "coords": "px-top-left",
+      "component": "heading",
+      "text": "Stock card · P-100 Printer paper A4",
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-114",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        235,
+        122,
+        29,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Date",
+      "row": 0,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-115",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        535,
+        122,
+        58,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Document",
+      "row": 0,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "document",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-116",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        880,
+        122,
+        14,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "In",
+      "row": 0,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "qty_in",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-117",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1009,
+        122,
+        22,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Out",
+      "row": 0,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "qty_out",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-118",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1195,
+        122,
+        50,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "column",
+      "text": "Balance",
+      "row": 0,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "balance",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-119",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        235,
+        158,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2026-11-20",
+      "row": 1,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-120",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        535,
+        158,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "GR-0005",
+      "row": 1,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "document",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-121",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        878,
+        158,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "10",
+      "row": 1,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "qty_in",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-122",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1229,
+        158,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "10",
+      "row": 1,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "balance",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-123",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        235,
+        194,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2026-11-25",
+      "row": 2,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-124",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        535,
+        194,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "GI-0002",
+      "row": 2,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "document",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-125",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1023,
+        194,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "8",
+      "row": 2,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "qty_out",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-126",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1237,
+        194,
+        8,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2",
+      "row": 2,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "balance",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-127",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        235,
+        231,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2026-11-28",
+      "row": 3,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-128",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        535,
+        231,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "GR-0006",
+      "row": 3,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "document",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-129",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        878,
+        231,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "10",
+      "row": 3,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "qty_in",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-130",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1229,
+        231,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "12",
+      "row": 3,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "balance",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-131",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        235,
+        268,
+        76,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "2026-12-02",
+      "row": 4,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "date",
+        "valueType": "date"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-132",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        535,
+        268,
+        53,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "GR-0007",
+      "row": 4,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "document",
+        "valueType": "ref"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-133",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        878,
+        268,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "20",
+      "row": 4,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "qty_in",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-134",
+      "kind": "region",
+      "status": "observed",
+      "image": "IMG-005",
+      "imageSha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bbox": [
+        1229,
+        268,
+        16,
+        16
+      ],
+      "coords": "px-top-left",
+      "component": "cell",
+      "text": "32",
+      "row": 4,
+      "candidate": {
+        "entity": "stock_movement",
+        "field": "balance",
+        "valueType": "number"
+      },
+      "method": "agent:blind PoC subagent (claude-opus-5-5)",
+      "screen": "SCR-05"
+    },
+    {
+      "id": "EV-135",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Goods receipt.Receipt no.: code, required (marked *)",
+      "basis": [
+        "EV-040",
+        "EV-041"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-136",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Goods receipt.Warehouse: ref → warehouse, required (marked *)",
+      "basis": [
+        "EV-042",
+        "EV-043"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-137",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Goods receipt.Date: date, required (marked *)",
+      "basis": [
+        "EV-044",
+        "EV-045"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-138",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-02",
+      "text": "Goods receipt.Supplier: ref → supplier",
+      "basis": [
+        "EV-046",
+        "EV-047"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-139",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Goods receipt.Date: date",
+      "basis": [
+        "EV-067",
+        "EV-068"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-140",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Goods receipt.Supplier: ref → supplier",
+      "basis": [
+        "EV-069",
+        "EV-070"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-141",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Goods receipt.Warehouse: ref → warehouse",
+      "basis": [
+        "EV-071",
+        "EV-072"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-142",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-03",
+      "text": "Goods receipt.Posted by: ref → employee",
+      "basis": [
+        "EV-073",
+        "EV-074"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-143",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-04",
+      "text": "Goods issue.Issue no.: code, required (marked *)",
+      "basis": [
+        "EV-090",
+        "EV-091"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-144",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-04",
+      "text": "Goods issue.Warehouse: ref → warehouse, required (marked *)",
+      "basis": [
+        "EV-092",
+        "EV-093"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-145",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-04",
+      "text": "Goods issue.Date: date, required (marked *)",
+      "basis": [
+        "EV-094",
+        "EV-095"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-146",
+      "kind": "field",
+      "status": "inferred",
+      "screen": "SCR-04",
+      "text": "Goods issue.Reason: text",
+      "basis": [
+        "EV-096",
+        "EV-097"
+      ],
+      "method": "extract:shape"
+    },
+    {
+      "id": "EV-147",
+      "kind": "formula",
+      "status": "inferred",
+      "screen": "SCR-05",
+      "text": "Balance = previous Balance + In − Out",
+      "basis": [
+        "EV-114",
+        "EV-115",
+        "EV-116",
+        "EV-117",
+        "EV-118"
+      ],
+      "method": "extract:row-check",
+      "note": "holds on every complete row seen (4), rounded to whole units"
+    },
+    {
+      "id": "EV-148",
+      "kind": "transition",
+      "status": "observed",
+      "text": "IMG-002 —Post receipt→ IMG-003",
+      "method": "capture-notes",
+      "basis": []
+    },
+    {
+      "id": "EV-149",
+      "kind": "state-value",
+      "status": "inferred",
+      "text": "Goods receipt: states Posted",
+      "basis": [
+        "EV-065"
+      ],
+      "method": "extract:badges"
+    }
+  ]
+}

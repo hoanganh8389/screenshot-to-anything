@@ -1,0 +1,199 @@
+{
+  "schema": "s2a_ui_spec@1",
+  "note": "Presentation only (labels, order, filters, buttons as seen). It never adds records or rules: the confirmed business document and its BusinessSpec stay the source of truth. Build screens with OpenSilk screen primitives; do not copy the look, logo or name of the source software.",
+  "menu": [
+    "Dashboard",
+    "Items",
+    "Receipts",
+    "Issues",
+    "Stock card"
+  ],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "entity": "Items",
+      "kind": "list",
+      "title": "Items",
+      "columns": [
+        "Item code",
+        "Name",
+        "Unit",
+        "Warehouse",
+        "On hand"
+      ],
+      "fields": [],
+      "filters": [],
+      "search": [
+        "Search code or name"
+      ],
+      "actions": [
+        "New item"
+      ],
+      "tables": [],
+      "messages": [],
+      "images": [
+        "IMG-001"
+      ]
+    },
+    {
+      "id": "SCR-02",
+      "entity": "Goods receipt",
+      "kind": "form",
+      "title": "New goods receipt",
+      "columns": [],
+      "fields": [
+        {
+          "label": "Receipt no.",
+          "required": true
+        },
+        {
+          "label": "Date",
+          "required": true
+        },
+        {
+          "label": "Warehouse",
+          "required": true
+        },
+        {
+          "label": "Supplier",
+          "required": false
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "actions": [
+        "Add line",
+        "Cancel",
+        "Post receipt"
+      ],
+      "tables": [
+        {
+          "columns": [
+            "Item code",
+            "Name",
+            "Quantity"
+          ]
+        }
+      ],
+      "messages": [],
+      "images": [
+        "IMG-002"
+      ]
+    },
+    {
+      "id": "SCR-03",
+      "entity": "Goods receipt",
+      "kind": "detail",
+      "title": "Goods receipt GR-0007",
+      "columns": [],
+      "fields": [
+        {
+          "label": "Date",
+          "required": false
+        },
+        {
+          "label": "Warehouse",
+          "required": false
+        },
+        {
+          "label": "Supplier",
+          "required": false
+        },
+        {
+          "label": "Posted by",
+          "required": false
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "actions": [],
+      "tables": [
+        {
+          "columns": [
+            "Item code",
+            "Name",
+            "Quantity"
+          ]
+        }
+      ],
+      "messages": [
+        "Receipt posted. Stock on hand updated. Posted receipts cannot be edited."
+      ],
+      "images": [
+        "IMG-003"
+      ]
+    },
+    {
+      "id": "SCR-04",
+      "entity": "Goods issue",
+      "kind": "form",
+      "title": "New goods issue",
+      "columns": [],
+      "fields": [
+        {
+          "label": "Issue no.",
+          "required": true
+        },
+        {
+          "label": "Date",
+          "required": true
+        },
+        {
+          "label": "Warehouse",
+          "required": true
+        },
+        {
+          "label": "Reason",
+          "required": false
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "actions": [
+        "Cancel",
+        "Post issue"
+      ],
+      "tables": [
+        {
+          "columns": [
+            "Item code",
+            "Name",
+            "Quantity"
+          ]
+        }
+      ],
+      "messages": [
+        "Quantity exceeds stock on hand (5) for P-200."
+      ],
+      "images": [
+        "IMG-004"
+      ]
+    },
+    {
+      "id": "SCR-05",
+      "entity": "Stock card",
+      "kind": "report",
+      "title": "Stock card · P-100 Printer paper A4",
+      "columns": [],
+      "fields": [],
+      "filters": [],
+      "search": [],
+      "actions": [],
+      "tables": [
+        {
+          "columns": [
+            "Date",
+            "Document",
+            "In",
+            "Out",
+            "Balance"
+          ]
+        }
+      ],
+      "messages": [],
+      "images": [
+        "IMG-005"
+      ]
+    }
+  ]
+}

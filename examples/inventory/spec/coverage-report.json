@@ -1,0 +1,53 @@
+{
+  "schema": "s2a_coverage@1",
+  "basis": "observations",
+  "screens": [
+    {
+      "screen": "Items",
+      "images": [
+        "IMG-001"
+      ],
+      "states": [
+        "list"
+      ],
+      "missing": [
+        "empty"
+      ]
+    },
+    {
+      "screen": "Goods receipt",
+      "images": [
+        "IMG-002",
+        "IMG-003"
+      ],
+      "states": [
+        "create",
+        "after-action"
+      ],
+      "missing": []
+    },
+    {
+      "screen": "Goods issue",
+      "images": [
+        "IMG-004"
+      ],
+      "states": [
+        "error"
+      ],
+      "missing": []
+    },
+    {
+      "screen": "Stock card",
+      "images": [
+        "IMG-005"
+      ],
+      "states": [
+        "report"
+      ],
+      "missing": []
+    }
+  ],
+  "advice": [
+    "No empty state: optional, shows what the list says when nothing matches."
+  ]
+}

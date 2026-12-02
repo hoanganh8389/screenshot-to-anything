@@ -158,6 +158,9 @@ export function draftBusinessDoc(x: Pick<Extraction, 'screenMap' | 'workflow' | 
     if (h.table && targetType === 'money') {
       const id = rule(`${h.expression} <to confirm: rounding, tax and currency; it holds on the ${h.rows} rows seen>`, [h.id], sample);
       ask('money', `${id}: is "${h.expression}" the rule? How is it rounded (whole units, 2 decimals), and is tax included?`, [h.id, ...h.evidence.slice(0, 2)]);
+    } else if (h.table && targetType === 'date') {
+      const id = rule(`${h.expression} <to confirm: a default the user may change, or always computed; it holds on the ${h.rows} rows seen>`, [h.id], sample);
+      ask('workflow', `${id}: is "${h.expression}" a default people can change, or always computed?`, [h.id, ...h.evidence.slice(0, 2)]);
     } else if (h.table) {
       const id = rule(`${h.expression} <to confirm: is it computed this way, in which unit, and can it go below zero; it holds on the ${h.rows} rows seen>`, [h.id], sample);
       ask('money', `${id}: is "${h.expression}" how it is computed? In which unit, and may it go below zero?`, [h.id, ...h.evidence.slice(0, 2)]);

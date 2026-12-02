@@ -1,0 +1,592 @@
+{
+  "schema": "s2a_traceability@1",
+  "note": "BR / AT of the confirmed business-doc.md → evidence → screenshot regions. Evidence listed in confirmedEvidence was confirmed by the person through the document that cites it.",
+  "document": "business-doc.md",
+  "documentSha256": "6dba17c2d91786e062ac6a794640599c8391fd5803d6c0f512281cb3a24acb71",
+  "confirmedEvidence": [
+    "EV-015",
+    "EV-040",
+    "EV-042",
+    "EV-044",
+    "EV-066",
+    "EV-089",
+    "EV-090",
+    "EV-092",
+    "EV-094",
+    "EV-114",
+    "EV-115",
+    "EV-116",
+    "EV-117",
+    "EV-118",
+    "EV-147"
+  ],
+  "links": [
+    {
+      "id": "BR-1",
+      "kind": "rule",
+      "evidence": [
+        "EV-147"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-114",
+          "image": "IMG-005",
+          "bbox": [
+            235,
+            122,
+            29,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Date"
+        },
+        {
+          "evidence": "EV-115",
+          "image": "IMG-005",
+          "bbox": [
+            535,
+            122,
+            58,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Document"
+        },
+        {
+          "evidence": "EV-116",
+          "image": "IMG-005",
+          "bbox": [
+            880,
+            122,
+            14,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "In"
+        },
+        {
+          "evidence": "EV-117",
+          "image": "IMG-005",
+          "bbox": [
+            1009,
+            122,
+            22,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Out"
+        },
+        {
+          "evidence": "EV-118",
+          "image": "IMG-005",
+          "bbox": [
+            1195,
+            122,
+            50,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Balance"
+        }
+      ],
+      "line": 39
+    },
+    {
+      "id": "BR-2",
+      "kind": "rule",
+      "evidence": [
+        "EV-066"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-066",
+          "image": "IMG-003",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-03",
+          "text": "Receipt posted. Stock on hand updated. Posted receipts cannot be edited."
+        }
+      ],
+      "line": 40
+    },
+    {
+      "id": "BR-3",
+      "kind": "rule",
+      "evidence": [
+        "EV-089"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-089",
+          "image": "IMG-004",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-04",
+          "text": "Quantity exceeds stock on hand (5) for P-200."
+        }
+      ],
+      "line": 41
+    },
+    {
+      "id": "BR-4",
+      "kind": "rule",
+      "evidence": [
+        "EV-040",
+        "EV-042",
+        "EV-044"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-040",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            138,
+            91,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Receipt no."
+        },
+        {
+          "evidence": "EV-042",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            181,
+            77,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Warehouse"
+        },
+        {
+          "evidence": "EV-044",
+          "image": "IMG-002",
+          "bbox": [
+            746,
+            138,
+            42,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Date"
+        }
+      ],
+      "line": 42
+    },
+    {
+      "id": "BR-5",
+      "kind": "rule",
+      "evidence": [
+        "EV-090",
+        "EV-092",
+        "EV-094"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-090",
+          "image": "IMG-004",
+          "bbox": [
+            241,
+            192,
+            77,
+            16
+          ],
+          "screen": "SCR-04",
+          "text": "Issue no."
+        },
+        {
+          "evidence": "EV-092",
+          "image": "IMG-004",
+          "bbox": [
+            241,
+            235,
+            77,
+            16
+          ],
+          "screen": "SCR-04",
+          "text": "Warehouse"
+        },
+        {
+          "evidence": "EV-094",
+          "image": "IMG-004",
+          "bbox": [
+            746,
+            192,
+            42,
+            16
+          ],
+          "screen": "SCR-04",
+          "text": "Date"
+        }
+      ],
+      "line": 43
+    },
+    {
+      "id": "BR-6",
+      "kind": "rule",
+      "evidence": [
+        "EV-015"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-015",
+          "image": "IMG-001",
+          "bbox": [
+            1195,
+            168,
+            50,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "On hand"
+        }
+      ],
+      "line": 44
+    },
+    {
+      "id": "BR-7",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 45
+    },
+    {
+      "id": "BR-8",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 46
+    },
+    {
+      "id": "BR-9",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 47
+    },
+    {
+      "id": "BR-10",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 48
+    },
+    {
+      "id": "BR-11",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 49
+    },
+    {
+      "id": "AT-1",
+      "kind": "test",
+      "rules": [
+        "BR-1"
+      ],
+      "evidence": [
+        "EV-147"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-114",
+          "image": "IMG-005",
+          "bbox": [
+            235,
+            122,
+            29,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Date"
+        },
+        {
+          "evidence": "EV-115",
+          "image": "IMG-005",
+          "bbox": [
+            535,
+            122,
+            58,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Document"
+        },
+        {
+          "evidence": "EV-116",
+          "image": "IMG-005",
+          "bbox": [
+            880,
+            122,
+            14,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "In"
+        },
+        {
+          "evidence": "EV-117",
+          "image": "IMG-005",
+          "bbox": [
+            1009,
+            122,
+            22,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Out"
+        },
+        {
+          "evidence": "EV-118",
+          "image": "IMG-005",
+          "bbox": [
+            1195,
+            122,
+            50,
+            16
+          ],
+          "screen": "SCR-05",
+          "text": "Balance"
+        }
+      ],
+      "line": 62
+    },
+    {
+      "id": "AT-2",
+      "kind": "test",
+      "rules": [
+        "BR-2"
+      ],
+      "evidence": [
+        "EV-066"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-066",
+          "image": "IMG-003",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-03",
+          "text": "Receipt posted. Stock on hand updated. Posted receipts cannot be edited."
+        }
+      ],
+      "line": 63
+    },
+    {
+      "id": "AT-3",
+      "kind": "test",
+      "rules": [
+        "BR-3"
+      ],
+      "evidence": [
+        "EV-089"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-089",
+          "image": "IMG-004",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-04",
+          "text": "Quantity exceeds stock on hand (5) for P-200."
+        }
+      ],
+      "line": 64
+    },
+    {
+      "id": "AT-4",
+      "kind": "test",
+      "rules": [
+        "BR-4"
+      ],
+      "evidence": [
+        "EV-040",
+        "EV-042",
+        "EV-044"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-040",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            138,
+            91,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Receipt no."
+        },
+        {
+          "evidence": "EV-042",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            181,
+            77,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Warehouse"
+        },
+        {
+          "evidence": "EV-044",
+          "image": "IMG-002",
+          "bbox": [
+            746,
+            138,
+            42,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Date"
+        }
+      ],
+      "line": 65
+    },
+    {
+      "id": "AT-5",
+      "kind": "test",
+      "rules": [
+        "BR-5"
+      ],
+      "evidence": [
+        "EV-090",
+        "EV-092",
+        "EV-094"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-090",
+          "image": "IMG-004",
+          "bbox": [
+            241,
+            192,
+            77,
+            16
+          ],
+          "screen": "SCR-04",
+          "text": "Issue no."
+        },
+        {
+          "evidence": "EV-092",
+          "image": "IMG-004",
+          "bbox": [
+            241,
+            235,
+            77,
+            16
+          ],
+          "screen": "SCR-04",
+          "text": "Warehouse"
+        },
+        {
+          "evidence": "EV-094",
+          "image": "IMG-004",
+          "bbox": [
+            746,
+            192,
+            42,
+            16
+          ],
+          "screen": "SCR-04",
+          "text": "Date"
+        }
+      ],
+      "line": 66
+    },
+    {
+      "id": "AT-6",
+      "kind": "test",
+      "rules": [
+        "BR-6"
+      ],
+      "evidence": [
+        "EV-015"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-015",
+          "image": "IMG-001",
+          "bbox": [
+            1195,
+            168,
+            50,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "On hand"
+        }
+      ],
+      "line": 67
+    },
+    {
+      "id": "AT-7",
+      "kind": "test",
+      "rules": [
+        "BR-7"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 68
+    },
+    {
+      "id": "AT-8",
+      "kind": "test",
+      "rules": [
+        "BR-8"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 69
+    },
+    {
+      "id": "AT-9",
+      "kind": "test",
+      "rules": [
+        "BR-9"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 70
+    },
+    {
+      "id": "AT-10",
+      "kind": "test",
+      "rules": [
+        "BR-10"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 71
+    },
+    {
+      "id": "AT-11",
+      "kind": "test",
+      "rules": [
+        "BR-11"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 72
+    }
+  ]
+}

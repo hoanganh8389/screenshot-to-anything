@@ -81,6 +81,14 @@ const iou = (a: number[], b: number[]) => {
   const i = x * y, u = a[2] * a[3] + b[2] * b[3] - i; return u > 0 ? i / u : 0;
 };
 const cx = (b: number[]) => b[0] + b[2] / 2, cy = (b: number[]) => b[1] + b[3] / 2;
+/** dd/mm/yyyy (as shown on Vietnamese screens) or yyyy-mm-dd → day number; anything else → null. */
+const toDay = (s?: string): number | null => {
+  if (!s) return null;
+  let m = /^(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})$/.exec(s.trim());
+  if (m) return Date.UTC(+m[3], +m[2] - 1, +m[1]) / 864e5;
+  m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s.trim());
+  return m ? Date.UTC(+m[1], +m[2] - 1, +m[3]) / 864e5 : null;
+};
 
 /** Read observations against the run folder, write every evidence file, return them. */
 export function extract(runDir: string, obs: Observations): Extraction {
@@ -173,6 +181,8 @@ export function extract(runDir: string, obs: Observations): Extraction {
     const tableEv: string[] = [];
     const numericRows: Array<Map<string, number | null>> = [];
     const seenRows = new Set<string>();
+    const textRows: Array<Map<string, string>> = [];
+    const textRowsHere = new Map<number, Map<string, string>>();
     for (const img of g.images) {
       const regs = regionEv.get(img) ?? [];
       for (const { ev, r } of regs) {
@@ -214,13 +224,16 @@ export function extract(runDir: string, obs: Observations): Extraction {
           col.samples.push(c.r.text); col.evidence.push(c.ev.id);
           const row = rows.get(c.r.row!) ?? new Map<string, number | null>();
           row.set(key(best.r.text), parseNum(c.r.text)); rows.set(c.r.row!, row);
+          const tr = textRowsHere.get(c.r.row!) ?? new Map<string, string>();
+          tr.set(key(best.r.text), c.r.text); textRowsHere.set(c.r.row!, tr);
         }
         // the same record seen on two screenshots (before / after an action) counts once
-        for (const row of rows.values()) {
-          const sig = JSON.stringify([...row].sort());
+        for (const [rn, row] of rows) {
+          const sig = JSON.stringify([...(textRowsHere.get(rn) ?? row)].sort());
           if (seenRows.has(sig)) continue;
-          seenRows.add(sig); numericRows.push(row); tableRows++;
+          seenRows.add(sig); numericRows.push(row); textRows.push(textRowsHere.get(rn) ?? new Map()); tableRows++;
         }
+        textRowsHere.clear();
       }
       // totals: label → value on the same line
       for (const t of regs.filter((x) => x.r.component === 'total-label')) {
@@ -279,6 +292,13 @@ export function extract(runDir: string, obs: Observations): Extraction {
         }
         if (ok && used >= 2 && rowsAll.some((r) => r.get(B) !== null && r.get(B) !== undefined)) found.add(`${t.label} = previous ${t.label} + ${a.label} − ${b.label}`);
       }
+    }
+    // constant gap between two date columns: "Hiệu lực đến = Ngày báo giá + 15 days" on every row
+    const dateCols = sc.tables[0]?.columns.filter((c) => c.valueType === 'date') ?? [];
+    for (const a of dateCols) for (const b of dateCols) {
+      if (a === b) continue;
+      const gaps = textRows.map((r) => { const x = toDay(r.get(key(a.label))), y = toDay(r.get(key(b.label))); return x === null || y === null ? null : y - x; }).filter((g): g is number => g !== null);
+      if (gaps.length >= 2 && gaps[0] > 0 && gaps.every((g) => g === gaps[0])) found.add(`${b.label} = ${a.label} + ${gaps[0]} days`);
     }
     for (const expr of found) {
       const h = add({ kind: 'formula', status: 'inferred', screen: id, text: expr, basis: sc.tables[0].evidence.slice(0, 12), method: 'extract:row-check', note: `holds on every complete row seen (${full.length || numericRows.length}), rounded to whole units` });

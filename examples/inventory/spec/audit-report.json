@@ -1,0 +1,9 @@
+{
+  "schema": "s2a_audit@1",
+  "ok": true,
+  "counts": {
+    "observed": 135,
+    "inferred": 14
+  },
+  "findings": []
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "s2a_manifest@1",
+  "tool": {
+    "name": "screenshot-to-anything",
+    "version": "0.1.0"
+  },
+  "run": "run-64b73d828d03",
+  "source": {
+    "folder": "screenshots",
+    "images": 6
+  },
+  "data": "synthetic",
+  "notes": {
+    "file": "capture-notes.md",
+    "sha256": "09e26fc38ae5574eb43de5e49f5d88d3d61cc15217ad7b9cdf8d4f6b20981ec8"
+  },
+  "images": [
+    {
+      "id": "IMG-001",
+      "file": "01-danh-sach-bao-gia.png",
+      "sha256": "8369125d00cce384914283b7aa3f5dfe60855c16aa4ccf8175dd510257f0e704",
+      "bytes": 32120,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-002",
+      "file": "02-tao-bao-gia.png",
+      "sha256": "c722571cdd20ce3d860a30e7c765ba8ccb96bddcfd295f85d106c5756daddeff",
+      "bytes": 28244,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-003",
+      "file": "03-chi-tiet-bao-gia-nhap.png",
+      "sha256": "54587375e91f0e3abea9eb595e300281092b07ebd35bc0159412e8e1f08e6275",
+      "bytes": 36671,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-004",
+      "file": "04-loi-chiet-khau.png",
+      "sha256": "62ece13289a6a556535c3df46f40db1b949700381fab48736f426b20ece03b80",
+      "bytes": 25200,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-005",
+      "file": "05-bao-gia-da-gui.png",
+      "sha256": "2caf51b50403091ef1ac13c0a47734231c2f84536c5b9c83a1f05cde9bb60e63",
+      "bytes": 39227,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-006",
+      "file": "06-danh-sach-trong.png",
+      "sha256": "9d5bbc7aec596111855f86336c493b25723ed2adb56e4eb8dbd297146deaac2c",
+      "bytes": 22615,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "refused": []
+}

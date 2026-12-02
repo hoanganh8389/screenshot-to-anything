@@ -1,0 +1,27 @@
+{
+  "schema": "s2a_coverage@1",
+  "basis": "observations",
+  "screens": [
+    {
+      "screen": "Báo giá",
+      "images": [
+        "IMG-001",
+        "IMG-002",
+        "IMG-003",
+        "IMG-004",
+        "IMG-005",
+        "IMG-006"
+      ],
+      "states": [
+        "list",
+        "create",
+        "detail",
+        "error",
+        "after-action",
+        "empty"
+      ],
+      "missing": []
+    }
+  ],
+  "advice": []
+}

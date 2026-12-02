@@ -1,0 +1,15 @@
+{
+  "schema": "s2a_confirmation@1",
+  "tool": "screenshot-to-anything 0.1.0",
+  "by": "fictional owner (synthetic example)",
+  "at": "2026-12-02T18:09:41.784Z",
+  "method": "simulated-fixture",
+  "simulated": true,
+  "statement": "SIMULATED approval written by a test fixture on synthetic data. Not a person's decision.",
+  "hashes": {
+    "businessDoc": "6dba17c2d91786e062ac6a794640599c8391fd5803d6c0f512281cb3a24acb71",
+    "questions": "2d3710a33cb058c3e08ba4f95aac3e2910d110567992a9f572d015ba14c53cd4",
+    "evidence": "3adf2417d3d6a50f67ea37ecf14ace3ed74736fe0ec7337e4852eab9e9eca07c",
+    "manifest": "f982502c72ddbddbe357cc45f4afd2ef75baf65f41b8c72264648b62391139ea"
+  }
+}

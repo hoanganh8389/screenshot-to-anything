@@ -1,0 +1,2810 @@
+{
+  "schema": "s2a_observations@1",
+  "producer": {
+    "kind": "agent",
+    "name": "blind PoC subagent",
+    "model": "claude-opus-5-5",
+    "date": "2026-12-03",
+    "remote": true
+  },
+  "images": [
+    {
+      "image": "IMG-001",
+      "screen": {
+        "title": "Báo giá",
+        "kind": "list",
+        "state": "list"
+      },
+      "regions": [
+        {
+          "bbox": [
+            16,
+            14,
+            112,
+            20
+          ],
+          "component": "app-title",
+          "text": "Bán Hàng Mẫu"
+        },
+        {
+          "bbox": [
+            1175,
+            14,
+            89,
+            20
+          ],
+          "component": "banner",
+          "text": "DỮ LIỆU MẪU"
+        },
+        {
+          "bbox": [
+            16,
+            70,
+            67,
+            16
+          ],
+          "component": "nav",
+          "text": "Tổng quan"
+        },
+        {
+          "bbox": [
+            16,
+            106,
+            48,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            16,
+            141,
+            54,
+            16
+          ],
+          "component": "nav",
+          "text": "Bảng giá"
+        },
+        {
+          "bbox": [
+            16,
+            177,
+            73,
+            16
+          ],
+          "component": "nav",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            16,
+            212,
+            49,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo cáo"
+        },
+        {
+          "bbox": [
+            224,
+            71,
+            77,
+            24
+          ],
+          "component": "heading",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            224,
+            113,
+            280,
+            33
+          ],
+          "component": "search",
+          "text": "Tìm số báo giá, khách hàng"
+        },
+        {
+          "bbox": [
+            512,
+            113,
+            143,
+            33
+          ],
+          "component": "filter",
+          "text": "Trạng thái: Tất cả",
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            1140,
+            113,
+            116,
+            33
+          ],
+          "component": "button",
+          "text": "+ Tạo báo giá",
+          "candidate": {
+            "action": "create"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            169,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Số báo giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "number",
+            "valueType": "code"
+          }
+        },
+        {
+          "bbox": [
+            376,
+            169,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Khách hàng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            650,
+            169,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Ngày báo giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            819,
+            169,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Hiệu lực đến",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            1044,
+            169,
+            65,
+            16
+          ],
+          "component": "column",
+          "text": "Tổng tiền",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1129,
+            169,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Trạng thái",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            205,
+            53,
+            16
+          ],
+          "component": "cell",
+          "text": "BG-0001",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation",
+            "field": "number",
+            "valueType": "code"
+          }
+        },
+        {
+          "bbox": [
+            376,
+            205,
+            144,
+            16
+          ],
+          "component": "cell",
+          "text": "Công ty Mẫu An Bình",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            650,
+            205,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "01/12/2026",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            819,
+            205,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "16/12/2026",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            1041,
+            205,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "8.190.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1129,
+            204,
+            44,
+            18
+          ],
+          "component": "badge",
+          "text": "Nháp",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            242,
+            53,
+            16
+          ],
+          "component": "cell",
+          "text": "BG-0002",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation",
+            "field": "number",
+            "valueType": "code"
+          }
+        },
+        {
+          "bbox": [
+            376,
+            242,
+            144,
+            16
+          ],
+          "component": "cell",
+          "text": "Cửa hàng Thử Nghiệm",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            650,
+            242,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "28/11/2026",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            819,
+            242,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "13/12/2026",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            1041,
+            242,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "5.100.000",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1129,
+            241,
+            58,
+            18
+          ],
+          "component": "badge",
+          "text": "Đã gửi",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            279,
+            53,
+            16
+          ],
+          "component": "cell",
+          "text": "BG-0003",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation",
+            "field": "number",
+            "valueType": "code"
+          }
+        },
+        {
+          "bbox": [
+            376,
+            279,
+            144,
+            16
+          ],
+          "component": "cell",
+          "text": "Công ty Mẫu An Bình",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            650,
+            279,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "20/11/2026",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            819,
+            279,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "05/12/2026",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            1033,
+            279,
+            76,
+            16
+          ],
+          "component": "cell",
+          "text": "12.400.000",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1129,
+            278,
+            51,
+            18
+          ],
+          "component": "badge",
+          "text": "Thắng",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            1217,
+            316,
+            39,
+            16
+          ],
+          "component": "pager",
+          "text": "1–3 / 3"
+        }
+      ]
+    },
+    {
+      "image": "IMG-002",
+      "screen": {
+        "title": "Tạo báo giá",
+        "kind": "form",
+        "state": "create"
+      },
+      "regions": [
+        {
+          "bbox": [
+            16,
+            14,
+            112,
+            20
+          ],
+          "component": "app-title",
+          "text": "Bán Hàng Mẫu"
+        },
+        {
+          "bbox": [
+            1175,
+            14,
+            89,
+            20
+          ],
+          "component": "banner",
+          "text": "DỮ LIỆU MẪU"
+        },
+        {
+          "bbox": [
+            16,
+            70,
+            67,
+            16
+          ],
+          "component": "nav",
+          "text": "Tổng quan"
+        },
+        {
+          "bbox": [
+            16,
+            106,
+            48,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            16,
+            141,
+            54,
+            16
+          ],
+          "component": "nav",
+          "text": "Bảng giá"
+        },
+        {
+          "bbox": [
+            16,
+            177,
+            73,
+            16
+          ],
+          "component": "nav",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            16,
+            212,
+            49,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo cáo"
+        },
+        {
+          "bbox": [
+            224,
+            71,
+            121,
+            24
+          ],
+          "component": "heading",
+          "text": "Tạo báo giá"
+        },
+        {
+          "bbox": [
+            241,
+            138,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Số báo giá *"
+        },
+        {
+          "bbox": [
+            413,
+            129,
+            220,
+            33
+          ],
+          "component": "input",
+          "text": "BG-0004",
+          "candidate": {
+            "entity": "quotation",
+            "field": "number",
+            "valueType": "code"
+          }
+        },
+        {
+          "bbox": [
+            241,
+            181,
+            98,
+            16
+          ],
+          "component": "field-label",
+          "text": "Ngày báo giá *"
+        },
+        {
+          "bbox": [
+            413,
+            172,
+            220,
+            33
+          ],
+          "component": "input",
+          "text": "02/12/2026",
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            746,
+            138,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Khách hàng *"
+        },
+        {
+          "bbox": [
+            918,
+            129,
+            220,
+            33
+          ],
+          "component": "input",
+          "text": "Công ty Mẫu An Bình",
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            746,
+            181,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "bbox": [
+            918,
+            172,
+            220,
+            33
+          ],
+          "component": "input",
+          "text": "17/12/2026",
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            249,
+            22,
+            16
+          ],
+          "component": "column",
+          "text": "STT",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            307,
+            249,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Mặt hàng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            743,
+            249,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Số lượng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            886,
+            249,
+            50,
+            16
+          ],
+          "component": "column",
+          "text": "Đơn giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1017,
+            249,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Chiết khấu %",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1173,
+            249,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Thành tiền",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            292,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "1",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            307,
+            283,
+            200,
+            33
+          ],
+          "component": "input",
+          "text": "00123 · Bàn làm việc",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            741,
+            283,
+            60,
+            33
+          ],
+          "component": "input",
+          "text": "2",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            868,
+            292,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "1.500.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1043,
+            283,
+            60,
+            33
+          ],
+          "component": "input",
+          "text": "10",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            292,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.700.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            224,
+            334,
+            115,
+            34
+          ],
+          "component": "button",
+          "text": "+ Thêm dòng",
+          "candidate": {
+            "action": "add_line"
+          }
+        },
+        {
+          "bbox": [
+            1106,
+            334,
+            54,
+            34
+          ],
+          "component": "button",
+          "text": "Hủy",
+          "candidate": {
+            "action": "cancel"
+          }
+        },
+        {
+          "bbox": [
+            1168,
+            334,
+            88,
+            34
+          ],
+          "component": "button",
+          "text": "Lưu nháp",
+          "candidate": {
+            "action": "save_draft"
+          }
+        }
+      ]
+    },
+    {
+      "image": "IMG-003",
+      "screen": {
+        "title": "Báo giá BG-0001",
+        "kind": "detail",
+        "state": "detail"
+      },
+      "regions": [
+        {
+          "bbox": [
+            16,
+            14,
+            112,
+            20
+          ],
+          "component": "app-title",
+          "text": "Bán Hàng Mẫu"
+        },
+        {
+          "bbox": [
+            1175,
+            14,
+            89,
+            20
+          ],
+          "component": "banner",
+          "text": "DỮ LIỆU MẪU"
+        },
+        {
+          "bbox": [
+            16,
+            70,
+            67,
+            16
+          ],
+          "component": "nav",
+          "text": "Tổng quan"
+        },
+        {
+          "bbox": [
+            16,
+            106,
+            48,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            16,
+            141,
+            54,
+            16
+          ],
+          "component": "nav",
+          "text": "Bảng giá"
+        },
+        {
+          "bbox": [
+            16,
+            177,
+            73,
+            16
+          ],
+          "component": "nav",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            16,
+            212,
+            49,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo cáo"
+        },
+        {
+          "bbox": [
+            224,
+            71,
+            165,
+            24
+          ],
+          "component": "heading",
+          "text": "Báo giá BG-0001"
+        },
+        {
+          "bbox": [
+            386,
+            76,
+            47,
+            18
+          ],
+          "component": "badge",
+          "text": "Nháp",
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            241,
+            131,
+            70,
+            16
+          ],
+          "component": "field-label",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            413,
+            131,
+            141,
+            16
+          ],
+          "component": "value",
+          "text": "Công ty Mẫu An Bình",
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            241,
+            160,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Ngày báo giá"
+        },
+        {
+          "bbox": [
+            413,
+            160,
+            74,
+            16
+          ],
+          "component": "value",
+          "text": "01/12/2026",
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            746,
+            131,
+            63,
+            16
+          ],
+          "component": "field-label",
+          "text": "Người lập"
+        },
+        {
+          "bbox": [
+            918,
+            131,
+            81,
+            16
+          ],
+          "component": "value",
+          "text": "Nhân viên A",
+          "candidate": {
+            "entity": "quotation",
+            "field": "created_by",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            746,
+            160,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "bbox": [
+            918,
+            160,
+            74,
+            16
+          ],
+          "component": "value",
+          "text": "16/12/2026",
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            221,
+            22,
+            16
+          ],
+          "component": "column",
+          "text": "STT",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            221,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Mặt hàng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            673,
+            221,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Số lượng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            838,
+            221,
+            50,
+            16
+          ],
+          "component": "column",
+          "text": "Đơn giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            994,
+            221,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Chiết khấu %",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1173,
+            221,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Thành tiền",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            257,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "1",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            257,
+            152,
+            16
+          ],
+          "component": "cell",
+          "text": "00123 · Bàn làm việc",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            723,
+            257,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "2",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            820,
+            257,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "1.500.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1065,
+            257,
+            15,
+            16
+          ],
+          "component": "cell",
+          "text": "10",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            257,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.700.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            294,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "2",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            294,
+            122,
+            16
+          ],
+          "component": "cell",
+          "text": "00456 · Ghế xoay",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            723,
+            294,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "4",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            835,
+            294,
+            53,
+            16
+          ],
+          "component": "cell",
+          "text": "850.000",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1072,
+            294,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "0",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            294,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "3.400.000",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            331,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "3",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            331,
+            122,
+            16
+          ],
+          "component": "cell",
+          "text": "00789 · Tủ hồ sơ",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            723,
+            331,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "1",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            820,
+            331,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.200.000",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1072,
+            331,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "5",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            331,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.090.000",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1092,
+            369,
+            72,
+            18
+          ],
+          "component": "total-label",
+          "text": "Tổng cộng"
+        },
+        {
+          "bbox": [
+            1187,
+            369,
+            69,
+            18
+          ],
+          "component": "total-value",
+          "text": "8.190.000",
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            224,
+            398,
+            53,
+            34
+          ],
+          "component": "button",
+          "text": "Sửa",
+          "candidate": {
+            "action": "edit"
+          }
+        },
+        {
+          "bbox": [
+            285,
+            398,
+            53,
+            34
+          ],
+          "component": "button",
+          "text": "Xóa",
+          "candidate": {
+            "action": "delete"
+          }
+        },
+        {
+          "bbox": [
+            1129,
+            398,
+            127,
+            34
+          ],
+          "component": "button",
+          "text": "Gửi khách hàng",
+          "candidate": {
+            "action": "send"
+          }
+        }
+      ]
+    },
+    {
+      "image": "IMG-004",
+      "screen": {
+        "title": "Sửa báo giá BG-0001",
+        "kind": "form",
+        "state": "error"
+      },
+      "regions": [
+        {
+          "bbox": [
+            16,
+            14,
+            112,
+            20
+          ],
+          "component": "app-title",
+          "text": "Bán Hàng Mẫu"
+        },
+        {
+          "bbox": [
+            1175,
+            14,
+            89,
+            20
+          ],
+          "component": "banner",
+          "text": "DỮ LIỆU MẪU"
+        },
+        {
+          "bbox": [
+            16,
+            70,
+            67,
+            16
+          ],
+          "component": "nav",
+          "text": "Tổng quan"
+        },
+        {
+          "bbox": [
+            16,
+            106,
+            48,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            16,
+            141,
+            54,
+            16
+          ],
+          "component": "nav",
+          "text": "Bảng giá"
+        },
+        {
+          "bbox": [
+            16,
+            177,
+            73,
+            16
+          ],
+          "component": "nav",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            16,
+            212,
+            49,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo cáo"
+        },
+        {
+          "bbox": [
+            224,
+            71,
+            209,
+            24
+          ],
+          "component": "heading",
+          "text": "Sửa báo giá BG-0001"
+        },
+        {
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "component": "alert",
+          "text": "Chiết khấu không được vượt quá 30%."
+        },
+        {
+          "bbox": [
+            235,
+            176,
+            22,
+            16
+          ],
+          "component": "column",
+          "text": "STT",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            317,
+            176,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Mặt hàng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            680,
+            176,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Số lượng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            842,
+            176,
+            50,
+            16
+          ],
+          "component": "column",
+          "text": "Đơn giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            997,
+            176,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Chiết khấu %",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1173,
+            176,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Thành tiền",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            219,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "1",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            317,
+            219,
+            152,
+            16
+          ],
+          "component": "cell",
+          "text": "00123 · Bàn làm việc",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            678,
+            210,
+            60,
+            33
+          ],
+          "component": "input",
+          "text": "2",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            824,
+            219,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "1.500.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1023,
+            210,
+            60,
+            33
+          ],
+          "component": "input",
+          "text": "35",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1231,
+            219,
+            14,
+            16
+          ],
+          "component": "cell",
+          "text": "—",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1106,
+            260,
+            54,
+            34
+          ],
+          "component": "button",
+          "text": "Hủy",
+          "candidate": {
+            "action": "cancel"
+          }
+        },
+        {
+          "bbox": [
+            1168,
+            260,
+            88,
+            34
+          ],
+          "component": "button",
+          "text": "Lưu nháp",
+          "candidate": {
+            "action": "save_draft"
+          }
+        }
+      ]
+    },
+    {
+      "image": "IMG-005",
+      "screen": {
+        "title": "Báo giá BG-0001",
+        "kind": "detail",
+        "state": "after-action"
+      },
+      "regions": [
+        {
+          "bbox": [
+            16,
+            14,
+            112,
+            20
+          ],
+          "component": "app-title",
+          "text": "Bán Hàng Mẫu"
+        },
+        {
+          "bbox": [
+            1175,
+            14,
+            89,
+            20
+          ],
+          "component": "banner",
+          "text": "DỮ LIỆU MẪU"
+        },
+        {
+          "bbox": [
+            16,
+            70,
+            67,
+            16
+          ],
+          "component": "nav",
+          "text": "Tổng quan"
+        },
+        {
+          "bbox": [
+            16,
+            106,
+            48,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            16,
+            141,
+            54,
+            16
+          ],
+          "component": "nav",
+          "text": "Bảng giá"
+        },
+        {
+          "bbox": [
+            16,
+            177,
+            73,
+            16
+          ],
+          "component": "nav",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            16,
+            212,
+            49,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo cáo"
+        },
+        {
+          "bbox": [
+            224,
+            71,
+            165,
+            24
+          ],
+          "component": "heading",
+          "text": "Báo giá BG-0001"
+        },
+        {
+          "bbox": [
+            386,
+            76,
+            54,
+            18
+          ],
+          "component": "badge",
+          "text": "Đã gửi",
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "component": "alert",
+          "text": "Báo giá đã gửi khách hàng. Không sửa được nội dung."
+        },
+        {
+          "bbox": [
+            241,
+            185,
+            70,
+            16
+          ],
+          "component": "field-label",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            413,
+            185,
+            141,
+            16
+          ],
+          "component": "value",
+          "text": "Công ty Mẫu An Bình",
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            241,
+            214,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Ngày báo giá"
+        },
+        {
+          "bbox": [
+            413,
+            214,
+            74,
+            16
+          ],
+          "component": "value",
+          "text": "01/12/2026",
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            746,
+            185,
+            63,
+            16
+          ],
+          "component": "field-label",
+          "text": "Người lập"
+        },
+        {
+          "bbox": [
+            918,
+            185,
+            81,
+            16
+          ],
+          "component": "value",
+          "text": "Nhân viên A",
+          "candidate": {
+            "entity": "quotation",
+            "field": "created_by",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            746,
+            214,
+            84,
+            16
+          ],
+          "component": "field-label",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "bbox": [
+            918,
+            214,
+            74,
+            16
+          ],
+          "component": "value",
+          "text": "16/12/2026",
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            275,
+            22,
+            16
+          ],
+          "component": "column",
+          "text": "STT",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            275,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Mặt hàng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            673,
+            275,
+            58,
+            16
+          ],
+          "component": "column",
+          "text": "Số lượng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            838,
+            275,
+            50,
+            16
+          ],
+          "component": "column",
+          "text": "Đơn giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            994,
+            275,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Chiết khấu %",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1173,
+            275,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Thành tiền",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            311,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "1",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            311,
+            152,
+            16
+          ],
+          "component": "cell",
+          "text": "00123 · Bàn làm việc",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            723,
+            311,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "2",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            820,
+            311,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "1.500.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1065,
+            311,
+            15,
+            16
+          ],
+          "component": "cell",
+          "text": "10",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            311,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.700.000",
+          "row": 1,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            348,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "2",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            348,
+            122,
+            16
+          ],
+          "component": "cell",
+          "text": "00456 · Ghế xoay",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            723,
+            348,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "4",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            835,
+            348,
+            53,
+            16
+          ],
+          "component": "cell",
+          "text": "850.000",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1072,
+            348,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "0",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            348,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "3.400.000",
+          "row": 2,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            384,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "3",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "line_no",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            318,
+            384,
+            122,
+            16
+          ],
+          "component": "cell",
+          "text": "00789 · Tủ hồ sơ",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "item",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            723,
+            384,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "1",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "quantity",
+            "valueType": "number"
+          }
+        },
+        {
+          "bbox": [
+            820,
+            384,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.200.000",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "unit_price",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1072,
+            384,
+            8,
+            16
+          ],
+          "component": "cell",
+          "text": "5",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "discount_pct",
+            "valueType": "percent"
+          }
+        },
+        {
+          "bbox": [
+            1177,
+            384,
+            68,
+            16
+          ],
+          "component": "cell",
+          "text": "2.090.000",
+          "row": 3,
+          "candidate": {
+            "entity": "quotation_line",
+            "field": "amount",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1092,
+            423,
+            72,
+            18
+          ],
+          "component": "total-label",
+          "text": "Tổng cộng"
+        },
+        {
+          "bbox": [
+            1187,
+            423,
+            69,
+            18
+          ],
+          "component": "total-value",
+          "text": "8.190.000",
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            997,
+            452,
+            121,
+            33
+          ],
+          "component": "button",
+          "text": "Đánh dấu thua",
+          "candidate": {
+            "action": "mark_lost"
+          }
+        },
+        {
+          "bbox": [
+            1126,
+            452,
+            130,
+            33
+          ],
+          "component": "button",
+          "text": "Đánh dấu thắng",
+          "candidate": {
+            "action": "mark_won"
+          }
+        }
+      ]
+    },
+    {
+      "image": "IMG-006",
+      "screen": {
+        "title": "Báo giá",
+        "kind": "list",
+        "state": "empty"
+      },
+      "regions": [
+        {
+          "bbox": [
+            16,
+            14,
+            112,
+            20
+          ],
+          "component": "app-title",
+          "text": "Bán Hàng Mẫu"
+        },
+        {
+          "bbox": [
+            1175,
+            14,
+            89,
+            20
+          ],
+          "component": "banner",
+          "text": "DỮ LIỆU MẪU"
+        },
+        {
+          "bbox": [
+            16,
+            70,
+            67,
+            16
+          ],
+          "component": "nav",
+          "text": "Tổng quan"
+        },
+        {
+          "bbox": [
+            16,
+            106,
+            48,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            16,
+            141,
+            54,
+            16
+          ],
+          "component": "nav",
+          "text": "Bảng giá"
+        },
+        {
+          "bbox": [
+            16,
+            177,
+            73,
+            16
+          ],
+          "component": "nav",
+          "text": "Khách hàng"
+        },
+        {
+          "bbox": [
+            16,
+            212,
+            49,
+            16
+          ],
+          "component": "nav",
+          "text": "Báo cáo"
+        },
+        {
+          "bbox": [
+            224,
+            71,
+            77,
+            24
+          ],
+          "component": "heading",
+          "text": "Báo giá"
+        },
+        {
+          "bbox": [
+            224,
+            113,
+            280,
+            33
+          ],
+          "component": "search",
+          "text": "Tìm số báo giá, khách hàng"
+        },
+        {
+          "bbox": [
+            512,
+            113,
+            145,
+            33
+          ],
+          "component": "filter",
+          "text": "Trạng thái: Thắng",
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            1140,
+            113,
+            116,
+            33
+          ],
+          "component": "button",
+          "text": "+ Tạo báo giá",
+          "candidate": {
+            "action": "create"
+          }
+        },
+        {
+          "bbox": [
+            235,
+            169,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Số báo giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "number",
+            "valueType": "code"
+          }
+        },
+        {
+          "bbox": [
+            398,
+            169,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Khách hàng",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "customer",
+            "valueType": "ref"
+          }
+        },
+        {
+          "bbox": [
+            575,
+            169,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Ngày báo giá",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "quote_date",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            770,
+            169,
+            86,
+            16
+          ],
+          "component": "column",
+          "text": "Hiệu lực đến",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "valid_until",
+            "valueType": "date"
+          }
+        },
+        {
+          "bbox": [
+            1023,
+            169,
+            65,
+            16
+          ],
+          "component": "column",
+          "text": "Tổng tiền",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "total",
+            "valueType": "money"
+          }
+        },
+        {
+          "bbox": [
+            1108,
+            169,
+            72,
+            16
+          ],
+          "component": "column",
+          "text": "Trạng thái",
+          "row": 0,
+          "candidate": {
+            "entity": "quotation",
+            "field": "status",
+            "valueType": "enum"
+          }
+        },
+        {
+          "bbox": [
+            632,
+            237,
+            217,
+            16
+          ],
+          "component": "empty-state",
+          "text": "Không có báo giá nào khớp bộ lọc."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "schema": "s2a_business_context@1",
+  "note": "Compact context for the coding agent. Labels and value shapes only: no cell values, no names, no instruction-like text (see screenshot-evidence.json in the private run folder). Everything here is observed or inferred, not confirmed.",
+  "app": "Bán Hàng Mẫu (phần mềm báo giá hư cấu, vẽ cho ví dụ)",
+  "data": "synthetic",
+  "screens": [
+    {
+      "id": "SCR-01",
+      "entity": "Báo giá",
+      "title": "Báo giá",
+      "kind": "list",
+      "states": [
+        "list",
+        "empty"
+      ],
+      "fields": [],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Số báo giá",
+              "type": "code"
+            },
+            {
+              "label": "Khách hàng",
+              "type": "ref",
+              "master": "customer"
+            },
+            {
+              "label": "Ngày báo giá",
+              "type": "date"
+            },
+            {
+              "label": "Hiệu lực đến",
+              "type": "date"
+            },
+            {
+              "label": "Tổng tiền",
+              "type": "money"
+            },
+            {
+              "label": "Trạng thái",
+              "type": "enum"
+            }
+          ],
+          "rows": 3
+        }
+      ],
+      "actions": [
+        "Tạo báo giá"
+      ],
+      "filters": [
+        "Trạng thái: Tất cả",
+        "Trạng thái: Thắng"
+      ],
+      "messages": [
+        "Không có báo giá nào khớp bộ lọc."
+      ],
+      "stateValues": [
+        "Nháp",
+        "Đã gửi",
+        "Thắng"
+      ]
+    },
+    {
+      "id": "SCR-02",
+      "entity": "Báo giá",
+      "title": "Tạo báo giá",
+      "kind": "form",
+      "states": [
+        "create",
+        "error"
+      ],
+      "fields": [
+        {
+          "label": "Số báo giá",
+          "type": "code",
+          "required": true
+        },
+        {
+          "label": "Ngày báo giá",
+          "type": "date",
+          "required": true
+        },
+        {
+          "label": "Khách hàng",
+          "type": "ref",
+          "master": "customer",
+          "required": true
+        },
+        {
+          "label": "Hiệu lực đến",
+          "type": "date"
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "STT",
+              "type": "number"
+            },
+            {
+              "label": "Mặt hàng",
+              "type": "ref",
+              "master": "item"
+            },
+            {
+              "label": "Số lượng",
+              "type": "number"
+            },
+            {
+              "label": "Đơn giá",
+              "type": "money"
+            },
+            {
+              "label": "Chiết khấu %",
+              "type": "percent"
+            },
+            {
+              "label": "Thành tiền",
+              "type": "money"
+            }
+          ],
+          "rows": 2
+        }
+      ],
+      "actions": [
+        "Thêm dòng",
+        "Hủy",
+        "Lưu nháp"
+      ],
+      "filters": [],
+      "messages": [
+        "Chiết khấu không được vượt quá 30%."
+      ],
+      "stateValues": []
+    },
+    {
+      "id": "SCR-03",
+      "entity": "Báo giá",
+      "title": "Báo giá BG-0001",
+      "kind": "detail",
+      "states": [
+        "detail",
+        "after-action"
+      ],
+      "fields": [
+        {
+          "label": "Khách hàng",
+          "type": "ref",
+          "master": "customer"
+        },
+        {
+          "label": "Ngày báo giá",
+          "type": "date"
+        },
+        {
+          "label": "Người lập",
+          "type": "ref",
+          "master": "employee"
+        },
+        {
+          "label": "Hiệu lực đến",
+          "type": "date"
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "STT",
+              "type": "number"
+            },
+            {
+              "label": "Mặt hàng",
+              "type": "ref",
+              "master": "item"
+            },
+            {
+              "label": "Số lượng",
+              "type": "number"
+            },
+            {
+              "label": "Đơn giá",
+              "type": "money"
+            },
+            {
+              "label": "Chiết khấu %",
+              "type": "percent"
+            },
+            {
+              "label": "Thành tiền",
+              "type": "money"
+            }
+          ],
+          "rows": 3
+        }
+      ],
+      "actions": [
+        "Sửa",
+        "Xóa",
+        "Gửi khách hàng",
+        "Đánh dấu thua",
+        "Đánh dấu thắng"
+      ],
+      "filters": [],
+      "messages": [
+        "Báo giá đã gửi khách hàng. Không sửa được nội dung."
+      ],
+      "stateValues": [
+        "Nháp",
+        "Đã gửi"
+      ]
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "EV-201",
+      "entity": "Báo giá",
+      "expression": "Hiệu lực đến = Ngày báo giá + 15 days",
+      "rows": 3
+    },
+    {
+      "id": "EV-206",
+      "entity": "Báo giá",
+      "expression": "Tổng cộng = sum of Thành tiền",
+      "rows": 3
+    },
+    {
+      "id": "EV-207",
+      "entity": "Báo giá",
+      "expression": "Thành tiền = Số lượng × Đơn giá × (1 − Chiết khấu %)",
+      "rows": 3
+    }
+  ],
+  "transitions": [
+    {
+      "from": "IMG-002",
+      "action": "Lưu nháp",
+      "to": "IMG-003",
+      "basis": "capture-note"
+    },
+    {
+      "from": "IMG-003",
+      "action": "Gửi khách hàng",
+      "to": "IMG-005",
+      "basis": "capture-note"
+    }
+  ],
+  "unknowns": [
+    "Báo giá: no observed transition into or out of \"Thắng\"",
+    "Báo giá: action \"Sửa\" on SCR-03 has no observed result",
+    "Báo giá: action \"Xóa\" on SCR-03 has no observed result",
+    "Báo giá: action \"Đánh dấu thua\" on SCR-03 has no observed result",
+    "Báo giá: action \"Đánh dấu thắng\" on SCR-03 has no observed result"
+  ]
+}

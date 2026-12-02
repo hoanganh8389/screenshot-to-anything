@@ -1,0 +1,20 @@
+{
+  "schema": "s2a_verify_map@1",
+  "note": "Labels seen on the screenshots that the app shows under another name or outside the core screen metadata. Each line says where, and which test proves it.",
+  "items": [
+    { "label": "Tạo báo giá", "maps": "core create button \"+ Thêm báo giá\" (quote.quotation.create); e2e AT-2 creates through it" },
+    { "label": "Lưu nháp", "maps": "submit of the core create form (a new quotation is always Nháp, BR-1 / validator quote.rules)" },
+    { "label": "Hủy", "maps": "core form button \"Huỷ\" (same word, other diacritic placement)" },
+    { "label": "Sửa", "maps": "core update button \"Sửa báo giá\" (quote.quotation.update)" },
+    { "label": "Xóa", "maps": "core \"Lưu trữ / khôi phục báo giá\" (quote.quotation.archive): delete = archive, drafts only (BR-10, test AT-10)" },
+    { "label": "Tìm số báo giá, khách hàng", "maps": "list search over Số báo giá and Khách hàng (searchable: code, customer)" },
+    { "label": "Người lập", "maps": "created_by of the core entity, shown in Hoạt động (activity log)" },
+    { "label": "Thêm dòng", "maps": "button \"+ Thêm dòng\" of the lines panel (web/lines.mjs, slot detail:quote.quotation:after-info); e2e AT-2 / AT-3" },
+    { "label": "STT", "maps": "lines panel column STT (web/lines.mjs)" },
+    { "label": "Mặt hàng", "maps": "lines panel column and item picker (web/lines.mjs)" },
+    { "label": "Số lượng", "maps": "lines panel column and input (web/lines.mjs)" },
+    { "label": "Đơn giá", "maps": "lines panel column (web/lines.mjs), price from Bảng giá (BR-9)" },
+    { "label": "Chiết khấu %", "maps": "lines panel column and input (web/lines.mjs), 0 to 30 (BR-4)" },
+    { "label": "Thành tiền", "maps": "lines panel column (web/lines.mjs), computed by quote.line.add (BR-3); e2e AT-2 / AT-3" }
+  ]
+}

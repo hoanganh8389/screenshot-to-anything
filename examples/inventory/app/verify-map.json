@@ -1,0 +1,16 @@
+{
+  "schema": "s2a_verify_map@1",
+  "note": "Labels seen on the screenshots that the app shows under another name or outside the core screen metadata. Each line says where, and which test proves it.",
+  "items": [
+    { "label": "New item", "maps": "core create button of Items (stock.item.create, manager only: BR / security test)" },
+    { "label": "Search code or name", "maps": "list search of Items over Item code and Name (searchable: code, name)" },
+    { "label": "Receipt no.", "maps": "field code of Goods receipt, label \"Receipt no.\"" },
+    { "label": "Add line", "maps": "button \"+ Add line\" of the lines panel (web/lines.mjs, slot detail:stock.receipt|issue:after-info); e2e AT-2 / AT-3" },
+    { "label": "Cancel", "maps": "core form button \"Huỷ\" (core 0.7.8 chrome is Vietnamese only: upstream gap)" },
+    { "label": "Item code", "maps": "lines panel column and picker (web/lines.mjs); Items list column" },
+    { "label": "Name", "maps": "lines panel column (web/lines.mjs); Items list column" },
+    { "label": "Quantity", "maps": "lines panel column and input (web/lines.mjs), whole numbers > 0 (BR-8)" },
+    { "label": "Post receipt", "maps": "action stock.receipt.post on the Goods receipt detail screen (e2e AT-2)" },
+    { "label": "Post issue", "maps": "action stock.issue.post on the Goods issue detail screen (e2e AT-3)" }
+  ]
+}

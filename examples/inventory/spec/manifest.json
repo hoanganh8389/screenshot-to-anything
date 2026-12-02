@@ -1,0 +1,65 @@
+{
+  "schema": "s2a_manifest@1",
+  "tool": {
+    "name": "screenshot-to-anything",
+    "version": "0.1.0"
+  },
+  "run": "run-fdf47a472381",
+  "source": {
+    "folder": "screenshots",
+    "images": 5
+  },
+  "data": "synthetic",
+  "notes": {
+    "file": "capture-notes.md",
+    "sha256": "168c4dccc5869e417ff47ef90019e5b4333e8260b757dac210618d7a55473b84"
+  },
+  "images": [
+    {
+      "id": "IMG-001",
+      "file": "01-items.png",
+      "sha256": "8d2e1be82948302582836166fd47b4e28eafb0432e021a185c4d97b5e43dc3a4",
+      "bytes": 22311,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-002",
+      "file": "02-new-receipt.png",
+      "sha256": "cfbee24db11616bd2da023467ed333193241fdc365fb0534f8647c882bb26354",
+      "bytes": 25352,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-003",
+      "file": "03-receipt-posted.png",
+      "sha256": "3dbabec9c72859e3c6d2eae67c22bc00a16eafa2a7fd6c691eab1c4376bdbb78",
+      "bytes": 28339,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-004",
+      "file": "04-issue-error.png",
+      "sha256": "fd7795210a5d3515b938b61e732954b259d16cfd3c85100bcd0207f59b9d6242",
+      "bytes": 26031,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    },
+    {
+      "id": "IMG-005",
+      "file": "05-stock-card.png",
+      "sha256": "89b87aea5e92d3d594103e753edf24a39bfb181cc113d60b19bed397465d9d05",
+      "bytes": 23465,
+      "type": "png",
+      "width": 1280,
+      "height": 800
+    }
+  ],
+  "refused": []
+}

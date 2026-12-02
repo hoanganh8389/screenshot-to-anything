@@ -1,0 +1,17 @@
+/* Own, plain styling for the example shell. The web-shell screens bring their own styles (ScreenStyles). */
+* { box-sizing: border-box; }
+body { margin: 0; font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1c1917; background: #fafaf9; }
+.qa { display: grid; grid-template-columns: 220px 1fr; grid-template-rows: 52px 1fr; min-height: 100vh; }
+.qa-top { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; padding: 0 20px; border-bottom: 1px solid #e7e5e4; background: #fff; }
+.qa-top b { font-size: 16px; } .qa-top .qa-sub { color: #78716c; font-size: 13px; } .qa-top label { margin-left: auto; font-size: 13px; color: #57534e; }
+.qa-nav { padding: 16px 0; border-right: 1px solid #e7e5e4; background: #fff; }
+.qa-nav a { display: block; padding: 8px 20px; color: #292524; text-decoration: none; } .qa-nav a.on { background: #f5f5f4; font-weight: 600; border-left: 3px solid #b45309; padding-left: 17px; }
+.qa-main { padding: 20px 28px; min-width: 0; }
+.ql { margin-top: 20px; } .ql h2 { font-size: 16px; margin: 0 0 8px; }
+.ql table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e7e5e4; }
+.ql th, .ql td { padding: 7px 10px; border-bottom: 1px solid #f0efee; text-align: left; } .ql td.n, .ql th.n { text-align: right; font-variant-numeric: tabular-nums; }
+.ql tfoot td { font-weight: 600; border-bottom: 0; }
+.ql form { display: flex; gap: 8px; align-items: end; margin-top: 10px; flex-wrap: wrap; } .ql label { display: grid; gap: 2px; font-size: 13px; color: #57534e; }
+.ql input, .ql select { font: inherit; padding: 5px 8px; border: 1px solid #d6d3d1; border-radius: 4px; }
+.ql button { font: inherit; padding: 5px 12px; border-radius: 4px; border: 1px solid #a8a29e; background: #fff; cursor: pointer; }
+.ql button.pri { background: #1c1917; color: #fff; border-color: #1c1917; } .ql .err { color: #b91c1c; margin-top: 8px; } .ql .hint { color: #78716c; font-size: 13px; }

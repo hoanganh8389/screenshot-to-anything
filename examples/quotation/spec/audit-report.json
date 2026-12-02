@@ -1,0 +1,35 @@
+{
+  "schema": "s2a_audit@1",
+  "ok": true,
+  "counts": {
+    "observed": 202,
+    "inferred": 12
+  },
+  "findings": [
+    {
+      "level": "info",
+      "code": "S2A-UNRESOLVED",
+      "message": "Báo giá: no observed transition into or out of \"Thắng\""
+    },
+    {
+      "level": "info",
+      "code": "S2A-UNRESOLVED",
+      "message": "Báo giá: action \"Sửa\" on SCR-03 has no observed result"
+    },
+    {
+      "level": "info",
+      "code": "S2A-UNRESOLVED",
+      "message": "Báo giá: action \"Xóa\" on SCR-03 has no observed result"
+    },
+    {
+      "level": "info",
+      "code": "S2A-UNRESOLVED",
+      "message": "Báo giá: action \"Đánh dấu thua\" on SCR-03 has no observed result"
+    },
+    {
+      "level": "info",
+      "code": "S2A-UNRESOLVED",
+      "message": "Báo giá: action \"Đánh dấu thắng\" on SCR-03 has no observed result"
+    }
+  ]
+}

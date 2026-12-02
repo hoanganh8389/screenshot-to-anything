@@ -1,0 +1,649 @@
+{
+  "schema": "s2a_screen_map@1",
+  "app": "Demo Stock (a fictional stock app drawn for this example)",
+  "nav": [
+    {
+      "label": "Dashboard",
+      "evidence": [
+        "EV-003",
+        "EV-034",
+        "EV-059",
+        "EV-083",
+        "EV-108"
+      ]
+    },
+    {
+      "label": "Items",
+      "evidence": [
+        "EV-004",
+        "EV-035",
+        "EV-060",
+        "EV-084",
+        "EV-109"
+      ]
+    },
+    {
+      "label": "Receipts",
+      "evidence": [
+        "EV-005",
+        "EV-036",
+        "EV-061",
+        "EV-085",
+        "EV-110"
+      ]
+    },
+    {
+      "label": "Issues",
+      "evidence": [
+        "EV-006",
+        "EV-037",
+        "EV-062",
+        "EV-086",
+        "EV-111"
+      ]
+    },
+    {
+      "label": "Stock card",
+      "evidence": [
+        "EV-007",
+        "EV-038",
+        "EV-063",
+        "EV-087",
+        "EV-112"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "entity": "Items",
+      "title": "Items",
+      "kind": "list",
+      "images": [
+        "IMG-001"
+      ],
+      "states": [
+        "list"
+      ],
+      "roles": [
+        "Store clerk"
+      ],
+      "fields": [],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "valueType": "ref",
+              "master": "item",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-011",
+                "EV-016",
+                "EV-021",
+                "EV-026"
+              ]
+            },
+            {
+              "label": "Name",
+              "valueType": "text",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-012",
+                "EV-017",
+                "EV-022",
+                "EV-027"
+              ]
+            },
+            {
+              "label": "Unit",
+              "valueType": "ref",
+              "master": "unit",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-013",
+                "EV-018",
+                "EV-023",
+                "EV-028"
+              ]
+            },
+            {
+              "label": "Warehouse",
+              "valueType": "ref",
+              "master": "warehouse",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-014",
+                "EV-019",
+                "EV-024",
+                "EV-029"
+              ]
+            },
+            {
+              "label": "On hand",
+              "valueType": "number",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-015",
+                "EV-020",
+                "EV-025",
+                "EV-030"
+              ]
+            }
+          ],
+          "rows": 3,
+          "evidence": [
+            "EV-011",
+            "EV-012",
+            "EV-013",
+            "EV-014",
+            "EV-015"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "New item",
+          "evidence": [
+            "EV-010"
+          ]
+        }
+      ],
+      "filters": [],
+      "search": [
+        {
+          "label": "Search code or name",
+          "evidence": [
+            "EV-009"
+          ]
+        }
+      ],
+      "messages": [],
+      "stateValues": [],
+      "totals": []
+    },
+    {
+      "id": "SCR-02",
+      "entity": "Goods receipt",
+      "title": "New goods receipt",
+      "kind": "form",
+      "images": [
+        "IMG-002"
+      ],
+      "states": [
+        "create"
+      ],
+      "roles": [
+        "Store clerk"
+      ],
+      "fields": [
+        {
+          "label": "Receipt no.",
+          "valueType": "code",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-040",
+            "EV-041"
+          ]
+        },
+        {
+          "label": "Warehouse",
+          "valueType": "ref",
+          "master": "warehouse",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-042",
+            "EV-043"
+          ]
+        },
+        {
+          "label": "Date",
+          "valueType": "date",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-044",
+            "EV-045"
+          ]
+        },
+        {
+          "label": "Supplier",
+          "valueType": "ref",
+          "master": "supplier",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-046",
+            "EV-047"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "valueType": "ref",
+              "master": "item",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-048",
+                "EV-051"
+              ]
+            },
+            {
+              "label": "Name",
+              "valueType": "text",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-049",
+                "EV-052"
+              ]
+            },
+            {
+              "label": "Quantity",
+              "valueType": "number",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-050",
+                "EV-053"
+              ]
+            }
+          ],
+          "rows": 1,
+          "evidence": [
+            "EV-048",
+            "EV-049",
+            "EV-050"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Add line",
+          "evidence": [
+            "EV-054"
+          ]
+        },
+        {
+          "label": "Cancel",
+          "evidence": [
+            "EV-055"
+          ]
+        },
+        {
+          "label": "Post receipt",
+          "evidence": [
+            "EV-056"
+          ]
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "messages": [],
+      "stateValues": [],
+      "totals": []
+    },
+    {
+      "id": "SCR-03",
+      "entity": "Goods receipt",
+      "title": "Goods receipt GR-0007",
+      "kind": "detail",
+      "images": [
+        "IMG-003"
+      ],
+      "states": [
+        "after-action"
+      ],
+      "roles": [
+        "Store clerk"
+      ],
+      "fields": [
+        {
+          "label": "Date",
+          "valueType": "date",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-067",
+            "EV-068"
+          ]
+        },
+        {
+          "label": "Supplier",
+          "valueType": "ref",
+          "master": "supplier",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-069",
+            "EV-070"
+          ]
+        },
+        {
+          "label": "Warehouse",
+          "valueType": "ref",
+          "master": "warehouse",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-071",
+            "EV-072"
+          ]
+        },
+        {
+          "label": "Posted by",
+          "valueType": "ref",
+          "master": "employee",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-073",
+            "EV-074"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "valueType": "ref",
+              "master": "item",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-075",
+                "EV-078"
+              ]
+            },
+            {
+              "label": "Name",
+              "valueType": "text",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-076",
+                "EV-079"
+              ]
+            },
+            {
+              "label": "Quantity",
+              "valueType": "number",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-077",
+                "EV-080"
+              ]
+            }
+          ],
+          "rows": 1,
+          "evidence": [
+            "EV-075",
+            "EV-076",
+            "EV-077"
+          ]
+        }
+      ],
+      "actions": [],
+      "filters": [],
+      "search": [],
+      "messages": [
+        {
+          "text": "Receipt posted. Stock on hand updated. Posted receipts cannot be edited.",
+          "kind": "alert",
+          "state": "after-action",
+          "evidence": [
+            "EV-066"
+          ]
+        }
+      ],
+      "stateValues": [
+        {
+          "label": "Posted",
+          "evidence": [
+            "EV-065"
+          ]
+        }
+      ],
+      "totals": []
+    },
+    {
+      "id": "SCR-04",
+      "entity": "Goods issue",
+      "title": "New goods issue",
+      "kind": "form",
+      "images": [
+        "IMG-004"
+      ],
+      "states": [
+        "error"
+      ],
+      "roles": [
+        "Store clerk"
+      ],
+      "fields": [
+        {
+          "label": "Issue no.",
+          "valueType": "code",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-090",
+            "EV-091"
+          ]
+        },
+        {
+          "label": "Warehouse",
+          "valueType": "ref",
+          "master": "warehouse",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-092",
+            "EV-093"
+          ]
+        },
+        {
+          "label": "Date",
+          "valueType": "date",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-094",
+            "EV-095"
+          ]
+        },
+        {
+          "label": "Reason",
+          "valueType": "text",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-096",
+            "EV-097"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Item code",
+              "valueType": "ref",
+              "master": "item",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-098",
+                "EV-101"
+              ]
+            },
+            {
+              "label": "Name",
+              "valueType": "text",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-099",
+                "EV-102"
+              ]
+            },
+            {
+              "label": "Quantity",
+              "valueType": "number",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-100",
+                "EV-103"
+              ]
+            }
+          ],
+          "rows": 1,
+          "evidence": [
+            "EV-098",
+            "EV-099",
+            "EV-100"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Cancel",
+          "evidence": [
+            "EV-104"
+          ]
+        },
+        {
+          "label": "Post issue",
+          "evidence": [
+            "EV-105"
+          ]
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "messages": [
+        {
+          "text": "Quantity exceeds stock on hand (5) for P-200.",
+          "kind": "alert",
+          "state": "error",
+          "evidence": [
+            "EV-089"
+          ]
+        }
+      ],
+      "stateValues": [],
+      "totals": []
+    },
+    {
+      "id": "SCR-05",
+      "entity": "Stock card",
+      "title": "Stock card · P-100 Printer paper A4",
+      "kind": "report",
+      "images": [
+        "IMG-005"
+      ],
+      "states": [
+        "report"
+      ],
+      "roles": [
+        "Store clerk"
+      ],
+      "fields": [],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Date",
+              "valueType": "date",
+              "required": false,
+              "samples": 4,
+              "evidence": [
+                "EV-114",
+                "EV-119",
+                "EV-123",
+                "EV-127",
+                "EV-131"
+              ]
+            },
+            {
+              "label": "Document",
+              "valueType": "code",
+              "required": false,
+              "samples": 4,
+              "evidence": [
+                "EV-115",
+                "EV-120",
+                "EV-124",
+                "EV-128",
+                "EV-132"
+              ]
+            },
+            {
+              "label": "In",
+              "valueType": "number",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-116",
+                "EV-121",
+                "EV-129",
+                "EV-133"
+              ]
+            },
+            {
+              "label": "Out",
+              "valueType": "number",
+              "required": false,
+              "samples": 1,
+              "evidence": [
+                "EV-117",
+                "EV-125"
+              ]
+            },
+            {
+              "label": "Balance",
+              "valueType": "number",
+              "required": false,
+              "samples": 4,
+              "evidence": [
+                "EV-118",
+                "EV-122",
+                "EV-126",
+                "EV-130",
+                "EV-134"
+              ]
+            }
+          ],
+          "rows": 4,
+          "evidence": [
+            "EV-114",
+            "EV-115",
+            "EV-116",
+            "EV-117",
+            "EV-118"
+          ]
+        }
+      ],
+      "actions": [],
+      "filters": [],
+      "search": [],
+      "messages": [],
+      "stateValues": [],
+      "totals": []
+    }
+  ]
+}

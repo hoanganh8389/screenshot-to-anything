@@ -1,0 +1,1171 @@
+{
+  "schema": "s2a_traceability@1",
+  "note": "BR / AT of the confirmed business-doc.md → evidence → screenshot regions. Evidence listed in confirmedEvidence was confirmed by the person through the document that cites it.",
+  "document": "business-doc.md",
+  "documentSha256": "76ab013fe82ab1d4b4262fa69c8b2399e568c2a2c259fa76a8e430cac95047e5",
+  "confirmedEvidence": [
+    "EV-012",
+    "EV-013",
+    "EV-014",
+    "EV-015",
+    "EV-016",
+    "EV-017",
+    "EV-045",
+    "EV-047",
+    "EV-049",
+    "EV-085",
+    "EV-086",
+    "EV-087",
+    "EV-088",
+    "EV-089",
+    "EV-090",
+    "EV-109",
+    "EV-110",
+    "EV-112",
+    "EV-122",
+    "EV-146",
+    "EV-155",
+    "EV-156",
+    "EV-157",
+    "EV-158",
+    "EV-159",
+    "EV-160",
+    "EV-179",
+    "EV-180",
+    "EV-181",
+    "EV-182",
+    "EV-194",
+    "EV-195",
+    "EV-196",
+    "EV-197",
+    "EV-198",
+    "EV-199",
+    "EV-201",
+    "EV-206",
+    "EV-207"
+  ],
+  "links": [
+    {
+      "id": "BR-1",
+      "kind": "rule",
+      "evidence": [
+        "EV-201"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-012",
+          "image": "IMG-001",
+          "bbox": [
+            235,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Số báo giá"
+        },
+        {
+          "evidence": "EV-013",
+          "image": "IMG-001",
+          "bbox": [
+            376,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Khách hàng"
+        },
+        {
+          "evidence": "EV-014",
+          "image": "IMG-001",
+          "bbox": [
+            650,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Ngày báo giá"
+        },
+        {
+          "evidence": "EV-015",
+          "image": "IMG-001",
+          "bbox": [
+            819,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "evidence": "EV-016",
+          "image": "IMG-001",
+          "bbox": [
+            1044,
+            169,
+            65,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Tổng tiền"
+        },
+        {
+          "evidence": "EV-017",
+          "image": "IMG-001",
+          "bbox": [
+            1129,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Trạng thái"
+        },
+        {
+          "evidence": "EV-194",
+          "image": "IMG-006",
+          "bbox": [
+            235,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Số báo giá"
+        },
+        {
+          "evidence": "EV-195",
+          "image": "IMG-006",
+          "bbox": [
+            398,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Khách hàng"
+        },
+        {
+          "evidence": "EV-196",
+          "image": "IMG-006",
+          "bbox": [
+            575,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Ngày báo giá"
+        },
+        {
+          "evidence": "EV-197",
+          "image": "IMG-006",
+          "bbox": [
+            770,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "evidence": "EV-198",
+          "image": "IMG-006",
+          "bbox": [
+            1023,
+            169,
+            65,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Tổng tiền"
+        },
+        {
+          "evidence": "EV-199",
+          "image": "IMG-006",
+          "bbox": [
+            1108,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Trạng thái"
+        }
+      ],
+      "line": 36
+    },
+    {
+      "id": "BR-2",
+      "kind": "rule",
+      "evidence": [
+        "EV-206"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-109",
+          "image": "IMG-003",
+          "bbox": [
+            1092,
+            369,
+            72,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "Tổng cộng"
+        },
+        {
+          "evidence": "EV-110",
+          "image": "IMG-003",
+          "bbox": [
+            1187,
+            369,
+            69,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "8.190.000"
+        },
+        {
+          "evidence": "EV-179",
+          "image": "IMG-005",
+          "bbox": [
+            1092,
+            423,
+            72,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "Tổng cộng"
+        },
+        {
+          "evidence": "EV-180",
+          "image": "IMG-005",
+          "bbox": [
+            1187,
+            423,
+            69,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "8.190.000"
+        }
+      ],
+      "line": 37
+    },
+    {
+      "id": "BR-3",
+      "kind": "rule",
+      "evidence": [
+        "EV-207"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-085",
+          "image": "IMG-003",
+          "bbox": [
+            235,
+            221,
+            22,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "STT"
+        },
+        {
+          "evidence": "EV-086",
+          "image": "IMG-003",
+          "bbox": [
+            318,
+            221,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Mặt hàng"
+        },
+        {
+          "evidence": "EV-087",
+          "image": "IMG-003",
+          "bbox": [
+            673,
+            221,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Số lượng"
+        },
+        {
+          "evidence": "EV-088",
+          "image": "IMG-003",
+          "bbox": [
+            838,
+            221,
+            50,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Đơn giá"
+        },
+        {
+          "evidence": "EV-089",
+          "image": "IMG-003",
+          "bbox": [
+            994,
+            221,
+            86,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Chiết khấu %"
+        },
+        {
+          "evidence": "EV-090",
+          "image": "IMG-003",
+          "bbox": [
+            1173,
+            221,
+            72,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Thành tiền"
+        },
+        {
+          "evidence": "EV-155",
+          "image": "IMG-005",
+          "bbox": [
+            235,
+            275,
+            22,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "STT"
+        },
+        {
+          "evidence": "EV-156",
+          "image": "IMG-005",
+          "bbox": [
+            318,
+            275,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Mặt hàng"
+        },
+        {
+          "evidence": "EV-157",
+          "image": "IMG-005",
+          "bbox": [
+            673,
+            275,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Số lượng"
+        },
+        {
+          "evidence": "EV-158",
+          "image": "IMG-005",
+          "bbox": [
+            838,
+            275,
+            50,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Đơn giá"
+        },
+        {
+          "evidence": "EV-159",
+          "image": "IMG-005",
+          "bbox": [
+            994,
+            275,
+            86,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Chiết khấu %"
+        },
+        {
+          "evidence": "EV-160",
+          "image": "IMG-005",
+          "bbox": [
+            1173,
+            275,
+            72,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Thành tiền"
+        }
+      ],
+      "line": 38
+    },
+    {
+      "id": "BR-4",
+      "kind": "rule",
+      "evidence": [
+        "EV-122"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-122",
+          "image": "IMG-004",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-02",
+          "text": "Chiết khấu không được vượt quá 30%."
+        }
+      ],
+      "line": 39
+    },
+    {
+      "id": "BR-5",
+      "kind": "rule",
+      "evidence": [
+        "EV-146"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-146",
+          "image": "IMG-005",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-03",
+          "text": "Báo giá đã gửi khách hàng. Không sửa được nội dung."
+        }
+      ],
+      "line": 40
+    },
+    {
+      "id": "BR-6",
+      "kind": "rule",
+      "evidence": [
+        "EV-045",
+        "EV-047",
+        "EV-049"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-045",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            138,
+            84,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Số báo giá"
+        },
+        {
+          "evidence": "EV-047",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            181,
+            98,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Ngày báo giá"
+        },
+        {
+          "evidence": "EV-049",
+          "image": "IMG-002",
+          "bbox": [
+            746,
+            138,
+            84,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Khách hàng"
+        }
+      ],
+      "line": 41
+    },
+    {
+      "id": "BR-7",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 42
+    },
+    {
+      "id": "BR-8",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 43
+    },
+    {
+      "id": "BR-9",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 44
+    },
+    {
+      "id": "BR-10",
+      "kind": "rule",
+      "evidence": [
+        "EV-112"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-112",
+          "image": "IMG-003",
+          "bbox": [
+            285,
+            398,
+            53,
+            34
+          ],
+          "screen": "SCR-03",
+          "text": "Xóa"
+        }
+      ],
+      "line": 45
+    },
+    {
+      "id": "BR-11",
+      "kind": "rule",
+      "evidence": [
+        "EV-181",
+        "EV-182"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-181",
+          "image": "IMG-005",
+          "bbox": [
+            997,
+            452,
+            121,
+            33
+          ],
+          "screen": "SCR-03",
+          "text": "Đánh dấu thua"
+        },
+        {
+          "evidence": "EV-182",
+          "image": "IMG-005",
+          "bbox": [
+            1126,
+            452,
+            130,
+            33
+          ],
+          "screen": "SCR-03",
+          "text": "Đánh dấu thắng"
+        }
+      ],
+      "line": 46
+    },
+    {
+      "id": "BR-12",
+      "kind": "rule",
+      "evidence": [],
+      "regions": [],
+      "line": 47
+    },
+    {
+      "id": "AT-1",
+      "kind": "test",
+      "rules": [
+        "BR-1"
+      ],
+      "evidence": [
+        "EV-201"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-012",
+          "image": "IMG-001",
+          "bbox": [
+            235,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Số báo giá"
+        },
+        {
+          "evidence": "EV-013",
+          "image": "IMG-001",
+          "bbox": [
+            376,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Khách hàng"
+        },
+        {
+          "evidence": "EV-014",
+          "image": "IMG-001",
+          "bbox": [
+            650,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Ngày báo giá"
+        },
+        {
+          "evidence": "EV-015",
+          "image": "IMG-001",
+          "bbox": [
+            819,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "evidence": "EV-016",
+          "image": "IMG-001",
+          "bbox": [
+            1044,
+            169,
+            65,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Tổng tiền"
+        },
+        {
+          "evidence": "EV-017",
+          "image": "IMG-001",
+          "bbox": [
+            1129,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Trạng thái"
+        },
+        {
+          "evidence": "EV-194",
+          "image": "IMG-006",
+          "bbox": [
+            235,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Số báo giá"
+        },
+        {
+          "evidence": "EV-195",
+          "image": "IMG-006",
+          "bbox": [
+            398,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Khách hàng"
+        },
+        {
+          "evidence": "EV-196",
+          "image": "IMG-006",
+          "bbox": [
+            575,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Ngày báo giá"
+        },
+        {
+          "evidence": "EV-197",
+          "image": "IMG-006",
+          "bbox": [
+            770,
+            169,
+            86,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Hiệu lực đến"
+        },
+        {
+          "evidence": "EV-198",
+          "image": "IMG-006",
+          "bbox": [
+            1023,
+            169,
+            65,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Tổng tiền"
+        },
+        {
+          "evidence": "EV-199",
+          "image": "IMG-006",
+          "bbox": [
+            1108,
+            169,
+            72,
+            16
+          ],
+          "screen": "SCR-01",
+          "text": "Trạng thái"
+        }
+      ],
+      "line": 60
+    },
+    {
+      "id": "AT-2",
+      "kind": "test",
+      "rules": [
+        "BR-2"
+      ],
+      "evidence": [
+        "EV-206"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-109",
+          "image": "IMG-003",
+          "bbox": [
+            1092,
+            369,
+            72,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "Tổng cộng"
+        },
+        {
+          "evidence": "EV-110",
+          "image": "IMG-003",
+          "bbox": [
+            1187,
+            369,
+            69,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "8.190.000"
+        },
+        {
+          "evidence": "EV-179",
+          "image": "IMG-005",
+          "bbox": [
+            1092,
+            423,
+            72,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "Tổng cộng"
+        },
+        {
+          "evidence": "EV-180",
+          "image": "IMG-005",
+          "bbox": [
+            1187,
+            423,
+            69,
+            18
+          ],
+          "screen": "SCR-03",
+          "text": "8.190.000"
+        }
+      ],
+      "line": 61
+    },
+    {
+      "id": "AT-3",
+      "kind": "test",
+      "rules": [
+        "BR-3"
+      ],
+      "evidence": [
+        "EV-207"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-085",
+          "image": "IMG-003",
+          "bbox": [
+            235,
+            221,
+            22,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "STT"
+        },
+        {
+          "evidence": "EV-086",
+          "image": "IMG-003",
+          "bbox": [
+            318,
+            221,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Mặt hàng"
+        },
+        {
+          "evidence": "EV-087",
+          "image": "IMG-003",
+          "bbox": [
+            673,
+            221,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Số lượng"
+        },
+        {
+          "evidence": "EV-088",
+          "image": "IMG-003",
+          "bbox": [
+            838,
+            221,
+            50,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Đơn giá"
+        },
+        {
+          "evidence": "EV-089",
+          "image": "IMG-003",
+          "bbox": [
+            994,
+            221,
+            86,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Chiết khấu %"
+        },
+        {
+          "evidence": "EV-090",
+          "image": "IMG-003",
+          "bbox": [
+            1173,
+            221,
+            72,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Thành tiền"
+        },
+        {
+          "evidence": "EV-155",
+          "image": "IMG-005",
+          "bbox": [
+            235,
+            275,
+            22,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "STT"
+        },
+        {
+          "evidence": "EV-156",
+          "image": "IMG-005",
+          "bbox": [
+            318,
+            275,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Mặt hàng"
+        },
+        {
+          "evidence": "EV-157",
+          "image": "IMG-005",
+          "bbox": [
+            673,
+            275,
+            58,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Số lượng"
+        },
+        {
+          "evidence": "EV-158",
+          "image": "IMG-005",
+          "bbox": [
+            838,
+            275,
+            50,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Đơn giá"
+        },
+        {
+          "evidence": "EV-159",
+          "image": "IMG-005",
+          "bbox": [
+            994,
+            275,
+            86,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Chiết khấu %"
+        },
+        {
+          "evidence": "EV-160",
+          "image": "IMG-005",
+          "bbox": [
+            1173,
+            275,
+            72,
+            16
+          ],
+          "screen": "SCR-03",
+          "text": "Thành tiền"
+        }
+      ],
+      "line": 62
+    },
+    {
+      "id": "AT-4",
+      "kind": "test",
+      "rules": [
+        "BR-4"
+      ],
+      "evidence": [
+        "EV-122"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-122",
+          "image": "IMG-004",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-02",
+          "text": "Chiết khấu không được vượt quá 30%."
+        }
+      ],
+      "line": 63
+    },
+    {
+      "id": "AT-5",
+      "kind": "test",
+      "rules": [
+        "BR-5"
+      ],
+      "evidence": [
+        "EV-146"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-146",
+          "image": "IMG-005",
+          "bbox": [
+            224,
+            112,
+            1032,
+            42
+          ],
+          "screen": "SCR-03",
+          "text": "Báo giá đã gửi khách hàng. Không sửa được nội dung."
+        }
+      ],
+      "line": 64
+    },
+    {
+      "id": "AT-6",
+      "kind": "test",
+      "rules": [
+        "BR-6"
+      ],
+      "evidence": [
+        "EV-045",
+        "EV-047",
+        "EV-049"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-045",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            138,
+            84,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Số báo giá"
+        },
+        {
+          "evidence": "EV-047",
+          "image": "IMG-002",
+          "bbox": [
+            241,
+            181,
+            98,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Ngày báo giá"
+        },
+        {
+          "evidence": "EV-049",
+          "image": "IMG-002",
+          "bbox": [
+            746,
+            138,
+            84,
+            16
+          ],
+          "screen": "SCR-02",
+          "text": "Khách hàng"
+        }
+      ],
+      "line": 65
+    },
+    {
+      "id": "AT-7",
+      "kind": "test",
+      "rules": [
+        "BR-7"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 66
+    },
+    {
+      "id": "AT-8",
+      "kind": "test",
+      "rules": [
+        "BR-8"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 67
+    },
+    {
+      "id": "AT-9",
+      "kind": "test",
+      "rules": [
+        "BR-9"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 68
+    },
+    {
+      "id": "AT-10",
+      "kind": "test",
+      "rules": [
+        "BR-10"
+      ],
+      "evidence": [
+        "EV-112"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-112",
+          "image": "IMG-003",
+          "bbox": [
+            285,
+            398,
+            53,
+            34
+          ],
+          "screen": "SCR-03",
+          "text": "Xóa"
+        }
+      ],
+      "line": 69
+    },
+    {
+      "id": "AT-11",
+      "kind": "test",
+      "rules": [
+        "BR-11"
+      ],
+      "evidence": [
+        "EV-181",
+        "EV-182"
+      ],
+      "regions": [
+        {
+          "evidence": "EV-181",
+          "image": "IMG-005",
+          "bbox": [
+            997,
+            452,
+            121,
+            33
+          ],
+          "screen": "SCR-03",
+          "text": "Đánh dấu thua"
+        },
+        {
+          "evidence": "EV-182",
+          "image": "IMG-005",
+          "bbox": [
+            1126,
+            452,
+            130,
+            33
+          ],
+          "screen": "SCR-03",
+          "text": "Đánh dấu thắng"
+        }
+      ],
+      "line": 70
+    },
+    {
+      "id": "AT-12",
+      "kind": "test",
+      "rules": [
+        "BR-12"
+      ],
+      "evidence": [],
+      "regions": [],
+      "line": 71
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "clone_everything_build_report@1",
+  "app": "Báo giá",
+  "agent": "",
+  "model": "",
+  "steps": [
+    {
+      "step": 1,
+      "name": "Read and check the business document",
+      "targetMinutes": 1,
+      "minutes": null
+    },
+    {
+      "step": 2,
+      "name": "Generate BusinessSpec and acceptance tests",
+      "targetMinutes": 2,
+      "minutes": null
+    },
+    {
+      "step": 3,
+      "name": "Init OpenSilk and generate the module",
+      "targetMinutes": 1,
+      "minutes": null
+    },
+    {
+      "step": 4,
+      "name": "Write business logic and screens",
+      "targetMinutes": 3,
+      "minutes": null
+    },
+    {
+      "step": 5,
+      "name": "Test and self-fix",
+      "targetMinutes": 2,
+      "minutes": null
+    },
+    {
+      "step": 6,
+      "name": "Start and check connections",
+      "targetMinutes": 1,
+      "minutes": null
+    }
+  ],
+  "tokens": {
+    "input": null,
+    "output": null
+  },
+  "acceptance": {
+    "passed": [],
+    "failed": [],
+    "skipped": [
+      "AT-1",
+      "AT-2",
+      "AT-3",
+      "AT-4",
+      "AT-5",
+      "AT-6",
+      "AT-7",
+      "AT-8",
+      "AT-9",
+      "AT-10",
+      "AT-11",
+      "AT-12"
+    ]
+  },
+  "reused": [],
+  "gaps": [],
+  "interventions": 0,
+  "input": {
+    "kind": "screenshots",
+    "tool": "screenshot-to-anything 0.1.0",
+    "confirmation": "simulated (synthetic fixture)",
+    "trace": "traceability.json"
+  }
+}

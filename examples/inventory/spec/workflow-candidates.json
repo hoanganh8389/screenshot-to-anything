@@ -1,0 +1,30 @@
+{
+  "schema": "s2a_workflow_candidates@1",
+  "transitions": [
+    {
+      "id": "EV-148",
+      "from": "IMG-002",
+      "to": "IMG-003",
+      "action": "Post receipt",
+      "fromState": null,
+      "toState": "Posted",
+      "basis": "capture-note",
+      "status": "observed",
+      "evidence": [
+        "EV-148"
+      ]
+    }
+  ],
+  "stateValues": [
+    {
+      "entity": "Goods receipt",
+      "values": [
+        "Posted"
+      ],
+      "evidence": [
+        "EV-149"
+      ]
+    }
+  ],
+  "unresolved": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema": "s2a_workflow_candidates@1",
+  "transitions": [
+    {
+      "id": "EV-212",
+      "from": "IMG-002",
+      "to": "IMG-003",
+      "action": "Lưu nháp",
+      "fromState": null,
+      "toState": "Nháp",
+      "basis": "capture-note",
+      "status": "observed",
+      "evidence": [
+        "EV-212"
+      ]
+    },
+    {
+      "id": "EV-213",
+      "from": "IMG-003",
+      "to": "IMG-005",
+      "action": "Gửi khách hàng",
+      "fromState": "Nháp",
+      "toState": "Đã gửi",
+      "basis": "capture-note",
+      "status": "observed",
+      "evidence": [
+        "EV-213"
+      ]
+    }
+  ],
+  "stateValues": [
+    {
+      "entity": "Báo giá",
+      "values": [
+        "Nháp",
+        "Đã gửi",
+        "Thắng"
+      ],
+      "evidence": [
+        "EV-214"
+      ]
+    }
+  ],
+  "unresolved": [
+    "Báo giá: no observed transition into or out of \"Thắng\"",
+    "Báo giá: action \"Sửa\" on SCR-03 has no observed result",
+    "Báo giá: action \"Xóa\" on SCR-03 has no observed result",
+    "Báo giá: action \"Đánh dấu thua\" on SCR-03 has no observed result",
+    "Báo giá: action \"Đánh dấu thắng\" on SCR-03 has no observed result"
+  ]
+}

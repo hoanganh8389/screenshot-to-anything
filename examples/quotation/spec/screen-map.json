@@ -1,0 +1,688 @@
+{
+  "schema": "s2a_screen_map@1",
+  "app": "Bán Hàng Mẫu (phần mềm báo giá hư cấu, vẽ cho ví dụ)",
+  "nav": [
+    {
+      "label": "Tổng quan",
+      "evidence": [
+        "EV-003",
+        "EV-039",
+        "EV-070",
+        "EV-116",
+        "EV-139",
+        "EV-185"
+      ]
+    },
+    {
+      "label": "Báo giá",
+      "evidence": [
+        "EV-004",
+        "EV-040",
+        "EV-071",
+        "EV-117",
+        "EV-140",
+        "EV-186"
+      ]
+    },
+    {
+      "label": "Bảng giá",
+      "evidence": [
+        "EV-005",
+        "EV-041",
+        "EV-072",
+        "EV-118",
+        "EV-141",
+        "EV-187"
+      ]
+    },
+    {
+      "label": "Khách hàng",
+      "evidence": [
+        "EV-006",
+        "EV-042",
+        "EV-073",
+        "EV-119",
+        "EV-142",
+        "EV-188"
+      ]
+    },
+    {
+      "label": "Báo cáo",
+      "evidence": [
+        "EV-007",
+        "EV-043",
+        "EV-074",
+        "EV-120",
+        "EV-143",
+        "EV-189"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "SCR-01",
+      "entity": "Báo giá",
+      "title": "Báo giá",
+      "kind": "list",
+      "images": [
+        "IMG-001",
+        "IMG-006"
+      ],
+      "states": [
+        "list",
+        "empty"
+      ],
+      "roles": [
+        "Nhân viên kinh doanh"
+      ],
+      "fields": [],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "Số báo giá",
+              "valueType": "code",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-012",
+                "EV-018",
+                "EV-024",
+                "EV-030",
+                "EV-194"
+              ]
+            },
+            {
+              "label": "Khách hàng",
+              "valueType": "ref",
+              "master": "customer",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-013",
+                "EV-019",
+                "EV-025",
+                "EV-031",
+                "EV-195"
+              ]
+            },
+            {
+              "label": "Ngày báo giá",
+              "valueType": "date",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-014",
+                "EV-020",
+                "EV-026",
+                "EV-032",
+                "EV-196"
+              ]
+            },
+            {
+              "label": "Hiệu lực đến",
+              "valueType": "date",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-015",
+                "EV-021",
+                "EV-027",
+                "EV-033",
+                "EV-197"
+              ]
+            },
+            {
+              "label": "Tổng tiền",
+              "valueType": "money",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-016",
+                "EV-022",
+                "EV-028",
+                "EV-034",
+                "EV-198"
+              ]
+            },
+            {
+              "label": "Trạng thái",
+              "valueType": "enum",
+              "required": false,
+              "samples": 3,
+              "evidence": [
+                "EV-017",
+                "EV-023",
+                "EV-029",
+                "EV-035",
+                "EV-199"
+              ]
+            }
+          ],
+          "rows": 3,
+          "evidence": [
+            "EV-012",
+            "EV-013",
+            "EV-014",
+            "EV-015",
+            "EV-016",
+            "EV-017",
+            "EV-194",
+            "EV-195",
+            "EV-196",
+            "EV-197",
+            "EV-198",
+            "EV-199"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Tạo báo giá",
+          "evidence": [
+            "EV-011",
+            "EV-193"
+          ]
+        }
+      ],
+      "filters": [
+        {
+          "label": "Trạng thái: Tất cả",
+          "evidence": [
+            "EV-010"
+          ]
+        },
+        {
+          "label": "Trạng thái: Thắng",
+          "evidence": [
+            "EV-192"
+          ]
+        }
+      ],
+      "search": [
+        {
+          "label": "Tìm số báo giá, khách hàng",
+          "evidence": [
+            "EV-009",
+            "EV-191"
+          ]
+        }
+      ],
+      "messages": [
+        {
+          "text": "Không có báo giá nào khớp bộ lọc.",
+          "kind": "empty-state",
+          "state": "empty",
+          "evidence": [
+            "EV-200"
+          ]
+        }
+      ],
+      "stateValues": [
+        {
+          "label": "Nháp",
+          "evidence": [
+            "EV-023"
+          ]
+        },
+        {
+          "label": "Đã gửi",
+          "evidence": [
+            "EV-029"
+          ]
+        },
+        {
+          "label": "Thắng",
+          "evidence": [
+            "EV-035"
+          ]
+        }
+      ],
+      "totals": []
+    },
+    {
+      "id": "SCR-02",
+      "entity": "Báo giá",
+      "title": "Tạo báo giá",
+      "kind": "form",
+      "images": [
+        "IMG-002",
+        "IMG-004"
+      ],
+      "states": [
+        "create",
+        "error"
+      ],
+      "roles": [
+        "Nhân viên kinh doanh"
+      ],
+      "fields": [
+        {
+          "label": "Số báo giá",
+          "valueType": "code",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-045",
+            "EV-046"
+          ]
+        },
+        {
+          "label": "Ngày báo giá",
+          "valueType": "date",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-047",
+            "EV-048"
+          ]
+        },
+        {
+          "label": "Khách hàng",
+          "valueType": "ref",
+          "master": "customer",
+          "required": true,
+          "samples": 1,
+          "evidence": [
+            "EV-049",
+            "EV-050"
+          ]
+        },
+        {
+          "label": "Hiệu lực đến",
+          "valueType": "date",
+          "required": false,
+          "samples": 1,
+          "evidence": [
+            "EV-051",
+            "EV-052"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "STT",
+              "valueType": "number",
+              "required": false,
+              "samples": 2,
+              "evidence": [
+                "EV-053",
+                "EV-059",
+                "EV-123",
+                "EV-129"
+              ]
+            },
+            {
+              "label": "Mặt hàng",
+              "valueType": "ref",
+              "master": "item",
+              "required": false,
+              "samples": 2,
+              "evidence": [
+                "EV-054",
+                "EV-060",
+                "EV-124",
+                "EV-130"
+              ]
+            },
+            {
+              "label": "Số lượng",
+              "valueType": "number",
+              "required": false,
+              "samples": 2,
+              "evidence": [
+                "EV-055",
+                "EV-061",
+                "EV-125",
+                "EV-131"
+              ]
+            },
+            {
+              "label": "Đơn giá",
+              "valueType": "money",
+              "required": false,
+              "samples": 2,
+              "evidence": [
+                "EV-056",
+                "EV-062",
+                "EV-126",
+                "EV-132"
+              ]
+            },
+            {
+              "label": "Chiết khấu %",
+              "valueType": "percent",
+              "required": false,
+              "samples": 2,
+              "evidence": [
+                "EV-057",
+                "EV-063",
+                "EV-127",
+                "EV-133"
+              ]
+            },
+            {
+              "label": "Thành tiền",
+              "valueType": "money",
+              "required": false,
+              "samples": 2,
+              "evidence": [
+                "EV-058",
+                "EV-064",
+                "EV-128",
+                "EV-134"
+              ]
+            }
+          ],
+          "rows": 2,
+          "evidence": [
+            "EV-053",
+            "EV-054",
+            "EV-055",
+            "EV-056",
+            "EV-057",
+            "EV-058",
+            "EV-123",
+            "EV-124",
+            "EV-125",
+            "EV-126",
+            "EV-127",
+            "EV-128"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Thêm dòng",
+          "evidence": [
+            "EV-065"
+          ]
+        },
+        {
+          "label": "Hủy",
+          "evidence": [
+            "EV-066",
+            "EV-135"
+          ]
+        },
+        {
+          "label": "Lưu nháp",
+          "evidence": [
+            "EV-067",
+            "EV-136"
+          ]
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "messages": [
+        {
+          "text": "Chiết khấu không được vượt quá 30%.",
+          "kind": "alert",
+          "state": "error",
+          "evidence": [
+            "EV-122"
+          ]
+        }
+      ],
+      "stateValues": [],
+      "totals": []
+    },
+    {
+      "id": "SCR-03",
+      "entity": "Báo giá",
+      "title": "Báo giá BG-0001",
+      "kind": "detail",
+      "images": [
+        "IMG-003",
+        "IMG-005"
+      ],
+      "states": [
+        "detail",
+        "after-action"
+      ],
+      "roles": [
+        "Nhân viên kinh doanh"
+      ],
+      "fields": [
+        {
+          "label": "Khách hàng",
+          "valueType": "ref",
+          "master": "customer",
+          "required": false,
+          "samples": 2,
+          "evidence": [
+            "EV-077",
+            "EV-078",
+            "EV-147",
+            "EV-148"
+          ]
+        },
+        {
+          "label": "Ngày báo giá",
+          "valueType": "date",
+          "required": false,
+          "samples": 2,
+          "evidence": [
+            "EV-079",
+            "EV-080",
+            "EV-149",
+            "EV-150"
+          ]
+        },
+        {
+          "label": "Người lập",
+          "valueType": "ref",
+          "master": "employee",
+          "required": false,
+          "samples": 2,
+          "evidence": [
+            "EV-081",
+            "EV-082",
+            "EV-151",
+            "EV-152"
+          ]
+        },
+        {
+          "label": "Hiệu lực đến",
+          "valueType": "date",
+          "required": false,
+          "samples": 2,
+          "evidence": [
+            "EV-083",
+            "EV-084",
+            "EV-153",
+            "EV-154"
+          ]
+        }
+      ],
+      "tables": [
+        {
+          "columns": [
+            {
+              "label": "STT",
+              "valueType": "number",
+              "required": false,
+              "samples": 6,
+              "evidence": [
+                "EV-085",
+                "EV-091",
+                "EV-097",
+                "EV-103",
+                "EV-155",
+                "EV-161",
+                "EV-167",
+                "EV-173"
+              ]
+            },
+            {
+              "label": "Mặt hàng",
+              "valueType": "ref",
+              "master": "item",
+              "required": false,
+              "samples": 6,
+              "evidence": [
+                "EV-086",
+                "EV-092",
+                "EV-098",
+                "EV-104",
+                "EV-156",
+                "EV-162",
+                "EV-168",
+                "EV-174"
+              ]
+            },
+            {
+              "label": "Số lượng",
+              "valueType": "number",
+              "required": false,
+              "samples": 6,
+              "evidence": [
+                "EV-087",
+                "EV-093",
+                "EV-099",
+                "EV-105",
+                "EV-157",
+                "EV-163",
+                "EV-169",
+                "EV-175"
+              ]
+            },
+            {
+              "label": "Đơn giá",
+              "valueType": "money",
+              "required": false,
+              "samples": 6,
+              "evidence": [
+                "EV-088",
+                "EV-094",
+                "EV-100",
+                "EV-106",
+                "EV-158",
+                "EV-164",
+                "EV-170",
+                "EV-176"
+              ]
+            },
+            {
+              "label": "Chiết khấu %",
+              "valueType": "percent",
+              "required": false,
+              "samples": 6,
+              "evidence": [
+                "EV-089",
+                "EV-095",
+                "EV-101",
+                "EV-107",
+                "EV-159",
+                "EV-165",
+                "EV-171",
+                "EV-177"
+              ]
+            },
+            {
+              "label": "Thành tiền",
+              "valueType": "money",
+              "required": false,
+              "samples": 6,
+              "evidence": [
+                "EV-090",
+                "EV-096",
+                "EV-102",
+                "EV-108",
+                "EV-160",
+                "EV-166",
+                "EV-172",
+                "EV-178"
+              ]
+            }
+          ],
+          "rows": 3,
+          "evidence": [
+            "EV-085",
+            "EV-086",
+            "EV-087",
+            "EV-088",
+            "EV-089",
+            "EV-090",
+            "EV-155",
+            "EV-156",
+            "EV-157",
+            "EV-158",
+            "EV-159",
+            "EV-160"
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "label": "Sửa",
+          "evidence": [
+            "EV-111"
+          ]
+        },
+        {
+          "label": "Xóa",
+          "evidence": [
+            "EV-112"
+          ]
+        },
+        {
+          "label": "Gửi khách hàng",
+          "evidence": [
+            "EV-113"
+          ]
+        },
+        {
+          "label": "Đánh dấu thua",
+          "evidence": [
+            "EV-181"
+          ]
+        },
+        {
+          "label": "Đánh dấu thắng",
+          "evidence": [
+            "EV-182"
+          ]
+        }
+      ],
+      "filters": [],
+      "search": [],
+      "messages": [
+        {
+          "text": "Báo giá đã gửi khách hàng. Không sửa được nội dung.",
+          "kind": "alert",
+          "state": "after-action",
+          "evidence": [
+            "EV-146"
+          ]
+        }
+      ],
+      "stateValues": [
+        {
+          "label": "Nháp",
+          "evidence": [
+            "EV-076"
+          ]
+        },
+        {
+          "label": "Đã gửi",
+          "evidence": [
+            "EV-145"
+          ]
+        }
+      ],
+      "totals": [
+        {
+          "label": "Tổng cộng",
+          "evidence": [
+            "EV-109",
+            "EV-179"
+          ]
+        }
+      ]
+    }
+  ]
+}

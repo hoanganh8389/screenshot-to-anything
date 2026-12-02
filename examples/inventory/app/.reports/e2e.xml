@@ -1,0 +1,12 @@
+<testsuites id="" name="" tests="4" failures="0" skipped="0" errors="0" time="10.80565">
+<testsuite name="stock.spec.ts" timestamp="2026-12-02T18:09:05.828Z" hostname="" tests="4" failures="0" skipped="0" time="5.456" errors="0">
+<testcase name="AT-2 (UI): posting a receipt adds to on hand and locks the receipt" classname="stock.spec.ts" time="1.953">
+</testcase>
+<testcase name="AT-3 (UI): an issue above stock on hand is refused with the screenshot message" classname="stock.spec.ts" time="1.175">
+</testcase>
+<testcase name="AT-1 (UI): the stock card shows the running balance" classname="stock.spec.ts" time="1.363">
+</testcase>
+<testcase name="screens (UI): a posted receipt, for the README" classname="stock.spec.ts" time="0.965">
+</testcase>
+</testsuite>
+</testsuites>

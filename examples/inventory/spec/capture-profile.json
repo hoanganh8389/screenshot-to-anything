@@ -1,0 +1,56 @@
+{
+  "schema": "s2a_capture_profile@1",
+  "app": "Demo Stock (a fictional stock app drawn for this example)",
+  "data": "synthetic",
+  "images": [
+    {
+      "id": "IMG-001",
+      "file": "01-items.png",
+      "screen": "Items",
+      "state": "list",
+      "role": "Store clerk",
+      "note": null
+    },
+    {
+      "id": "IMG-002",
+      "file": "02-new-receipt.png",
+      "screen": "Goods receipt",
+      "state": "create",
+      "role": "Store clerk",
+      "note": "receipt GR-0007, 20 boxes of P-100"
+    },
+    {
+      "id": "IMG-003",
+      "file": "03-receipt-posted.png",
+      "screen": "Goods receipt",
+      "state": "after-action",
+      "role": "Store clerk",
+      "note": null
+    },
+    {
+      "id": "IMG-004",
+      "file": "04-issue-error.png",
+      "screen": "Goods issue",
+      "state": "error",
+      "role": "Store clerk",
+      "note": "tried to issue 8 of P-200 with 5 on hand"
+    },
+    {
+      "id": "IMG-005",
+      "file": "05-stock-card.png",
+      "screen": "Stock card",
+      "state": "report",
+      "role": "Store clerk",
+      "note": "P-100 after GR-0007"
+    }
+  ],
+  "transitions": [
+    {
+      "from": "IMG-002",
+      "action": "Post receipt",
+      "to": "IMG-003",
+      "basis": "capture-note"
+    }
+  ],
+  "problems": []
+}

@@ -80,7 +80,8 @@ export function verify(runDir: string, opts: VerifyOptions): VerificationReport 
   const items: CoverageItem[] = [];
   const check = (screen: string, kind: CoverageItem['kind'], label: string, required: boolean) => {
     if (items.some((i) => i.screen === screen && i.kind === kind && key(i.label) === key(label))) return;
-    const hit = appLabels.get(key(label));
+    // a filter shows its current value on screen ("Trạng thái: Tất cả"): compare the part before the colon
+    const hit = appLabels.get(key(label)) ?? (kind === 'filter' && label.includes(':') ? appLabels.get(key(label.split(':')[0])) : undefined);
     const m = mapped.get(key(label));
     if (hit) items.push({ screen, kind, label, required, result: 'matched', to: hit });
     else if (m?.maps) items.push({ screen, kind, label, required, result: 'mapped', to: m.maps });

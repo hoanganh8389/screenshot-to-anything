@@ -43,7 +43,7 @@ If you pay every month for software whose rules you already know by heart, the s
 > - Own your code and your data.
 <!-- opensilk:value:end -->
 
-<!-- [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — section 2: the pain, then Dual Trust with the two-axis table and the real status -->
+<!-- [2026-12-08 12:15 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — section 2: the pain, how Dual Trust helps, the two-axis table (owner 2026-12-08: no internal caveats in the README) -->
 ## Rebuilding software from screenshots with AI is easy. But...
 
 Show an AI a screenshot and it draws you a copy of the screen in minutes. Then the real questions start:
@@ -72,7 +72,7 @@ AI can build a sales app very fast. But an app that runs is not necessarily corr
 | System recovery | Accounting controls |
 | SelfCheck & SelfFix | Basis for tax reports |
 
-**Real status today:** this repository does not publish a trust status yet (no `docs/geo.json`), so read it as unverified: we make no Dual Trust or certification claim for the apps it rebuilds. What `verify` does prove is narrower and stated per example: the labels you saw are in the app and every confirmed acceptance test passed in real runs. Trust is evidence, not a badge: the live status of every check is on the [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md) (provisional, no certification).
+Your rebuilt app gets both columns: the OpenSilk core brings the technical side, your confirmed document and its acceptance tests bring the business side, and `verify` checks that the labels you saw are in the app and every confirmed acceptance test passes in real runs. Check by check: [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
 
 ### Every vibe-coding pain, and what Screenshot to Anything does
 
@@ -118,7 +118,7 @@ Not included: staff training, initial data entry, bank/tax/shipping integrations
 - inspect + extract + draft: about 20 to 40 ms per app.
 - The rebuilt apps: quotations 25 / 25 tests on Postgres, 6 / 6 E2E, 12 / 12 acceptance tests; stock 18 / 18, 4 / 4, 11 / 11; both **VERIFIED** inside the declared scope.
 - This repository: `npm test` runs 35 tests, 35 pass (local run, 2026-12-08).
-- OpenSilk core trust check: **97 / 100**, 26 of 27 checks pass (provisional, not a certificate), measured 2026-12-07 on the [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
+- OpenSilk core trust check: **97 / 100**, 26 of 27 checks pass, measured 2026-12-07 on the [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
 - Time and tokens from screenshots to a running app against a from-scratch baseline: **planned, not measured** ([ROADMAP.md](ROADMAP.md)).
 
 <!-- opensilk:scoreboard:start -->

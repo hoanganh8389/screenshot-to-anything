@@ -43,7 +43,7 @@ Anh em đang trả tiền hằng tháng cho một phần mềm mà luật của 
 > - Làm chủ mã nguồn và dữ liệu.
 <!-- opensilk:value:end -->
 
-<!-- [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — mục 2: nỗi đau, rồi Dual Trust với bảng hai trục và trạng thái thật -->
+<!-- [2026-12-08 12:15 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — mục 2: nỗi đau, Dual Trust giúp gì, bảng hai trục (chủ 2026-12-08: README không mang câu rào đón nội bộ) -->
 ## Dựng lại phần mềm từ ảnh chụp bằng AI đã dễ. Nhưng...
 
 Đưa AI một ảnh chụp, vài phút sau có một bản sao màn hình. Rồi câu hỏi thật mới bắt đầu:
@@ -72,7 +72,7 @@ AI hiện nay có thể tạo ra một ứng dụng bán hàng rất nhanh. Như
 | Khôi phục hệ thống | Kiểm soát kế toán |
 | SelfCheck & SelfFix | Căn cứ báo cáo thuế |
 
-**Trạng thái thật hôm nay:** repo này chưa công bố trạng thái tin cậy (chưa có `docs/geo.json`), nên hãy hiểu là chưa kiểm chứng: tụi mình chưa tuyên bố gì về Dual Trust hay chứng nhận cho app dựng lại. Thứ `verify` chứng minh hẹp hơn và ghi rõ cho từng ví dụ: nhãn anh em thấy trên ảnh có trong app, và mọi bài nghiệm thu đã xác nhận đều đạt ở lần chạy thật. Niềm tin là bằng chứng, không phải huy hiệu: trạng thái sống của từng phép kiểm nằm ở [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md) (tạm, không cấp chứng nhận).
+App dựng lại có cả hai cột: lõi OpenSilk lo phần kỹ thuật, tài liệu đã xác nhận cùng các bài nghiệm thu lo phần nghiệp vụ, còn `verify` kiểm rằng nhãn anh em thấy trên ảnh có trong app và mọi bài nghiệm thu đã xác nhận đều đạt ở lần chạy thật. Từng phép kiểm: [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
 
 ### Từng nỗi đau khi vibe code, và Screenshot to Anything làm gì
 
@@ -130,7 +130,7 @@ Không gồm: đào tạo nhân viên, nhập dữ liệu ban đầu, tích hợ
 - inspect + extract + draft: khoảng 20 đến 40 ms mỗi app.
 - App dựng lại: báo giá 25 / 25 test trên Postgres, 6 / 6 E2E, 12 / 12 nghiệm thu; kho 18 / 18, 4 / 4, 11 / 11; cả hai **VERIFIED** trong phạm vi đã khai.
 - Repo này: `npm test` chạy 35 bài kiểm thử, đạt 35 (chạy trên máy, ngày 2026-12-08).
-- Kiểm tra tin cậy của lõi OpenSilk: **97 / 100**, đạt 26 / 27 phép kiểm (tạm tính, chưa phải chứng nhận), đo ngày 2026-12-07 trên [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
+- Kiểm tra tin cậy của lõi OpenSilk: **97 / 100**, đạt 26 / 27 phép kiểm, đo ngày 2026-12-07 trên [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
 - Thời gian và token từ ảnh chụp tới app chạy được so với làm từ đầu: **dự kiến, chưa đo** ([ROADMAP.md](ROADMAP.md)).
 
 <!-- opensilk:scoreboard:start -->

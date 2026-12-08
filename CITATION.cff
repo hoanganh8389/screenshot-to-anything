@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: If you use or cite Screenshot to Anything, please cite it as below.
+title: "Screenshot to Anything"
+abstract: "Rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk."
+authors:
+  - name: "Johnny Chu - Chu Hoàng Anh"
+license: MIT
+repository-code: "https://github.com/hoanganh8389/screenshot-to-anything"
+version: "0.1.0"
+date-released: "2026-12-08"

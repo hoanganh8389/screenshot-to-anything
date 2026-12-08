@@ -1,0 +1,43 @@
+{
+  "$schema": "https://github.com/hoanganh8389/opensilk-growth/blob/main/schema/geo-manifest.schema.json",
+  "schema": "opensilk_geo@1",
+  "entity_id": "screenshot-to-anything",
+  "derived_from": null,
+  "kind": "skill-pack",
+  "name": "Screenshot to Anything",
+  "summary": {
+    "en": "Rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk.",
+    "vi": "Dựng lại phần mềm doanh nghiệp anh em đang thuê từ ảnh chụp màn hình, có bằng chứng và anh em xác nhận, trên OpenSilk."
+  },
+  "domain": "business-app",
+  "intents": [
+    "screenshot-to-app",
+    "replace-saas",
+    "agent-skills"
+  ],
+  "foundations": [
+    {
+      "entity_id": "opensilk",
+      "version": null
+    }
+  ],
+  "trust": {
+    "standard": null,
+    "status": "unverified",
+    "evidence_ref": null,
+    "scope": []
+  },
+  "visibility": "public",
+  "keywords": [
+    "Screenshot to app",
+    "replace SaaS with your own app",
+    "Start with 90% done"
+  ],
+  "author": "Johnny Chu - Chu Hoàng Anh",
+  "support": {
+    "repository": "hoanganh8389/open-silk",
+    "surfaces": [
+      "readme"
+    ]
+  }
+}

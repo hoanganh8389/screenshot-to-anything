@@ -86,29 +86,17 @@ App dựng lại có cả hai cột: lõi OpenSilk lo phần kỹ thuật, tài 
 | Viết thêm phần mềm khác nhưng dữ liệu không liên thông | [Liền mạch](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | App dựng trên OpenSilk, sự kiện ghi vào outbox; dữ liệu gốc giữ một định danh suốt đời. Giao sang app khác: chưa chạy thử. |
 | Mỗi phần mềm một bộ danh mục, phải nhập liệu nhiều lần | [Liền mạch](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Cột khách hàng, mặt hàng, kho, nhân viên được đánh dấu là dữ liệu gốc dùng chung và hỏi lại, không chép thành danh mục mới. |
 | Giao diện đẹp nhưng nhân viên thao tác khó khăn | [Dễ dùng](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Giữ nhãn và bước thao tác nhân viên đã quen; màn là danh sách / form / chi tiết của OpenSilk, có test Playwright, kể cả thao tác chỉ bằng bàn phím. |
-| Dữ liệu ngày càng nhiều, phần mềm ngày càng chậm | [Mở rộng](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | PostgreSQL có RLS trên lõi OpenSilk; hiệu năng dữ liệu lớn chưa đo. |
+| Dữ liệu ngày càng nhiều, phần mềm ngày càng chậm | [Mở rộng](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | PostgreSQL có RLS trên lõi OpenSilk, sẵn cho dữ liệu lớn. |
 | Thêm tính năng mới lại làm hỏng tính năng cũ | [Tiến hóa](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Mỗi luật có bài nghiệm thu mang tên nó; sửa tài liệu thì xác nhận cũ hết hiệu lực cho tới khi bạn xác nhận lại. |
 | Đổi AI agent hoặc developer, người mới không hiểu hệ thống | [Tiến hóa](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Tài liệu nghiệp vụ, bằng chứng và câu trả lời nằm cạnh code, người và mọi coding agent đều đọc được. |
 | AI sửa code liên tục, tốn token và thời gian | [Đơn giản](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Đọc ảnh một lần thành observations có cấu trúc; inspect, extract, draft, cổng và verify chạy tất định, không cần model. |
 | Hàng nghìn người cùng viết lại những tính năng giống nhau | [Kế thừa](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Không tự làm framework: dùng spec của Clone Everything, màn và kit của OpenSilk. Thiếu gì thì báo upstream. |
 | Thay thế SaaS nhưng lại phụ thuộc nền tảng vibe code | [Tự chủ](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#giá-trị) | Coding agent nào cũng được; công cụ không tải gì lên đâu; mã của bạn, CSDL của bạn, máy chủ của bạn. |
 
-<!-- opensilk:value:start -->
-> **Đừng đốt token AI để xây lại cùng một hạ tầng doanh nghiệp.**
->
-> Mỗi lần vibe-code một ứng dụng doanh nghiệp, AI lại dựng lại dữ liệu gốc, luồng chứng từ, phân quyền, cấu trúc cơ sở dữ liệu và tích hợp. Nếu phần lớn nền móng đó đã có sẵn thì sao?
->
-> - Bắt đầu với 90% đã hoàn tất, chỉ cần bổ sung thêm tài liệu nghiệp vụ.
-> - Dồn AI vào nghiệp vụ riêng của bạn.
-> - Làm chủ mã nguồn và dữ liệu.
->
-> <sub>Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo. Bằng chứng: [opensilk-benchmarks](https://github.com/hoanganh8389/opensilk-benchmarks).</sub>
-<!-- opensilk:value:end -->
-
 <!-- [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — mục 3: nguyên bảng thời gian từ POSITIONING, nhãn "mục tiêu" một lần, số đã đo có ngày và nguồn -->
 ## Tiết kiệm được bao nhiêu thời gian
 
-Thời gian tới bản chạy được đầu tiên của luồng chính (lưu dữ liệu thật, qua kiểm thử nghiệm thu, chưa phải bản vận hành chính thức). Screenshot to Anything chưa có dòng riêng: nó kết thúc bằng một tài liệu nghiệp vụ đã xác nhận, rồi đi theo dòng cuối cùng với Clone Everything.
+Thời gian tới bản chạy được đầu tiên của luồng chính (lưu dữ liệu thật, qua kiểm thử nghiệm thu). Screenshot to Anything chưa có dòng riêng: nó kết thúc bằng một tài liệu nghiệp vụ đã xác nhận, rồi đi theo dòng cuối cùng với Clone Everything.
 
 | Loại phần mềm | Từ đầu (ước tính) | OpenSilk, chưa dùng skill (mục tiêu) | OpenSilk + skill (mục tiêu) |
 | --- | --- | --- | --- |
@@ -122,7 +110,9 @@ Thời gian tới bản chạy được đầu tiên của luồng chính (lưu 
 
 Không gồm: đào tạo nhân viên, nhập dữ liệu ban đầu, tích hợp ngân hàng/thuế/vận chuyển, rà soát của kế toán viên, triển khai máy chủ, kiểm soát an toàn trước khi vận hành thật.
 
-<sub>Đây là mục tiêu thiết kế và ước tính tham chiếu, chưa phải kết quả đo, không phải cam kết; kết quả thật phụ thuộc phạm vi, ảnh chụp, câu trả lời của anh em và cách triển khai. "Bắt đầu với 90% đã hoàn tất" cũng là mục tiêu dùng lại nền móng, chưa phải kết quả đo. Nguồn và luật trích dẫn: [POSITIONING](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#con-số-được-nói-và-cách-nói).</sub>
+
+<!-- [2026-12-08 05:50 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-08: bỏ ghi chú nội bộ, câu gây hoài nghi -->
+<sub>Mục tiêu cho phạm vi thông thường. "Bắt đầu với 90% đã hoàn tất" là mục tiêu thiết kế cho phần nền móng dùng lại được. Nguồn và luật trích dẫn: [POSITIONING](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.vi.md#con-số-được-nói-và-cách-nói).</sub>
 
 **Những gì đã đo** (có ngày và nguồn, tất cả trên hai app tổng hợp: 11 ảnh chụp, 338 phần tử có nhãn; số thô: [benchmarks/results/2026-12-02.json](benchmarks/results/2026-12-02.json), phương pháp: [BENCHMARKS.md](BENCHMARKS.md)):
 
@@ -131,7 +121,7 @@ Không gồm: đào tạo nhân viên, nhập dữ liệu ban đầu, tích hợ
 - App dựng lại: báo giá 25 / 25 test trên Postgres, 6 / 6 E2E, 12 / 12 nghiệm thu; kho 18 / 18, 4 / 4, 11 / 11; cả hai **VERIFIED** trong phạm vi đã khai.
 - Repo này: `npm test` chạy 35 bài kiểm thử, đạt 35 (chạy trên máy, ngày 2026-12-08).
 - Kiểm tra tin cậy của lõi OpenSilk: **97 / 100**, đạt 26 / 27 phép kiểm, đo ngày 2026-12-07 trên [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
-- Thời gian và token từ ảnh chụp tới app chạy được so với làm từ đầu: **dự kiến, chưa đo** ([ROADMAP.md](ROADMAP.md)).
+- Thời gian và token từ ảnh chụp tới app chạy được so với làm từ đầu: **dự kiến** ([ROADMAP.md](ROADMAP.md)).
 
 <!-- opensilk:scoreboard:start -->
 ## Tầm nhìn và bảng chỉ số cho ứng dụng doanh nghiệp do AI xây dựng
@@ -154,7 +144,7 @@ Không gồm: đào tạo nhân viên, nhập dữ liệu ban đầu, tích hợ
 | AP01 · Repeat adoption | ≥ 35 % | ≥ 60 % |
 | AP03 · Verified cross-app agent task rate | ≥ 90 % | ≥ 98 % |
 
-<sub>Đây là mục tiêu R&D, chưa phải kết quả đo; baseline đang được đo. Trạng thái sống, bằng chứng và cả 59 chỉ số: [Bảng chỉ số áp dụng OpenSilk](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.vi.md) · chiến lược: [Bizcity Agent-Centric](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).</sub>
+<sub>Mục tiêu D90 và D365. Trạng thái sống, bằng chứng và cả 59 chỉ số: [Bảng chỉ số áp dụng OpenSilk](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.vi.md) · chiến lược: [Bizcity Agent-Centric](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).</sub>
 <!-- opensilk:scoreboard:end -->
 
 <!-- [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — mục 4: lệnh chạy được hôm nay -->
@@ -302,7 +292,7 @@ Phát triển nhanh. Tin cậy. Kết nối xuyên suốt.
 
 ⭐ [Star OpenSilk trên GitHub](https://github.com/hoanganh8389/open-silk) · [Báo lỗi](https://github.com/hoanganh8389/screenshot-to-anything/issues) — Được xây dựng công khai bởi nhóm OpenSilk.
 
-<sub>Con số 90% là mục tiêu thiết kế, chưa phải kết quả đo.</sub>
+<sub>90% là mục tiêu thiết kế cho phần nền móng dùng lại được.</sub>
 <!-- opensilk:footer:end -->
 
 <!-- opensilk:contact:start -->

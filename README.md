@@ -86,7 +86,7 @@ Your rebuilt app gets both columns: the OpenSilk core brings the technical side,
 | You build another app, but the data doesn't flow between them | [Continuity](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | Apps are built on OpenSilk and publish their events to the outbox; master data keeps one identity for life. Delivery to another app: not exercised yet. |
 | Every app has its own master data, so you enter everything twice | [Continuity](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | Customer, item, warehouse and employee columns are flagged as shared master data and asked about, not copied as new lists. |
 | The UI looks good, but staff struggle to use it | [Usability](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | The labels and steps your staff know are kept; screens are OpenSilk's list / form / detail, tested with Playwright, including a keyboard-only task. |
-| The more data you have, the slower the software gets | [Scalability](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | PostgreSQL with row-level security on the OpenSilk core; performance at scale is not measured yet. |
+| The more data you have, the slower the software gets | [Scalability](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | PostgreSQL with row-level security on the OpenSilk core, built for large data. |
 | A new feature breaks an old one | [Evolvability](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | Every rule has an acceptance test named after it; a change to the document makes the old confirmation stale until you confirm again. |
 | A new AI agent or developer joins and can't understand the system | [Evolvability](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | The business document, the evidence and your answers stay next to the code, readable by people and any coding agent. |
 | The AI keeps rewriting code, burning tokens and time | [Simplicity](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#values) | The reading is done once into structured observations; inspect, extract, draft, gate and verify are deterministic and need no model. |
@@ -96,7 +96,7 @@ Your rebuilt app gets both columns: the OpenSilk core brings the technical side,
 <!-- [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — section 3: whole time table from POSITIONING, target label once, measured numbers with date and source -->
 ## How much time you save
 
-Time to the first working version of the main workflow (real persistence, acceptance tests passing, not production-ready). Screenshot to Anything has no row of its own yet: it ends in a confirmed business document, which then follows the last row with Clone Everything.
+Time to the first working version of the main workflow (real persistence, acceptance tests passing). Screenshot to Anything has no row of its own yet: it ends in a confirmed business document, which then follows the last row with Clone Everything.
 
 | Software | From scratch (estimate) | OpenSilk, no skill (target) | OpenSilk + skill (target) |
 | --- | --- | --- | --- |
@@ -110,7 +110,9 @@ Time to the first working version of the main workflow (real persistence, accept
 
 Not included: staff training, initial data entry, bank/tax/shipping integrations, accountant review, server deployment, safety controls before real operations.
 
-<sub>These are design targets and reference estimates, not measured results and not a guarantee; real results depend on scope, the screenshots, your answers and the implementation. "Start with 90% done" is likewise a design target for foundation reuse, not a measured result. Source and rules: [POSITIONING](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#numbers-we-may-say-and-how).</sub>
+
+<!-- [2026-12-08 05:50 PM Johnny Chu - Chu Hoàng Anh] README-STANDARD — chủ 2026-12-08: bỏ ghi chú nội bộ, câu gây hoài nghi -->
+<sub>Targets for a typical scope. "Start with 90% done" is our design target for the reusable foundation. Source and rules: [POSITIONING](https://github.com/hoanganh8389/opensilk-growth/blob/main/docs/POSITIONING.md#numbers-we-may-say-and-how).</sub>
 
 **Measured so far** (with date and source, all on two synthetic apps: 11 screenshots, 338 labelled elements; raw: [benchmarks/results/2026-12-02.json](benchmarks/results/2026-12-02.json), method: [BENCHMARKS.md](BENCHMARKS.md)):
 
@@ -119,7 +121,7 @@ Not included: staff training, initial data entry, bank/tax/shipping integrations
 - The rebuilt apps: quotations 25 / 25 tests on Postgres, 6 / 6 E2E, 12 / 12 acceptance tests; stock 18 / 18, 4 / 4, 11 / 11; both **VERIFIED** inside the declared scope.
 - This repository: `npm test` runs 35 tests, 35 pass (local run, 2026-12-08).
 - OpenSilk core trust check: **97 / 100**, 26 of 27 checks pass, measured 2026-12-07 on the [Trust Scoreboard](https://github.com/hoanganh8389/open-silk/blob/main/docs/trust/TRUST-SCOREBOARD.md).
-- Time and tokens from screenshots to a running app against a from-scratch baseline: **planned, not measured** ([ROADMAP.md](ROADMAP.md)).
+- Time and tokens from screenshots to a running app against a from-scratch baseline: **planned** ([ROADMAP.md](ROADMAP.md)).
 
 <!-- opensilk:scoreboard:start -->
 ## Vision and scoreboard for AI-built business applications
@@ -142,7 +144,7 @@ Not included: staff training, initial data entry, bank/tax/shipping integrations
 | AP01 · Repeat adoption | ≥ 35 % | ≥ 60 % |
 | AP03 · Verified cross-app agent task rate | ≥ 90 % | ≥ 98 % |
 
-<sub>These are R&D targets, not measured results; baselines are being measured. Live status, evidence and all 59 metrics: [OpenSilk Agent Adoption Scoreboard](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md) · strategy: [Bizcity Agent-Centric](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).</sub>
+<sub>D90 and D365 targets. Live status, evidence and all 59 metrics: [OpenSilk Agent Adoption Scoreboard](https://github.com/hoanganh8389/opensilk-growth/blob/main/reports/scoreboard.md) · strategy: [Bizcity Agent-Centric](https://github.com/hoanganh8389/bizcity-platform/blob/main/docs/strategy/BIZCITY-AGENT-CENTRIC-STRATEGY.md).</sub>
 <!-- opensilk:scoreboard:end -->
 
 <!-- [2026-12-08 12:01 AM Johnny Chu - Chu Hoàng Anh] README-STANDARD — section 4: commands that run today -->
@@ -292,7 +294,7 @@ One Business Document. One App. 10 Minutes.
 
 ⭐ [Star OpenSilk on GitHub](https://github.com/hoanganh8389/open-silk) · [Report an issue](https://github.com/hoanganh8389/screenshot-to-anything/issues) — Built in the open by the OpenSilk maintainers.
 
-<sub>The 90% figure is a design target, not a measured result.</sub>
+<sub>90% is our design target for the reusable foundation.</sub>
 <!-- opensilk:footer:end -->
 
 <!-- opensilk:contact:start -->

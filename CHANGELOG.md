@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Skill: when the user wants something other than a rebuild, choose the route with [AgentLess](https://github.com/hoanganh8389/agentless-skill) (pinned commit, `v0.1.0-experimental.3`). The normal workflow is unchanged and reads nothing extra. <!-- [2026-12-12 11:05 PM Johnny Chu - Chu Hoàng Anh] AGENTLESS-PILOT -->
+
 ## 0.1.0 (2026-12-03)
 
 First release.

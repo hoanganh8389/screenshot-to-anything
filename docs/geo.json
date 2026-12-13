@@ -13,7 +13,8 @@
   "intents": [
     "screenshot-to-app",
     "replace-saas",
-    "agent-skills"
+    "agent-skills",
+    "less-rebuilding"
   ],
   "foundations": [
     {

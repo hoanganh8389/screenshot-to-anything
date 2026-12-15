@@ -34,9 +34,9 @@ Anh em đang trả tiền hằng tháng cho một phần mềm mà luật của 
 <sub>Cả hai bên lấy từ ví dụ tổng hợp trong repo: bên trái là một phần mềm "đang thuê" hư cấu vẽ cho ví dụ, bên phải là app dựng lại từ ảnh chụp, có CSDL, luật và test riêng.</sub>
 
 <!-- opensilk:campaign:start -->
-<p align="center"><a href="https://github.com/hoanganh8389/open-silk"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.vi.svg" alt="BỎ SAAS NGAY. 10 phút. 90% đã xong. Nếu bạn muốn." width="720"></a></p>
+<p align="center"><a href="https://github.com/hoanganh8389/open-silk"><img src="https://raw.githubusercontent.com/hoanganh8389/opensilk-growth/main/brand/kill-saas-now.vi.svg" alt="Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn." width="720"></a></p>
 
-**BỎ SAAS NGAY. 10 phút. 90% đã xong. Nếu bạn muốn.**
+**Bỏ SaaS chỉ trong 10 phút, 90% đã xong, nếu bạn muốn.**
 
 **Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.**
 
@@ -305,9 +305,9 @@ Không máy chủ, không telemetry, không gọi model. Ảnh của bạn khôn
 <!-- opensilk:footer:start -->
 ---
 
-## [BỎ SAAS NGAY](https://github.com/hoanganh8389/open-silk)
+## [Bỏ SaaS chỉ trong 10 phút](https://github.com/hoanganh8389/open-silk)
 
-**10 phút. 90% đã xong. Nếu bạn muốn.**
+**90% đã xong, nếu bạn muốn.**
 
 Bỏ một SaaS. Làm chủ doanh nghiệp của bạn.
 

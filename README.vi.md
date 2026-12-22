@@ -56,12 +56,12 @@ Anh em đang trả tiền hằng tháng cho một phần mềm mà luật của 
 > **Agent Less. Build More.** Tại sao phải trả tiền cho AI để giải quyết lại một vấn đề đã được giải quyết?
 >
 > - **Less Rebuilding:** dùng lại nền tảng OpenSilk.
-> - **Less Rewriting:** dùng lại năng lực đã có trong Open Library.
+> - **Less Rewriting:** dùng lại năng lực đã có trong Open BA.
 > - **Less Rediscovery:** dùng lại tri thức nghiệp vụ qua Silk Thread.
 >
 > **Repo này — Less Rebuilding:** màn hình quen thuộc thành app của mình.
 >
-> [Thử AgentLess Skill](https://github.com/hoanganh8389/agentless-skill#quick-start) · [OpenSilk](https://github.com/hoanganh8389/open-silk) · [Open Library](https://bizcity.vn/open-library/) · [Xem benchmark](https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md)
+> [Thử AgentLess Skill](https://github.com/hoanganh8389/agentless-skill#quick-start) · [OpenSilk](https://github.com/hoanganh8389/open-silk) · [Open BA](https://bizcity.vn/open-library/) · [Xem benchmark](https://github.com/hoanganh8389/opensilk-benchmarks/blob/main/BENCHMARKS.md)
 >
 > **OpenSilk — Framework Neuralese mã nguồn mở tích lũy kinh nghiệm thực tế để AI xây phần mềm doanh nghiệp liên thông kế toán.** Open Neuralese, chuẩn ngữ nghĩa mở giúp agent AI tìm và dùng lại tri thức, năng lực nghiệp vụ, hiện là bản nháp. Sổ đúng. Dữ liệu của mình.
 <!-- opensilk:value:end -->
@@ -231,7 +231,7 @@ Nó đứng trên [Clone Everything](https://github.com/hoanganh8389/clone-every
 | [opensilk-erp-kit](https://github.com/hoanganh8389/opensilk-erp-kit) | ERP: bán hàng, mua hàng, kho, kế toán, khách hàng | Less Rebuilding |
 | [opensilk-accounting-kit](https://github.com/hoanganh8389/opensilk-accounting-kit) | Phần mềm kế toán, hoặc ghi sổ mọi ứng dụng vào sổ cái thật | Less Rediscovery |
 | [opensilk-crm-kit](https://github.com/hoanganh8389/opensilk-crm-kit) | CRM: một contact_id xuyên kênh, hộp thư | Less Rebuilding |
-| [clone-everything](https://github.com/hoanganh8389/clone-everything) | Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút (mục tiêu) | Less Rebuilding |
+| [clone-everything](https://github.com/hoanganh8389/clone-everything) | Một tài liệu nghiệp vụ → một ứng dụng trong 10 phút | Less Rebuilding |
 | [excel-to-anything](https://github.com/hoanganh8389/excel-to-anything) | Một file Excel → một ứng dụng chạy được | Less Rediscovery |
 | **screenshot-to-anything** (repo này) | Ảnh chụp phần mềm đang thuê → ứng dụng của bạn | Less Rebuilding |
 | [html-to-anything](https://github.com/hoanganh8389/html-to-anything) | Link artifact Claude → trang web nhớ dữ liệu, gửi được bạn bè | Less Rewriting |
@@ -241,7 +241,8 @@ Nó đứng trên [Clone Everything](https://github.com/hoanganh8389/clone-every
 | [open-ketoan](https://github.com/hoanganh8389/open-ketoan) | Lõi kế toán (Việt Nam, sổ kép) | Less Rediscovery |
 | [open-cake](https://github.com/hoanganh8389/open-cake) | Khung khách hàng (CRM web) | Less Rediscovery |
 | [open-kiot](https://github.com/hoanganh8389/open-kiot) | POS bán lẻ cho chuỗi cửa hàng (đã có khung API, máy tính giá; màn bán hàng dự kiến) | Less Rediscovery |
-| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | Open Library: Thư viện tri thức và năng lực cho AI (plugin WordPress, nhận chỉ đọc, đồng bộ có kiểm, API cho agent) | Less Rewriting |
+| [open-ba](https://github.com/hoanganh8389/open-ba) | Open BA: thư viện BA mã nguồn mở (bản đồ nghiệp vụ, playbook, tra Silk, scoreboard hằng ngày) | Less Rediscovery |
+| [tracking-open-library](https://github.com/hoanganh8389/tracking-open-library) | Website Open BA: plugin WordPress cho bizcity.vn (nhận chỉ đọc, đồng bộ có kiểm, API cho agent) | Less Rewriting |
 | [opensilk-pilot](https://github.com/hoanganh8389/opensilk-pilot) | Pilot: điều chuyển hàng giữa hai cửa hàng, dựng bằng Business App Starter | Less Rebuilding |
 
 _Càng nhiều dự án. Càng nhiều Silk. Càng nhiều kinh nghiệm để kế thừa._

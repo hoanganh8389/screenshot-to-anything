@@ -15,7 +15,7 @@ Record from the examples in this repo; never show a real vendor's screens or rea
 
 ## Copy
 
-**GitHub description:** Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done (target). Just add your screenshots.
+**GitHub description:** Screenshot to app: rebuild the business software you rent from screenshots of it, with evidence and your confirmation, on OpenSilk with Claude Code, Cursor or Codex. Start with 90% done. Just add your screenshots.
 
 **X / Threads (en):**
 SaaS is done? Maybe renting software forever is done.
@@ -26,7 +26,7 @@ Open source: github.com/hoanganh8389/screenshot-to-anything
 **Facebook (vi):**
 Đang thuê phần mềm mỗi tháng? Chụp màn hình nó lại.
 Screenshot to Anything đọc ảnh như bằng chứng, tìm ra công thức (thử trên từng dòng), hỏi bạn những gì ảnh không thể hiện, chờ bạn xác nhận, rồi dựng app của riêng bạn trên OpenSilk: CSDL thật, luật thật, test thật.
-Không chép giao diện, không chép logo, không đoán thay bạn. Bắt đầu với 90% đã hoàn tất (mục tiêu), chỉ cần thêm ảnh chụp.
+Không chép giao diện, không chép logo, không đoán thay bạn. Bắt đầu với 90% đã hoàn tất, chỉ cần thêm ảnh chụp.
 Mã nguồn mở: github.com/hoanganh8389/screenshot-to-anything
 
 ## Measure
